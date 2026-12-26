@@ -1231,8 +1231,8 @@ public final class c0 {
                 if (!this.f21925a.isEmpty()) {
                     d.b0 b0Var = this.f21932h;
                     b0Var.f18942a = true;
-                    ?? r7 = b0Var.f18944c;
-                    if (r7 != 0) {
+                    kotlin.jvm.internal.k r7 = b0Var.f18944c;
+                    if (r7 != null) {
                         r7.invoke();
                     }
                     return;
@@ -1240,8 +1240,8 @@ public final class c0 {
                 d.b0 b0Var2 = this.f21932h;
                 ArrayList arrayList = this.f21928d;
                 b0Var2.f18942a = (arrayList != null ? arrayList.size() : 0) > 0 && K(this.f21945v);
-                ?? r10 = b0Var2.f18944c;
-                if (r10 != 0) {
+                kotlin.jvm.internal.k r10 = b0Var2.f18944c;
+                if (r10 != null) {
                     r10.invoke();
                 }
             } catch (Throwable th2) {
