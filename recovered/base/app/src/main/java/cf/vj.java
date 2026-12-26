@@ -76,7 +76,7 @@ public final class vj {
     /* JADX WARN: Type inference failed for: r9v7, types: [wf.t] */
     public final Object a(String str, long j, String str2, String str3, cg.c cVar) {
         tj tjVar;
-        ?? arrayList;
+        List arrayList;
         if (cVar instanceof tj) {
             tjVar = (tj) cVar;
             int i4 = tjVar.f4952c;
@@ -113,9 +113,9 @@ public final class vj {
                     arrayList.add((ug.i1) ((vf.g) obj2).f34446b);
                 }
             } else {
-                arrayList = 0;
+                arrayList = null;
             }
-            if (arrayList == 0) {
+            if (arrayList == null) {
                 arrayList = wf.t.f35060a;
             }
             if (arrayList.isEmpty()) {

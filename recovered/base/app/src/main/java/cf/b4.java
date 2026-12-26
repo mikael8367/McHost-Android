@@ -78,13 +78,13 @@ public final class b4 extends cg.i implements kg.e {
         long length;
         fe feVar2;
         String str6;
-        ?? r13;
-        ?? r14;
+        kg.f r13;
+        kg.f r14;
         String str7;
         a aVar;
         String str8;
         File fileT;
-        ?? r10;
+        z6 r10;
         List list3;
         String str9 = str;
         if (cVar instanceof a4) {
