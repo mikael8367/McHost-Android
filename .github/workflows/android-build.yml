@@ -110,6 +110,17 @@ jobs:
           set -o pipefail
           gradle -p recovered/base --no-daemon --stacktrace clean assembleDebug 2>&1 | tee build-output.log
 
+      - name: Coletar XML mesclado para diagnóstico AAPT2
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: mchost-merged-resources-debug
+          path: |
+            recovered/base/app/build/intermediates/incremental/debug/mergeDebugResources/merged.dir/values/values.xml
+            recovered/base/app/build/intermediates/incremental/debug/mergeDebugResources/merged.dir/values*/values*.xml
+          if-no-files-found: ignore
+          retention-days: 7
+
       - name: Executar testes unitários, se configurados
         if: success()
         shell: bash
