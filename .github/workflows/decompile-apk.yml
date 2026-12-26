@@ -17,6 +17,11 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 45
     steps:
+      - name: Baixar repositório
+        uses: actions/checkout@v4
+        with:
+          ref: main
+
       - name: Baixar pacote fornecido
         env:
           APK_URL: ${{ inputs.apk_url }}
