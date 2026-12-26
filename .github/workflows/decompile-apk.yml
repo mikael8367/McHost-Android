@@ -1,16 +1,13 @@
 name: Recuperar código do APK (JADX)
 
 on:
-  push:
-    branches: [main]
-    paths:
-      - ".github/workflows/decompile-apk.yml"
   workflow_dispatch:
     inputs:
       apk_url:
         description: "Link público do MediaFire ou URL HTTPS direta do arquivo .apks/.apk"
         required: true
         type: string
+        default: "https://www.mediafire.com/file/4iawwotniqsgtjw/McHost_v1.2.110(113).apks/file"
 
 permissions:
   contents: write
@@ -28,7 +25,7 @@ jobs:
 
       - name: Baixar pacote fornecido
         env:
-          APK_URL: ${{ inputs.apk_url || 'https://www.mediafire.com/file/4iawwotniqsgtjw/McHost_v1.2.110(113).apks/file' }}
+          APK_URL: ${{ inputs.apk_url }}
         run: |
           set -euo pipefail
           case "$APK_URL" in
