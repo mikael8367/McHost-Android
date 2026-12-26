@@ -4,7 +4,7 @@ on:
   workflow_dispatch:
     inputs:
       apk_url:
-        description: "URL pública e direta do arquivo .apks (ou .apk)"
+        description: "Link público do MediaFire ou URL HTTPS direta do arquivo .apks/.apk"
         required: true
         type: string
 
@@ -74,7 +74,7 @@ jobs:
           p = Path("input/mchost.apks")
           with p.open("rb") as f:
               signature = f.read(4)
-          if signature != b"PK\\x03\\x04":
+          if signature != bytes((0x50, 0x4B, 0x03, 0x04)):
               raise SystemExit("O download não parece ser um arquivo ZIP/APKS válido.")
           print(f"Pacote recebido: {p.stat().st_size} bytes")
           PY
