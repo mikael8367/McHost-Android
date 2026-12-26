@@ -108,7 +108,7 @@ public final class c extends x0.n implements y, o, h1, f1, r1.e, r1.g, e1, x, p,
         x0.m mVar = this.J;
         kotlin.jvm.internal.m.d(mVar, "null cannot be cast to non-null type androidx.compose.ui.input.pointer.PointerInputModifier");
         com.google.android.gms.common.api.internal.j0 j0Var = ((n1.u) mVar).f28347d;
-        ?? r11 = hVar.f28305a;
+        java.util.List r11 = (java.util.List) hVar.f28305a;
         n1.u uVar = (n1.u) j0Var.f6015d;
         if (uVar.f28346c) {
             z2 = true;
@@ -208,9 +208,9 @@ public final class c extends x0.n implements y, o, h1, f1, r1.e, r1.g, e1, x, p,
             if ((((x0.n) aVarA.S.f6750f).f35304d & 32) != 0) {
                 while (nVar2 != null) {
                     if ((nVar2.f35303c & 32) != 0) {
-                        ?? F = nVar2;
-                        ?? fVar = 0;
-                        while (F != 0) {
+                        x0.n F = nVar2;
+                        n0.f fVar = null;
+                        while (F != null) {
                             if (F instanceof r1.e) {
                                 r1.e eVar = (r1.e) F;
                                 if (eVar.R().f(hVar)) {
@@ -228,12 +228,12 @@ public final class c extends x0.n implements y, o, h1, f1, r1.e, r1.g, e1, x, p,
                                         if (i4 == 1) {
                                             F = nVar3;
                                         } else {
-                                            if (fVar == 0) {
+                                            if (fVar == null) {
                                                 fVar = new n0.f(new x0.n[16]);
                                             }
-                                            if (F != 0) {
+                                            if (F != null) {
                                                 fVar.b(F);
-                                                F = 0;
+                                                F = null;
                                             }
                                             fVar.b(nVar3);
                                         }
