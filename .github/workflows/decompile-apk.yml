@@ -1,0 +1,64 @@
+name: Recuperar código do APK (JADX)
+
+on:
+  workflow_dispatch:
+    inputs:
+      apk_url:
+        description: "URL pública e direta do arquivo .apks (ou .apk)"
+        required: true
+        type: string
+
+permissions:
+  contents: read
+
+jobs:
+  decompile:
+    name: Decompilar APK e exportar recursos
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - name: Baixar pacote fornecido
+        env:
+          APK_URL: ${{ inputs.apk_url }}
+        run: |
+          set -euo pipefail
+          mkdir -p input
+          curl --fail --location --retry 3 --retry-delay 2 \
+            --max-time 900 "$APK_URL" -o input/mchost.apks
+          file input/mchost.apks
+          unzip -t input/mchost.apks
+
+      - name: Preparar Java
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: "21"
+
+      - name: Baixar JADX
+        run: |
+          set -euo pipefail
+          curl --fail --location --retry 3 \
+            https://github.com/skylot/jadx/releases/download/v1.5.7/jadx-1.5.7.zip \
+            -o /tmp/jadx.zip
+          mkdir -p /tmp/jadx
+          unzip -q /tmp/jadx.zip -d /tmp/jadx
+          chmod +x /tmp/jadx/bin/jadx
+
+      - name: Decompilar DEX e recursos
+        run: |
+          set -euo pipefail
+          mkdir -p recovered
+          /tmp/jadx/bin/jadx --threads-count 2 \
+            --export-gradle --export-gradle-type android-app \
+            -d recovered/project input/mchost.apks \
+            2>&1 | tee recovered/jadx.log
+          test -d recovered/project
+          find recovered/project -type f | wc -l | tee recovered/file-count.txt
+
+      - name: Guardar resultado como artefato
+        uses: actions/upload-artifact@v4
+        with:
+          name: mchost-decompilado-jadx
+          path: recovered/
+          if-no-files-found: error
+          retention-days: 14
