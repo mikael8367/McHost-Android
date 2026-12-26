@@ -184,9 +184,9 @@ public abstract class w0 extends o0 implements q1.g0, q1.r, c1 {
         Object objN0 = null;
         for (x0.n nVar = (i1) aVar.S.f6749e; nVar != null; nVar = nVar.f35305e) {
             if ((nVar.f35303c & 64) != 0) {
-                ?? F = nVar;
-                ?? fVar = 0;
-                while (F != 0) {
+                x0.n F = nVar;
+                n0.f fVar = null;
+                while (F != null) {
                     if (F instanceof e1) {
                         objN0 = ((e1) F).n0(objN0);
                     } else if ((F.f35303c & 64) != 0 && (F instanceof n)) {
@@ -201,12 +201,12 @@ public abstract class w0 extends o0 implements q1.g0, q1.r, c1 {
                                 if (i4 == 1) {
                                     F = nVar2;
                                 } else {
-                                    if (fVar == 0) {
+                                    if (fVar == null) {
                                         fVar = new n0.f(new x0.n[16]);
                                     }
-                                    if (F != 0) {
+                                    if (F != null) {
                                         fVar.b(F);
-                                        F = 0;
+                                        F = null;
                                     }
                                     fVar.b(nVar2);
                                 }
@@ -406,9 +406,9 @@ public abstract class w0 extends o0 implements q1.g0, q1.r, c1 {
                 nVarE0 = E0();
                 for (x0.n nVarG1 = G0(zS); nVarG1 != null && (nVarG1.f35304d & 128) != 0; nVarG1 = nVarG1.f35306f) {
                     if ((nVarG1.f35303c & 128) != 0) {
-                        ?? F = nVarG1;
-                        ?? fVar = 0;
-                        while (F != 0) {
+                        x0.n F = nVarG1;
+                        n0.f fVar = null;
+                        while (F != null) {
                             if (F instanceof x) {
                                 ((x) F).m(this.f30210c);
                             } else if ((F.f35303c & 128) != 0 && (F instanceof n)) {
@@ -423,12 +423,12 @@ public abstract class w0 extends o0 implements q1.g0, q1.r, c1 {
                                         if (i4 == 1) {
                                             F = nVar;
                                         } else {
-                                            if (fVar == 0) {
+                                            if (fVar == null) {
                                                 fVar = new n0.f(new x0.n[16]);
                                             }
-                                            if (F != 0) {
+                                            if (F != null) {
                                                 fVar.b(F);
-                                                F = 0;
+                                                F = null;
                                             }
                                             fVar.b(nVar);
                                         }
@@ -491,9 +491,9 @@ public abstract class w0 extends o0 implements q1.g0, q1.r, c1 {
         }
         for (x0.n nVarG0 = G0(zS); nVarG0 != null && (nVarG0.f35304d & 128) != 0; nVarG0 = nVarG0.f35306f) {
             if ((nVarG0.f35303c & 128) != 0) {
-                ?? F = nVarG0;
-                ?? fVar = 0;
-                while (F != 0) {
+                x0.n F = nVarG0;
+                n0.f fVar = null;
+                while (F != null) {
                     if (F instanceof x) {
                         ((x) F).a0(this);
                     } else if ((F.f35303c & 128) != 0 && (F instanceof n)) {
@@ -508,12 +508,12 @@ public abstract class w0 extends o0 implements q1.g0, q1.r, c1 {
                                 if (i4 == 1) {
                                     F = nVar;
                                 } else {
-                                    if (fVar == 0) {
+                                    if (fVar == null) {
                                         fVar = new n0.f(new x0.n[16]);
                                     }
-                                    if (F != 0) {
+                                    if (F != null) {
                                         fVar.b(F);
-                                        F = 0;
+                                        F = null;
                                     }
                                     fVar.b(nVar);
                                 }
@@ -650,9 +650,9 @@ public abstract class w0 extends o0 implements q1.g0, q1.r, c1 {
                 if (zS || (nVarE0 = nVarE0.f35305e) != null) {
                     for (x0.n nVarG0 = G0(zS); nVarG0 != null && (nVarG0.f35304d & 4) != 0; nVarG0 = nVarG0.f35306f) {
                         if ((nVarG0.f35303c & 4) != 0) {
-                            ?? F = nVarG0;
-                            ?? fVar = 0;
-                            while (F != 0) {
+                            x0.n F = nVarG0;
+                            n0.f fVar = null;
+                            while (F != null) {
                                 if (F instanceof o) {
                                     ((o) F).L();
                                 } else if ((F.f35303c & 4) != 0 && (F instanceof n)) {
@@ -667,12 +667,12 @@ public abstract class w0 extends o0 implements q1.g0, q1.r, c1 {
                                             if (i4 == 1) {
                                                 F = nVar;
                                             } else {
-                                                if (fVar == 0) {
+                                                if (fVar == null) {
                                                     fVar = new n0.f(new x0.n[16]);
                                                 }
-                                                if (F != 0) {
+                                                if (F != null) {
                                                     fVar.b(F);
-                                                    F = 0;
+                                                    F = null;
                                                 }
                                                 fVar.b(nVar);
                                             }
@@ -744,11 +744,11 @@ public abstract class w0 extends o0 implements q1.g0, q1.r, c1 {
         }
         switch (dVar.f31796a) {
             case 1:
-                ?? F = nVar;
-                ?? fVar = 0;
+                x0.n F = nVar;
+                n0.f fVar = null;
                 while (true) {
                     int i4 = 0;
-                    if (F == 0) {
+                    if (F == null) {
                         z10 = false;
                     } else {
                         if (F instanceof f1) {
@@ -764,12 +764,12 @@ public abstract class w0 extends o0 implements q1.g0, q1.r, c1 {
                                     if (i4 == 1) {
                                         F = nVar2;
                                     } else {
-                                        if (fVar == 0) {
+                                        if (fVar == null) {
                                             fVar = new n0.f(new x0.n[16]);
                                         }
-                                        if (F != 0) {
+                                        if (F != null) {
                                             fVar.b(F);
-                                            F = 0;
+                                            F = null;
                                         }
                                         fVar.b(nVar2);
                                     }
