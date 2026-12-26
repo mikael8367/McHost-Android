@@ -1,4 +1,4 @@
-name: Android - compilar APK
+name: Android - compilar APK do código recuperado
 
 on:
   workflow_dispatch:
@@ -6,55 +6,107 @@ on:
     branches:
       - main
     paths:
-      - "app/**"
-      - "gradle/**"
-      - "*.gradle"
-      - "*.gradle.kts"
-      - "gradlew"
-      - "gradle.properties"
-      - "settings.gradle"
-      - "settings.gradle.kts"
+      - "recovered/base/**"
+      - ".github/workflows/android-build.yml"
 
 permissions:
   contents: read
 
+concurrency:
+  group: mchost-android-build
+  cancel-in-progress: false
+
 jobs:
   build:
-    name: Compilar projeto Android
+    name: Compilar fontes recuperadas
     runs-on: ubuntu-latest
-    timeout-minutes: 45
+    timeout-minutes: 60
     steps:
       - name: Baixar repositório
         uses: actions/checkout@v4
 
-      - name: Verificar projeto Gradle
+      - name: Validar projeto recuperado
+        shell: bash
         run: |
           set -euo pipefail
-          if [ ! -f gradlew ]; then
-            echo "::error::Ainda não existe gradlew. Primeiro precisamos reconstruir/exportar e corrigir o projeto Android."
-            exit 1
-          fi
-          chmod +x gradlew
+          test -f recovered/base/settings.gradle
+          test -f recovered/base/build.gradle
+          test -f recovered/base/app/build.gradle
+          test -f recovered/base/app/src/main/AndroidManifest.xml
+          test -d recovered/base/app/src/main/java
+          echo "Projeto Gradle decompilado localizado em recovered/base."
+          echo "Este build usa somente os arquivos do repositório; não baixa APK pronto."
 
-      - name: Configurar Java
+      - name: Configurar Java 17
         uses: actions/setup-java@v4
         with:
           distribution: temurin
           java-version: "17"
 
-      - name: Configurar Android SDK
+      - name: Configurar Gradle
+        uses: gradle/actions/setup-gradle@v4
+        with:
+          gradle-version: "8.11.1"
+
+      - name: Configurar Android SDK 36
         uses: android-actions/setup-android@v3
 
-      - name: Compilar APK de depuração
-        run: ./gradlew --no-daemon --stacktrace assembleDebug
+      - name: Instalar plataforma e ferramentas Android
+        run: |
+          sdkmanager "platforms;android-36" "build-tools;36.0.0"
+          yes | sdkmanager --licenses >/dev/null || true
 
-      - name: Executar testes unitários disponíveis
-        run: ./gradlew --no-daemon testDebugUnitTest
+      - name: Integrar bibliotecas nativas recuperadas, se existirem
+        shell: bash
+        run: |
+          set -euo pipefail
+          mkdir -p recovered/base/app/src/main/jniLibs/arm64-v8a
+          count=0
+          while IFS= read -r -d '' lib; do
+            cp "$lib" recovered/base/app/src/main/jniLibs/arm64-v8a/
+            count=$((count + 1))
+          done < <(find recovered/split_config.arm64_v8a -type f -name '*.so' -print0 2>/dev/null || true)
+          echo "Bibliotecas ARM64 encontradas e copiadas: $count"
 
-      - name: Publicar APK como artefato
+      - name: Compilar APK de depuração a partir do código
+        id: build
+        shell: bash
+        run: |
+          set -o pipefail
+          gradle -p recovered/base --no-daemon --stacktrace clean assembleDebug 2>&1 | tee build-output.log
+
+      - name: Executar testes unitários, se configurados
+        if: success()
+        shell: bash
+        run: |
+          gradle -p recovered/base --no-daemon testDebugUnitTest
+
+      - name: Verificar APK gerado
+        if: success()
+        shell: bash
+        run: |
+          set -euo pipefail
+          find recovered/base -type f -path '*/build/outputs/apk/*/*.apk' -print
+          test -n "$(find recovered/base -type f -path '*/build/outputs/apk/*/*.apk' -print -quit)"
+          while IFS= read -r apk; do
+            test -s "$apk"
+            echo "APK gerado: $apk ($(stat -c%s "$apk") bytes)"
+          done < <(find recovered/base -type f -path '*/build/outputs/apk/*/*.apk' -print)
+
+      - name: Publicar APK gerado
+        if: success()
         uses: actions/upload-artifact@v4
         with:
-          name: mchost-android-debug
-          path: "**/build/outputs/apk/debug/*.apk"
+          name: mchost-apk-compilado-do-codigo
+          path: recovered/base/**/build/outputs/apk/**/*.apk
           if-no-files-found: error
+          retention-days: 14
+
+      - name: Guardar log da compilação
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: mchost-build-log
+          path: build-output.log
+          if-no-files-found: ignore
           retention-days: 14
