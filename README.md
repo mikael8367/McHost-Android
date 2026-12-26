@@ -1,29 +1,35 @@
 # McHost Android
 
-Projeto independente para estudar o funcionamento de hospedagem de servidores Minecraft em dispositivos Android e desenvolver uma implementação própria.
-
-## Objetivos
-
-- Analisar tecnicamente o APK do McHost fornecido pelo usuário.
-- Identificar componentes e tecnologias relevantes para executar servidores Minecraft no Android.
-- Pesquisar alternativas compatíveis com Android e as licenças de cada dependência.
-- Desenvolver uma aplicação própria, sem reutilizar código ou recursos proprietários sem autorização.
-- Priorizar compatibilidade com dispositivos Android modestos e operação local.
+Projeto de recuperação técnica e reconstrução de uma aplicação Android para gerenciamento de servidores Minecraft.
 
 ## Estado atual
 
-- Repositório inicializado.
-- APK original ainda não foi fornecido para análise.
-- Nenhuma implementação ou compatibilidade foi validada até o momento.
+- Repositório na branch `main`.
+- Pacote original recebido: `McHost_v1.2.110(113).apks`.
+- Análise estática inicial documentada em [docs/ANALISE_APK.md](docs/ANALISE_APK.md).
+- Nenhum código-fonte original integral foi recuperado até agora.
+- Nenhum projeto Android Gradle compilável foi confirmado ainda.
 
-## Próximas etapas
+## Workflows
 
-1. Receber o APK original.
-2. Fazer análise estática de metadados, manifesto, bibliotecas e recursos.
-3. Documentar achados verificáveis e riscos de licença/segurança.
-4. Definir arquitetura própria.
-5. Implementar por etapas e executar testes.
+### Recuperar código aproximado
 
-## Aviso
+O workflow **Recuperar código do APK (JADX)** recebe uma URL pública direta de um arquivo `.apks` ou `.apk`, executa JADX e disponibiliza fontes/recursos decompilados como artefato por 14 dias. O resultado é aproximado e pode conter erros.
 
-Este projeto não é afiliado à FatFrog nem ao McHost. A análise deve respeitar direitos autorais, termos aplicáveis e permissões do desenvolvedor. Não publique APKs proprietários, chaves, credenciais ou dados privados neste repositório.
+Não coloque APK proprietário, tokens ou credenciais no repositório. Use somente um arquivo que você tem direito de analisar e mantenha a URL de entrada sob seu controle.
+
+### Compilar APK
+
+O workflow **Android - compilar APK** compila `assembleDebug` e executa testes unitários quando existir um projeto Gradle com `gradlew`. Neste momento ele ainda não poderá gerar APK porque o repositório não contém esse projeto. Isso é intencional: não vamos fingir que fontes decompiladas já formam um aplicativo recompilável.
+
+## Análise inicial verificada
+
+Veja [docs/ANALISE_APK.md](docs/ANALISE_APK.md) para inventário, tecnologias indicadas, bibliotecas ARM64, hashes e limitações.
+
+## Regras
+
+Consulte [AGENTS.md](AGENTS.md). Em resumo: somente `main`, sem exclusões sem autorização, sem APK gerado sem pedido explícito e revisão profunda de bugs antes de concluir tarefas.
+
+## Direitos e licenças
+
+A decompilação não substitui o código-fonte original e não concede direitos sobre bibliotecas ou recursos de terceiros. Verifique licenças e autorizações antes de reutilizar ou redistribuir qualquer componente. Não publique binários proprietários, credenciais ou dados privados.
