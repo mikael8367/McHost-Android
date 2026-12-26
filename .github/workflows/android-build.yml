@@ -187,15 +187,7 @@ jobs:
               else:
                   mapping[key] = reference
 
-          r_java = Path('recovered/base/app/src/main/java/com/fatfrog/mchost/R.java')
-          if not r_java.is_file():
-              raise SystemExit('R.java recuperado não foi encontrado para mapear os recursos.')
-          source = r_java.read_text(encoding='utf-8', errors='replace')
-          for match in re.finditer(r'public static final class\s+([A-Za-z0-9_]+)\s*\{(.*?)\n\s*\}', source, re.S):
-              resource_type, body = match.groups()
-              for name, resource_id in re.findall(r'public static final int\s+([A-Za-z0-9_]+)\s*=\s*(0x[0-9a-fA-F]+)\s*;', body):
-                  add(resource_id, f'@{resource_type}/{name}', str(r_java))
-
+          # public.xml preserva os nomes reais; R.java do JADX pode trocar pontos por sublinhados.
           public_files = list(Path('recovered').glob('**/app/src/main/res/values*/public.xml'))
           for public_file in public_files:
               try:
@@ -210,9 +202,18 @@ jobs:
                       add(resource_id, f'@{resource_type}/{name}', str(public_file))
 
           if conflicts:
-              print('Conflitos no mapa de IDs; nenhuma referência foi alterada:')
+              print('Conflitos entre tabelas public.xml; nenhuma referência foi alterada:')
               print('\n'.join(conflicts[:100]))
               raise SystemExit(1)
+
+          r_java = Path('recovered/base/app/src/main/java/com/fatfrog/mchost/R.java')
+          if not r_java.is_file():
+              raise SystemExit('R.java recuperado não foi encontrado para mapear os recursos.')
+          source = r_java.read_text(encoding='utf-8', errors='replace')
+          for match in re.finditer(r'public static final class\s+([A-Za-z0-9_]+)\s*\{(.*?)\n\s*\}', source, re.S):
+              resource_type, body = match.groups()
+              for name, resource_id in re.findall(r'public static final int\s+([A-Za-z0-9_]+)\s*=\s*(0x[0-9a-fA-F]+)\s*;', body):
+                  mapping.setdefault(resource_id.lower(), f'@{resource_type}/{name}')
 
           numeric = re.compile(r'0x7f[0-9a-fA-F]{6}')
           changed_files = 0
