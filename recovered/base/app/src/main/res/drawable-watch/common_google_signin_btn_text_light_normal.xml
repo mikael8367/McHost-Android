@@ -12,6 +12,6 @@
     <item android:left="15dp">
         <bitmap
             android:gravity="center"
-            android:src="0x7f080078"/>
+            android:src="@drawable/googleg_standard_color_18"/>
     </item>
 </layer-list>

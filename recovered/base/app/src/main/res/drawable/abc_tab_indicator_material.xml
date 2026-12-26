@@ -2,6 +2,6 @@
 <selector xmlns:android="http://schemas.android.com/apk/res/android">
     <item
         android:state_selected="true"
-        android:drawable="0x7f080044"/>
+        android:drawable="@drawable/abc_tab_indicator_mtrl_alpha"/>
     <item android:drawable="@android:color/transparent"/>
 </selector>
