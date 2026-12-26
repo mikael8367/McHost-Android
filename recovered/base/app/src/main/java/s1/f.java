@@ -76,9 +76,9 @@ public abstract class f {
             if ((((x0.n) aVarA.S.f6750f).f35304d & 262144) != 0) {
                 while (nVar2 != null) {
                     if ((nVar2.f35303c & 262144) != 0) {
-                        ?? F = nVar2;
-                        ?? fVar = 0;
-                        while (F != 0) {
+                        x0.n F = nVar2;
+                        n0.f fVar = null;
+                        while (F != null) {
                             boolean zBooleanValue = true;
                             if (F instanceof k1) {
                                 k1 k1Var = (k1) F;
@@ -101,12 +101,12 @@ public abstract class f {
                                             if (i4 == 1) {
                                                 F = nVar3;
                                             } else {
-                                                if (fVar == 0) {
+                                                if (fVar == null) {
                                                     fVar = new n0.f(new x0.n[16]);
                                                 }
-                                                if (F != 0) {
+                                                if (F != null) {
                                                     fVar.b(F);
-                                                    F = 0;
+                                                    F = null;
                                                 }
                                                 fVar.b(nVar3);
                                             }
@@ -170,14 +170,14 @@ public abstract class f {
             fVar.b(nVar2);
         }
         while (fVar.k()) {
-            ?? F = (x0.n) fVar.m(fVar.f28283c - 1);
+            x0.n F = (x0.n) fVar.m(fVar.f28283c - 1);
             if ((F.f35304d & 262144) == 0) {
                 b(fVar, F);
             } else {
-                while (F != 0) {
+                while (F != null) {
                     if ((F.f35303c & 262144) != 0) {
-                        ?? fVar2 = 0;
-                        while (F != 0) {
+                        n0.f fVar2 = null;
+                        while (F != null) {
                             if (F instanceof k1) {
                                 k1 k1Var = (k1) F;
                                 if (!((z0.c.f36888a.equals(k1Var.l()) && x0.a.a(dVar, k1Var)) ? ((Boolean) cVar.invoke(k1Var)).booleanValue() : true)) {
@@ -196,12 +196,12 @@ public abstract class f {
                                             if (i4 == 1) {
                                                 F = nVar3;
                                             } else {
-                                                if (fVar2 == 0) {
+                                                if (fVar2 == null) {
                                                     fVar2 = new n0.f(new x0.n[16]);
                                                 }
-                                                if (F != 0) {
+                                                if (F != null) {
                                                     fVar2.b(F);
-                                                    F = 0;
+                                                    F = null;
                                                 }
                                                 fVar2.b(nVar3);
                                             }
@@ -268,9 +268,9 @@ public abstract class f {
                 while (true) {
                     if (nVar4 != null) {
                         if ((nVar4.f35303c & 262144) != 0) {
-                            ?? F = nVar4;
-                            ?? fVar2 = 0;
-                            while (F != 0) {
+                            x0.n F = nVar4;
+                            n0.f fVar2 = null;
+                            while (F != null) {
                                 if (F instanceof k1) {
                                     k1 k1Var = (k1) F;
                                     kVar.getClass();
@@ -294,12 +294,12 @@ public abstract class f {
                                             if (i4 == 1) {
                                                 F = nVar5;
                                             } else {
-                                                if (fVar2 == 0) {
+                                                if (fVar2 == null) {
                                                     fVar2 = new n0.f(new x0.n[16]);
                                                 }
-                                                if (F != 0) {
+                                                if (F != null) {
                                                     fVar2.b(F);
-                                                    F = 0;
+                                                    F = null;
                                                 }
                                                 fVar2.b(nVar5);
                                             }
