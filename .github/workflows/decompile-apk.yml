@@ -27,10 +27,57 @@ jobs:
             *) echo "::error::A URL precisa usar HTTPS."; exit 1 ;;
           esac
           mkdir -p input
+
+          # MediaFire fornece uma página intermediária. Buscamos nela o link
+          # temporário do botão oficial de download, sem fixar URL assinada.
+          if [[ "$APK_URL" == *mediafire.com/file/* ]]; then
+            curl --proto '=https' --proto-redir '=https' \
+              --fail --location --retry 3 --retry-delay 2 \
+              --max-time 180 "$APK_URL" -o input/mediafire.html
+
+            python3 - <<'PY'
+          from html.parser import HTMLParser
+          from urllib.parse import urlparse
+          from pathlib import Path
+
+          class DownloadLinkParser(HTMLParser):
+              def __init__(self):
+                  super().__init__()
+                  self.url = None
+              def handle_starttag(self, tag, attrs):
+                  if tag.lower() != "a":
+                      return
+                  attrs = dict(attrs)
+                  if attrs.get("id") == "downloadButton":
+                      self.url = attrs.get("href")
+
+          parser = DownloadLinkParser()
+          parser.feed(Path("input/mediafire.html").read_text(encoding="utf-8", errors="replace"))
+          if not parser.url:
+              raise SystemExit("Não foi encontrado o botão oficial de download do MediaFire.")
+          parsed = urlparse(parser.url)
+          if parsed.scheme != "https" or not (parsed.hostname or "").endswith(".mediafire.com"):
+              raise SystemExit("O endereço de download retornado pelo MediaFire não passou na validação HTTPS/domínio.")
+          Path("input/download-url.txt").write_text(parser.url, encoding="utf-8")
+          PY
+            DOWNLOAD_URL="$(cat input/download-url.txt)"
+          else
+            DOWNLOAD_URL="$APK_URL"
+          fi
+
           curl --proto '=https' --proto-redir '=https' \
             --fail --location --retry 3 --retry-delay 2 \
-            --max-time 900 "$APK_URL" -o input/mchost.apks
+            --max-time 900 "$DOWNLOAD_URL" -o input/mchost.apks
           file input/mchost.apks
+          python3 - <<'PY'
+          from pathlib import Path
+          p = Path("input/mchost.apks")
+          with p.open("rb") as f:
+              signature = f.read(4)
+          if signature != b"PK\\x03\\x04":
+              raise SystemExit("O download não parece ser um arquivo ZIP/APKS válido.")
+          print(f"Pacote recebido: {p.stat().st_size} bytes")
+          PY
           unzip -t input/mchost.apks
 
       - name: Preparar Java
