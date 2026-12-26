@@ -85,9 +85,9 @@ public final class v implements u6.g, ActivityRetainedComponentBuilder, q1.b1, a
             if ((nVar.f35304d & 256) != 0) {
                 while (nVar != null) {
                     if ((nVar.f35303c & 256) != 0) {
-                        ?? F = nVar;
-                        ?? fVar = 0;
-                        while (F != 0) {
+                        x0.n F = nVar;
+                        n0.f fVar = null;
+                        while (F != null) {
                             if (F instanceof p) {
                                 p pVar = (p) F;
                                 pVar.D(f.z(pVar, 256));
@@ -103,12 +103,12 @@ public final class v implements u6.g, ActivityRetainedComponentBuilder, q1.b1, a
                                         if (i10 == 1) {
                                             F = nVar2;
                                         } else {
-                                            if (fVar == 0) {
+                                            if (fVar == null) {
                                                 fVar = new n0.f(new x0.n[16]);
                                             }
-                                            if (F != 0) {
+                                            if (F != null) {
                                                 fVar.b(F);
-                                                F = 0;
+                                                F = null;
                                             }
                                             fVar.b(nVar2);
                                         }
