@@ -114,17 +114,31 @@ jobs:
         run: |
           set -euo pipefail
           mkdir -p recovered
+          failed=0
           while IFS= read -r -d '' apk; do
             name="$(basename "$apk" .apk)"
             echo "::group::Decompilando $name"
+            set +e
             /tmp/jadx/bin/jadx --threads-count 2 \
               --export-gradle --export-gradle-type android-app \
               -d "recovered/$name" "$apk" \
               2>&1 | tee "recovered/$name-jadx.log"
+            jadx_status=${PIPESTATUS[0]}
+            set -e
+            if [ "$jadx_status" -ne 0 ]; then
+              echo "::warning::JADX terminou com código $jadx_status em $name; mantendo os arquivos parciais e continuando."
+              printf 'JADX exit code: %s (saída parcial preservada)\n' "$jadx_status" > "recovered/$name-status.txt"
+              failed=$((failed + 1))
+            else
+              printf 'JADX exit code: 0\n' > "recovered/$name-status.txt"
+            fi
             echo "::endgroup::"
           done < <(find input/apks -type f -name '*.apk' -print0 | sort -z)
           find recovered -type f | wc -l | tee recovered/file-count.txt
-          test -n "$(find recovered -type f -name '*.java' -print -quit)"
+          java_count="$(find recovered -type f -name '*.java' | wc -l)"
+          echo "Arquivos Java recuperados: $java_count"
+          echo "APKs com avisos/erros do JADX: $failed"
+          test "$java_count" -gt 0
 
       - name: Salvar código recuperado no repositório
         env:
