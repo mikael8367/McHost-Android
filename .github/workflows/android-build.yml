@@ -1,0 +1,60 @@
+name: Android - compilar APK
+
+on:
+  workflow_dispatch:
+  push:
+    branches:
+      - main
+    paths:
+      - "app/**"
+      - "gradle/**"
+      - "*.gradle"
+      - "*.gradle.kts"
+      - "gradlew"
+      - "gradle.properties"
+      - "settings.gradle"
+      - "settings.gradle.kts"
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    name: Compilar projeto Android
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - name: Baixar repositório
+        uses: actions/checkout@v4
+
+      - name: Verificar projeto Gradle
+        run: |
+          set -euo pipefail
+          if [ ! -f gradlew ]; then
+            echo "::error::Ainda não existe gradlew. Primeiro precisamos reconstruir/exportar e corrigir o projeto Android."
+            exit 1
+          fi
+          chmod +x gradlew
+
+      - name: Configurar Java
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: "17"
+
+      - name: Configurar Android SDK
+        uses: android-actions/setup-android@v3
+
+      - name: Compilar APK de depuração
+        run: ./gradlew --no-daemon --stacktrace assembleDebug
+
+      - name: Executar testes unitários disponíveis
+        run: ./gradlew --no-daemon testDebugUnitTest
+
+      - name: Publicar APK como artefato
+        uses: actions/upload-artifact@v4
+        with:
+          name: mchost-android-debug
+          path: "**/build/outputs/apk/debug/*.apk"
+          if-no-files-found: error
+          retention-days: 14
