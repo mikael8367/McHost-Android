@@ -104,6 +104,22 @@ jobs:
           print('XML bem-formado; todos os itens de plurals possuem quantity.')
           PY
 
+      - name: Testar recursos com AAPT2 independente
+        shell: bash
+        run: |
+          set -uo pipefail
+          AAPT2="$ANDROID_HOME/build-tools/36.0.0/aapt2"
+          test -x "$AAPT2"
+          "$AAPT2" version
+          mkdir -p /tmp/mchost-aapt2-check
+          if "$AAPT2" compile --dir recovered/base/app/src/main/res -o /tmp/mchost-aapt2-check/resources.zip; then
+            echo "AAPT2 independente compilou os recursos sem erro."
+          else
+            code=$?
+            echo "AAPT2 independente também falhou (código $code)."
+            exit "$code"
+          fi
+
       - name: Compilar APK de depuração a partir do código
         shell: bash
         run: |
