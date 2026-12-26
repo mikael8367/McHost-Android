@@ -63,7 +63,7 @@ public final class g0 {
             }
             w0Var = w0Var.G;
             kotlin.jvm.internal.m.c(w0Var);
-            if (w0Var.equals(g0Var.f31819a.g())) {
+            if (w0Var.equals(((a) g0Var.f31819a).g())) {
                 int iQ = nVar instanceof q1.n ? x2.q(c1.c.e(jA)) : x2.q(c1.c.d(jA));
                 if (map.containsKey(nVar)) {
                     int iIntValue = ((Number) wf.z.m0(nVar, map)).intValue();
@@ -114,7 +114,7 @@ public final class g0 {
     /* JADX WARN: Type inference failed for: r0v1, types: [q1.q0, s1.a] */
     public final void f() {
         this.f31820b = true;
-        ?? r7 = this.f31819a;
+        a r7 = (a) this.f31819a;
         a aVarH = r7.h();
         if (aVarH == null) {
             return;
@@ -138,7 +138,7 @@ public final class g0 {
         HashMap map = this.f31827i;
         map.clear();
         b0.d dVar = new b0.d(this, 24);
-        ?? r7 = this.f31819a;
+        a r7 = (a) this.f31819a;
         r7.e(dVar);
         map.putAll(b(r7.g()));
         this.f31820b = false;
@@ -157,8 +157,8 @@ public final class g0 {
         g0 g0VarA;
         g0 g0VarA2;
         boolean zD = d();
-        ?? r7 = this.f31819a;
-        ?? r10 = r7;
+        a r7 = (a) this.f31819a;
+        a r10 = r7;
         if (!zD) {
             a aVarH = r7.h();
             if (aVarH == null) {
@@ -185,7 +185,7 @@ public final class g0 {
                     g0VarA2.h();
                 }
                 a aVarH3 = aVar.h();
-                r10 = (aVarH3 == null || (g0VarA = aVarH3.a()) == null) ? 0 : g0VarA.f31826h;
+                r10 = (aVarH3 == null || (g0VarA = aVarH3.a()) == null) ? null : g0VarA.f31826h;
             }
         }
         this.f31826h = r10;
