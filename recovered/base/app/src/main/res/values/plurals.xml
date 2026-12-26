@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <plurals name="c109t_taste_title">
-        <item quantity="one">You&apos;re back! %1$d day of Premium on us</item>
-        <item quantity="other">You&apos;re back! %1$d days of Premium on us</item>
+        <item quantity="one">You\'re back! %1$d day of Premium on us</item>
+        <item quantity="other">You\'re back! %1$d days of Premium on us</item>
     </plurals>
     <plurals name="n_chunks">
         <item quantity="one">%1$d chunk</item>
