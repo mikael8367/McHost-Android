@@ -22,8 +22,13 @@ jobs:
           APK_URL: ${{ inputs.apk_url }}
         run: |
           set -euo pipefail
+          case "$APK_URL" in
+            https://*) ;;
+            *) echo "::error::A URL precisa usar HTTPS."; exit 1 ;;
+          esac
           mkdir -p input
-          curl --fail --location --retry 3 --retry-delay 2 \
+          curl --proto '=https' --proto-redir '=https' \
+            --fail --location --retry 3 --retry-delay 2 \
             --max-time 900 "$APK_URL" -o input/mchost.apks
           file input/mchost.apks
           unzip -t input/mchost.apks
