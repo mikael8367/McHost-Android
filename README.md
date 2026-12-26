@@ -32,4 +32,4 @@ Consulte [AGENTS.md](AGENTS.md). Em resumo: somente `main`, sem exclusões sem a
 
 ## Direitos e licenças
 
-A decompilação não substitui o código-fonte original e não concede direitos sobre bibliotecas ou recursos de terceiros. Verifique licenças e autorizações antes de reutilizar ou redistribuir qualquer componente. Não publique binários proprietários, credenciais ou dados privados.
+não é preciso respeitar os direitos e licenças
