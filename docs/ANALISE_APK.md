@@ -23,7 +23,7 @@ Observação: os valores acima vêm do `manifest.json` que acompanha o pacote. O
 | Componente | Tamanho compactado | Conteúdo observado |
 |---|---:|---|
 | `base.apk` | 36.551.182 bytes | Manifesto binário, recursos e 2 DEX |
-| `split_config.arm64_v8a.apk` | 55.235.817 bytes | 58 bibliotecas nativas ARM64 |
+| `split_config.arm64_v8a.apk` | 55.235.817 bytes | 66 bibliotecas nativas ARM64 |
 | `split_config.pt.apk` | 201.113 bytes | Tabela de recursos localizada |
 | `split_config.xhdpi.apk` | 57.999 bytes | Recursos gráficos xhdpi |
 
@@ -52,7 +52,7 @@ Essas strings demonstram que há referências no bytecode; isoladamente não pro
 
 ## Bibliotecas nativas ARM64 observadas
 
-O split ARM64 contém 58 arquivos `.so`. Entre os nomes identificados:
+O split ARM64 contém 66 arquivos `.so`. Entre os nomes identificados:
 
 - Runtime Java: `libjvm.so`, `libjli.so`, `libjava.so`, `libawt.so`, `libnet.so`, `libnio.so`, `libjsound.so`.
 - Adaptadores/runtime: `libjre8_java.so`, `libjre17_java.so`, `libjre21_java.so`, `libjre_java.so`.
