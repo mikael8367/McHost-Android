@@ -121,9 +121,9 @@ public final class h extends kotlin.jvm.internal.n implements kg.e {
                     if ((nVar.f35304d & 16) != 0) {
                         while (nVar != null) {
                             if ((nVar.f35303c & 16) != 0) {
-                                ?? F = nVar;
-                                ?? fVar = 0;
-                                while (F != 0) {
+                                x0.n F = nVar;
+                                n0.f fVar = null;
+                                while (F != null) {
                                     if (F instanceof f1) {
                                         ((f1) F).j0();
                                     } else if ((F.f35303c & 16) != 0 && (F instanceof n)) {
@@ -138,12 +138,12 @@ public final class h extends kotlin.jvm.internal.n implements kg.e {
                                                 if (i4 == 1) {
                                                     F = nVar2;
                                                 } else {
-                                                    if (fVar == 0) {
+                                                    if (fVar == null) {
                                                         fVar = new n0.f(new x0.n[16]);
                                                     }
-                                                    if (F != 0) {
+                                                    if (F != null) {
                                                         fVar.b(F);
-                                                        F = 0;
+                                                        F = null;
                                                     }
                                                     fVar.b(nVar2);
                                                 }
@@ -168,9 +168,9 @@ public final class h extends kotlin.jvm.internal.n implements kg.e {
                 if ((nVar3.f35304d & 32768) != 0) {
                     while (nVar3 != null) {
                         if ((nVar3.f35303c & 32768) != 0) {
-                            ?? F2 = nVar3;
-                            ?? fVar2 = 0;
-                            while (F2 != 0) {
+                            x0.n F2 = nVar3;
+                            n0.f fVar2 = null;
+                            while (F2 != null) {
                                 if (F2 instanceof l) {
                                     x0.n nVar4 = ((x0.n) ((l) F2)).f35301a;
                                     if (nVar4.I) {
@@ -190,12 +190,12 @@ public final class h extends kotlin.jvm.internal.n implements kg.e {
                                             if (i10 == 1) {
                                                 F2 = nVar5;
                                             } else {
-                                                if (fVar2 == 0) {
+                                                if (fVar2 == null) {
                                                     fVar2 = new n0.f(new x0.n[16]);
                                                 }
-                                                if (F2 != 0) {
+                                                if (F2 != null) {
                                                     fVar2.b(F2);
-                                                    F2 = 0;
+                                                    F2 = null;
                                                 }
                                                 fVar2.b(nVar5);
                                             }
