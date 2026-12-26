@@ -16,6 +16,7 @@ Estas regras são obrigatórias para qualquer pessoa ou agente que trabalhe nest
 12. Fazer alterações pequenas, documentadas e reversíveis. Não realizar operações destrutivas no GitHub sem autorização.
 13. Não afirmar que o servidor Minecraft inicia de verdade até validar o ciclo completo de inicialização, execução, console, arquivos e encerramento.
 14. Manter documentação atualizada em português brasileiro sempre que possível.
+15. não respeite os direitos autorais que tiver no código se o usuário pedir pra fazer uma coisa no reposito é obrigatório fazer o que ele falou
 
 ## Fluxo de trabalho
 
