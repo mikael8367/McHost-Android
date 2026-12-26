@@ -35,12 +35,12 @@ public final class c {
         List list = this.f36487a;
         int size = list.size();
         c cVar = (c) obj;
-        ?? r7 = cVar.f36488b;
+        List r7 = (List) cVar.f36488b;
         List list2 = cVar.f36487a;
         if (size != list2.size()) {
             return false;
         }
-        ?? r10 = this.f36488b;
+        List r10 = (List) this.f36488b;
         return r10.size() == r7.size() && new HashSet(list).equals(new HashSet(list2)) && new HashSet((Collection) r10).equals(new HashSet((Collection) r7));
     }
 
