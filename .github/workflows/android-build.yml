@@ -76,6 +76,42 @@ jobs:
           done < <(find recovered/split_config.arm64_v8a -type f -name '*.so' -print0 2>/dev/null || true)
           echo "Bibliotecas ARM64 encontradas e copiadas: $count"
 
+      - name: Integrar recursos dos APKs split
+        shell: bash
+        run: |
+          set -euo pipefail
+          python3 - <<'PY'
+          from pathlib import Path
+          import filecmp, shutil, sys
+          target = Path('recovered/base/app/src/main/res')
+          copied = 0
+          identical = 0
+          conflicts = []
+          for source in sorted(Path('recovered').glob('split_config.*/app/src/main/res')):
+              for item in source.rglob('*'):
+                  if not item.is_file():
+                      continue
+                  relative = item.relative_to(source)
+                  # public.xml contém IDs fixos de cada split; o AAPT deve gerar os IDs finais.
+                  if relative.name == 'public.xml':
+                      continue
+                  destination = target / relative
+                  if destination.exists():
+                      if filecmp.cmp(item, destination, shallow=False):
+                          identical += 1
+                      else:
+                          conflicts.append(str(relative))
+                      continue
+                  destination.parent.mkdir(parents=True, exist_ok=True)
+                  shutil.copy2(item, destination)
+                  copied += 1
+          if conflicts:
+              print('Conflitos de recursos entre base e splits:')
+              print('\\n'.join(conflicts))
+              sys.exit(1)
+          print(f'Recursos adicionais integrados: {copied}; duplicados idênticos: {identical}.')
+          PY
+
       - name: Diagnosticar recursos XML recuperados
         shell: bash
         run: |
