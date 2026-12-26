@@ -160,15 +160,15 @@ public final class r extends cg.i implements kg.e {
     /* JADX WARN: Unreachable blocks removed: 2, instructions: 2 */
     @Override // cg.a
     public final Object invokeSuspend(Object obj) throws Throwable {
-        ?? r15;
-        ?? r16;
+        Mutex r15;
+        Mutex r16;
         xe.g gVar;
-        ?? r17;
-        ?? r13;
+        Mutex r17;
+        x r13;
         int i4;
         Object objD;
         xe.g gVar2;
-        ?? r14;
+        x r14;
         int i10;
         int i11;
         p3 p3Var;
@@ -177,7 +177,7 @@ public final class r extends cg.i implements kg.e {
         String str2;
         String str3;
         int i12;
-        ?? r10;
+        x r10;
         xe.g gVar3;
         p3 p3Var2;
         SharedPreferences sharedPreferences;
@@ -189,26 +189,27 @@ public final class r extends cg.i implements kg.e {
         String str4;
         int i14;
         p3 p3Var3;
-        ?? r7;
-        ?? r11;
-        ?? r12;
+        r r7;
+        bg.a r11;
+        int r12;
         String strA2;
         File file2;
         File file3;
         File file4;
         y2 y2Var2;
         String str5;
-        ?? r18;
-        ?? r19;
-        ?? r20;
+        Mutex r18;
+        Mutex r19;
+        x r20;
         y2 y2Var3;
         String str6;
         String str7;
         String str8;
-        ?? r110;
-        ?? r21 = this;
-        r21 = "getBytes(...)";
-        ?? r22 = "live-map-bridge/";
+        Mutex r110;
+        r r21 = this;
+        String getBytesMessage = "getBytes(...)";
+        String bridgeDirPrefix = "live-map-bridge/";
+        int r22;
         bg.a aVar = bg.a.f2840a;
         int i15 = r21.C;
         try {
@@ -216,7 +217,7 @@ public final class r extends cg.i implements kg.e {
                 if (i15 == 0) {
                     n5.y(obj);
                     x xVar = r21.D;
-                    ?? r111 = xVar.f918k;
+                    Mutex r111 = xVar.f918k;
                     r21.f784a = r111;
                     gVar = r21.E;
                     r21.f785b = gVar;
@@ -302,10 +303,10 @@ public final class r extends cg.i implements kg.e {
                                 file2 = new File(p4.w(context, gVar3), "plugins/McHostBridge");
                                 file2.mkdirs();
                                 File filesDir = context.getFilesDir();
-                                StringBuilder sb2 = new StringBuilder("live-map-bridge/");
+                                StringBuilder sb2 = new StringBuilder(bridgeDirPrefix);
                                 Charset charset = sg.a.f32172a;
                                 byte[] bytes = str4.getBytes(charset);
-                                kotlin.jvm.internal.m.e(bytes, "getBytes(...)");
+                                kotlin.jvm.internal.m.e(bytes, getBytesMessage);
                                 sb2.append(c.A(bytes));
                                 file3 = new File(filesDir, sb2.toString());
                                 file3.mkdirs();
@@ -315,13 +316,13 @@ public final class r extends cg.i implements kg.e {
                                 }
                                 File file5 = new File(file3, "connection.key");
                                 byte[] bytes2 = x.a(r10, str4).getBytes(charset);
-                                kotlin.jvm.internal.m.e(bytes2, "getBytes(...)");
+                                kotlin.jvm.internal.m.e(bytes2, getBytesMessage);
                                 x.b(file5, bytes2);
                                 File file6 = new File(file2, "private.path");
                                 String canonicalPath = file3.getCanonicalPath();
                                 kotlin.jvm.internal.m.e(canonicalPath, "getCanonicalPath(...)");
                                 byte[] bytes3 = canonicalPath.getBytes(charset);
-                                kotlin.jvm.internal.m.e(bytes3, "getBytes(...)");
+                                kotlin.jvm.internal.m.e(bytes3, getBytesMessage);
                                 x.b(file6, bytes3);
                                 if (file.exists()) {
                                     x.b(file, bArrN);
@@ -452,10 +453,10 @@ public final class r extends cg.i implements kg.e {
                                                         try {
                                                             file2.mkdirs();
                                                             File filesDir2 = context2.getFilesDir();
-                                                            StringBuilder sb3 = new StringBuilder("live-map-bridge/");
+                                                            StringBuilder sb3 = new StringBuilder(bridgeDirPrefix);
                                                             Charset charset2 = sg.a.f32172a;
                                                             byte[] bytes4 = str4.getBytes(charset2);
-                                                            kotlin.jvm.internal.m.e(bytes4, "getBytes(...)");
+                                                            kotlin.jvm.internal.m.e(bytes4, getBytesMessage);
                                                             sb3.append(c.A(bytes4));
                                                             file3 = new File(filesDir2, sb3.toString());
                                                             file3.mkdirs();
@@ -465,13 +466,13 @@ public final class r extends cg.i implements kg.e {
                                                             }
                                                             File file7 = new File(file3, "connection.key");
                                                             byte[] bytes5 = x.a(r10, str4).getBytes(charset2);
-                                                            kotlin.jvm.internal.m.e(bytes5, "getBytes(...)");
+                                                            kotlin.jvm.internal.m.e(bytes5, getBytesMessage);
                                                             x.b(file7, bytes5);
                                                             File file8 = new File(file2, "private.path");
                                                             String canonicalPath2 = file3.getCanonicalPath();
                                                             kotlin.jvm.internal.m.e(canonicalPath2, "getCanonicalPath(...)");
                                                             byte[] bytes6 = canonicalPath2.getBytes(charset2);
-                                                            kotlin.jvm.internal.m.e(bytes6, "getBytes(...)");
+                                                            kotlin.jvm.internal.m.e(bytes6, getBytesMessage);
                                                             x.b(file8, bytes6);
                                                             if (file.exists() || !kotlin.jvm.internal.m.a(c.A(hg.l.y(file)), strA)) {
                                                                 x.b(file, bArrN);
@@ -507,22 +508,22 @@ public final class r extends cg.i implements kg.e {
                                                                             return vf.r.f34459a;
                                                                         } catch (Exception e12) {
                                                                             e = e12;
-                                                                            r21 = aVar;
+                                                                            r11 = aVar;
                                                                         }
                                                                     } catch (Exception e13) {
                                                                         e = e13;
-                                                                        r21 = aVar;
+                                                                        r11 = aVar;
                                                                         r22 = i13;
                                                                     }
                                                                 } catch (Exception e14) {
                                                                     e = e14;
-                                                                    r21 = aVar;
+                                                                    r11 = aVar;
                                                                     r22 = i13;
                                                                     i12 = i14;
                                                                 }
                                                             } catch (Exception e15) {
                                                                 e = e15;
-                                                                r21 = aVar;
+                                                                r11 = aVar;
                                                                 r22 = i13;
                                                                 i12 = i14;
                                                                 p3Var = p3Var3;
@@ -545,12 +546,12 @@ public final class r extends cg.i implements kg.e {
                                             }
                                         } catch (Exception e20) {
                                             e = e20;
-                                            r21 = aVar;
+                                            r11 = aVar;
                                             r22 = i11;
                                         }
                                     } catch (Exception e21) {
                                         e = e21;
-                                        r21 = aVar;
+                                        r11 = aVar;
                                     }
                                 } catch (Throwable th4) {
                                     try {
@@ -565,7 +566,7 @@ public final class r extends cg.i implements kg.e {
                             }
                         } catch (Exception e23) {
                             e = e23;
-                            r21 = aVar;
+                            r11 = aVar;
                         }
                     } else {
                         if (i15 != 4) {
@@ -678,10 +679,10 @@ public final class r extends cg.i implements kg.e {
                             file2 = new File(p4.w(context3, gVar3), "plugins/McHostBridge");
                             file2.mkdirs();
                             File filesDir3 = context3.getFilesDir();
-                            StringBuilder sb4 = new StringBuilder("live-map-bridge/");
+                            StringBuilder sb4 = new StringBuilder(bridgeDirPrefix);
                             Charset charset3 = sg.a.f32172a;
                             byte[] bytes7 = str4.getBytes(charset3);
-                            kotlin.jvm.internal.m.e(bytes7, "getBytes(...)");
+                            kotlin.jvm.internal.m.e(bytes7, getBytesMessage);
                             sb4.append(c.A(bytes7));
                             file3 = new File(filesDir3, sb4.toString());
                             file3.mkdirs();
@@ -691,13 +692,13 @@ public final class r extends cg.i implements kg.e {
                             }
                             File file9 = new File(file3, "connection.key");
                             byte[] bytes8 = x.a(r10, str4).getBytes(charset3);
-                            kotlin.jvm.internal.m.e(bytes8, "getBytes(...)");
+                            kotlin.jvm.internal.m.e(bytes8, getBytesMessage);
                             x.b(file9, bytes8);
                             File file10 = new File(file2, "private.path");
                             String canonicalPath3 = file3.getCanonicalPath();
                             kotlin.jvm.internal.m.e(canonicalPath3, "getCanonicalPath(...)");
                             byte[] bytes9 = canonicalPath3.getBytes(charset3);
-                            kotlin.jvm.internal.m.e(bytes9, "getBytes(...)");
+                            kotlin.jvm.internal.m.e(bytes9, getBytesMessage);
                             x.b(file10, bytes9);
                             if (file.exists()) {
                                 x.b(file, bArrN);
@@ -727,12 +728,12 @@ public final class r extends cg.i implements kg.e {
                             }
                             r18 = r16;
                             r110 = r18;
-                            r21 = aVar;
+                            r11 = aVar;
                             r22 = i13;
                             i12 = i14;
                             p3Var = p3Var3;
                             p3Var2 = p3Var;
-                            r11 = r21;
+                            r11 = aVar;
                             r7 = r21;
                             r12 = r22;
                             r20 = r10;

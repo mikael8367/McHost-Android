@@ -108,7 +108,7 @@ public final class k2 extends cg.i implements kg.e {
             throw new be("Another plugin operation is in progress for this server. Please retry.", null);
         }
         try {
-            ?? r7 = (cg.i) this.f649d;
+            kg.c r7 = (cg.i) this.f649d;
             this.f650e = mutex2;
             this.f647b = 1;
             Object objInvoke = r7.invoke(this);
