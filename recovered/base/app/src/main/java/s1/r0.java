@@ -273,7 +273,7 @@ public final class r0 {
     public boolean g(t1.r rVar) {
         boolean z2;
         x0.n nVar;
-        ?? F;
+        x0.n F;
         androidx.compose.ui.node.a aVar;
         j7 j7Var = (j7) this.f31896d;
         androidx.compose.ui.node.a aVar2 = (androidx.compose.ui.node.a) this.f31895c;
@@ -353,9 +353,9 @@ public final class r0 {
                 x0.n nVarG0 = uVar.G0(zS);
                 while (nVarG0 != null && (nVarG0.f35304d & 128) != 0) {
                     if ((nVarG0.f35303c & 128) != 0) {
-                        ?? r13 = nVarG0;
-                        ?? fVar4 = 0;
-                        while (r13 != 0) {
+                        x0.n r13 = nVarG0;
+                        n0.f fVar4 = null;
+                        while (r13 != null) {
                             if (r13 instanceof x) {
                                 ((x) r13).a0((u) c10Var.f6747c);
                             } else {
@@ -370,12 +370,12 @@ public final class r0 {
                                             if (i4 == 1) {
                                                 F = nVar2;
                                             } else {
-                                                if (fVar4 == 0) {
+                                                if (fVar4 == null) {
                                                     fVar4 = new n0.f(new x0.n[16]);
                                                 }
-                                                if (F != 0) {
+                                                if (F != null) {
                                                     fVar4.b(F);
-                                                    F = 0;
+                                                    F = null;
                                                 }
                                                 fVar4.b(nVar2);
                                             }
@@ -446,7 +446,7 @@ public final class r0 {
     /* JADX WARN: Type inference failed for: r17v0, types: [androidx.compose.ui.node.a, java.lang.Object] */
     public void h(androidx.compose.ui.node.a aVar, long j) {
         x0.n nVar;
-        ?? F;
+        x0.n F;
         androidx.compose.ui.node.a aVar2 = (androidx.compose.ui.node.a) this.f31895c;
         boolean z2 = aVar.f1213b0;
         m0 m0Var = aVar.T;
@@ -528,9 +528,9 @@ public final class r0 {
                 x0.n nVarG0 = uVar.G0(zS);
                 while (nVarG0 != null && (nVarG0.f35304d & 128) != 0) {
                     if ((nVarG0.f35303c & 128) != 0) {
-                        ?? r12 = nVarG0;
-                        ?? fVar2 = 0;
-                        while (r12 != 0) {
+                        x0.n r12 = nVarG0;
+                        n0.f fVar2 = null;
+                        while (r12 != null) {
                             if (r12 instanceof x) {
                                 ((x) r12).a0((u) c10Var.f6747c);
                             } else {
@@ -546,12 +546,12 @@ public final class r0 {
                                             if (i13 == 1) {
                                                 F = nVar2;
                                             } else {
-                                                if (fVar2 == 0) {
+                                                if (fVar2 == null) {
                                                     fVar2 = new n0.f(new x0.n[16]);
                                                 }
-                                                if (F != 0) {
+                                                if (F != null) {
                                                     fVar2.b(F);
-                                                    F = 0;
+                                                    F = null;
                                                 }
                                                 fVar2.b(nVar2);
                                             }
