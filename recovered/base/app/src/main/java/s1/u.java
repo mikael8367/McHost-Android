@@ -172,10 +172,10 @@ public final class u extends w0 {
                                     while (true) {
                                         if (nVar2 != null) {
                                             if ((nVar2.f35303c & 16) != 0) {
-                                                ?? F = nVar2;
-                                                ?? fVar = 0;
+                                                x0.n F = nVar2;
+                                                n0.f fVar = null;
                                                 while (true) {
-                                                    if (F != 0) {
+                                                    if (F != null) {
                                                         if (F instanceof f1) {
                                                             if (((f1) F).f0()) {
                                                                 sVar2.f31903c = sVar2.f31904d - 1;
@@ -192,12 +192,12 @@ public final class u extends w0 {
                                                                     if (i13 == 1) {
                                                                         F = nVar3;
                                                                     } else {
-                                                                        if (fVar == 0) {
+                                                                        if (fVar == null) {
                                                                             fVar = new n0.f(new x0.n[16]);
                                                                         }
-                                                                        if (F != 0) {
+                                                                        if (F != null) {
                                                                             fVar.b(F);
-                                                                            F = 0;
+                                                                            F = null;
                                                                         }
                                                                         fVar.b(nVar3);
                                                                     }
