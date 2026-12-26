@@ -268,9 +268,9 @@ public final class o implements Runnable {
                         while (it7.hasNext()) {
                             View view4 = (View) ((je.j) it7.next()).f25006d.get();
                             if (view4 != null && view4.isAttachedToWindow() && view4.isShown()) {
-                                ?? r18 = view4;
+                                Object r18 = view4;
                                 while (true) {
-                                    if (r18 == 0) {
+                                    if (r18 == null) {
                                         Throwable th4 = th3;
                                         View rootView = view4.getRootView();
                                         if (rootView != null && !identityHashMap.containsKey(rootView)) {
@@ -294,10 +294,10 @@ public final class o implements Runnable {
                                         }
                                         th3 = th4;
                                     }
-                                    if (r18.getAlpha() == UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT) {
+                                    if (((View) r18).getAlpha() == UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT) {
                                     }
                                     Throwable th5 = th3;
-                                    Object parent3 = r18.getParent();
+                                    Object parent3 = ((View) r18).getParent();
                                     r18 = parent3 instanceof View ? (View) parent3 : th5;
                                     th3 = th5;
                                     break;
