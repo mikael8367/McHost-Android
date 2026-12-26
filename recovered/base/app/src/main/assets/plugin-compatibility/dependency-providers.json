@@ -1,0 +1,2079 @@
+{
+  "schema": 1,
+  "source": "Official Modrinth JAR identities verified by production SHA-512/CRC/descriptor checks; extended 2026-10-05. Runtime verification remains separate.",
+  "providers": {
+    "veinminer": "OhduvhIc",
+    "voicechat": "9eGKb6K1",
+    "chunky": "fALzjamp",
+    "veinminer_enchantment": "4sP0LXxp",
+    "journeymap": "lfHFW1mp",
+    "worldedit": "1u6JkXh5",
+    "plasmovoice": "1bZhdhsH",
+    "calcmod": "XoHTb2Ap",
+    "viaversion": "P1OZGk5p",
+    "customizableplayermodels": "h1E7sQNL",
+    "patpatplugin": "dw7LChq9",
+    "luckperms": "Vebnzrzj",
+    "viabackwards": "NpvuJQoq",
+    "skinsrestorer": "TsLS8Py5",
+    "voxelmap": "wkzK5379",
+    "tab": "gG7VFbG0",
+    "worldguard": "DKY9btbd",
+    "packetevents": "HYKaKraK",
+    "multiverse-core": "3wmN97b8",
+    "orbitalstrikecannon": "Y1ZEvtor",
+    "viarewind": "TbHIxhx5",
+    "clickvillagers": "BITzwT7B",
+    "fastasyncworldedit": "z4HZZnLr",
+    "coreprotect": "Lu3KuzdV",
+    "discordsrv": "UmLGoGij",
+    "bluemap": "swbUV1cr",
+    "tps-hud": "2UeET9aA",
+    "villagerinabukkit": "IAvnm8Mq",
+    "mclogs": "6DdCzpTL",
+    "fancynpcs": "EeyAn23L",
+    "lifestealz": "l8Uv7FzS",
+    "placeholderapi": "lKEzGugV",
+    "chunkyborder": "s86X568j",
+    "instantrestock": "7pdfxYHV",
+    "invseeplusplus": "bYazc7fd",
+    "stringdupersreturn": "U6d1TJQm",
+    "nbtapi": "nfGCP9fk",
+    "tabtps": "cUhi3iB2",
+    "lagfixer": "fD1X4Kwd",
+    "crazycrates": "r3BBZyf3",
+    "playerkits2": "VuKoQN3Q",
+    "sethome": "1apsbntF",
+    "fancyholograms": "5QNgOj66",
+    "voicemessages": "WWLeFuHa",
+    "legacyfreecam": "tWqI1yhH",
+    "voicechat-discord": "S1jG5YV5",
+    "decentholograms": "w02MKsTg",
+    "multiverse-inventories": "qvdtDX3s",
+    "leashableplayers": "BKyMf6XK",
+    "skbee": "a0tlbHZO",
+    "minimotd": "16vhQOQN",
+    "axiompaper": "evkiwA7V",
+    "nightcore": "Y4NRwMW5",
+    "imageframe": "lJFOpcEj",
+    "quickshop-hikari": "ijC5dDkD",
+    "clickmobs": "tRdRT5jS",
+    "skript": "xFNYAvMk",
+    "oneblock": "gMMDcC2d",
+    "justtpa": "GM9AuKjX",
+    "voxyserverside": "84zcagOb",
+    "armorhider": "GgG2my3y",
+    "auraskills": "uDdZAVls",
+    "smartspawner": "9tQwxSFr",
+    "orebfuscator": "XY7PHeei",
+    "itemedit": "yx81EHRu",
+    "griefprevention": "O4o4mKaq",
+    "voidtiers": "DkV0wn3n",
+    "crazyenchantments": "krxPuhWb",
+    "axgraves": "Cz6msz34",
+    "journeymapteams": "EV5wjtvP",
+    "vanish": "Mv4AIFSE",
+    "headpats-sync-plugin": "vETxChiy",
+    "betterboatmovement": "wTfH1dkt",
+    "fokusapi": "rvZnCrhx",
+    "simplelogin": "Gh3tnMca",
+    "squaremap": "PFb7ZqK6",
+    "nexusauctionhouse": "7jTY70FG",
+    "multiverse-portals": "8VMk6P0I",
+    "inventoryrollbackplus": "XWKWAzd8",
+    "nexuscore": "wdQpi4W8",
+    "tpa": "t0Xh802L",
+    "executableitems": "g8Zwnnmn",
+    "crazyauctions": "U3Q9GAst",
+    "plugmanx": "yro4niHu",
+    "setspawn": "L695BdOy",
+    "freedomchat": "MubyTbnA",
+    "ajleaderboards": "C9BKEl8Y",
+    "bending": "DzD7S3mv",
+    "geyserupdater": "GOBGotbW",
+    "timber": "52W2RPUh",
+    "gsit": "GOHbQGyX",
+    "maintenance": "VCAqN1ln",
+    "all-in-one-veinminer-treefeller": "nUay74Bn",
+    "deluxehub": "FiktZRzq",
+    "quests": "T8iZG3U1",
+    "minertrack": "O3VQnhG2",
+    "powergems": "kCgEfc6s",
+    "webcam": "KLTWlg59",
+    "autotreechop": "pwCm0TtE",
+    "advancedportals": "axTqSWQA",
+    "score": "ZfcV7L06",
+    "mythicmobs": "NLuc7Jjh",
+    "deluxemenus": "kKZkPgJ7",
+    "simplescore": "qG43Afem",
+    "advancedserverlist": "xss83sOY",
+    "ultimateteams": "O5OQXCl8",
+    "instarestock": "5kZMR4tZ",
+    "betterstructures": "KYXglN2M",
+    "spawn": "Pw3KRjwE",
+    "uberenchant": "PoPWpJ4U",
+    "monkeylib538": "gYap5A8T",
+    "simpletpa": "6t5Ziqmz",
+    "pv-addon-groups": "g2HFPeCl",
+    "orbitalstrike": "w4DHPxym",
+    "pvpmanager": "1Ffl2uIq",
+    "chunksmith": "4BeAEBIb",
+    "interactivechat": "VOenPQ01",
+    "duels": "pQyMZOan",
+    "takeitoutplugin": "usAyJ0Wy",
+    "commandwhitelist": "NnzdhiPb",
+    "wildrtp": "5AKhI9Ob",
+    "squidserversitems": "fmOvPGnu",
+    "multiverse-netherportals": "vtawPsTo",
+    "brutal_nightmare_-_insane_difficulty": "OBTB2hmO",
+    "commandapi": "ExxvCi0y",
+    "attributeswapfixer": "P5oyhfVZ",
+    "combatlog": "LI8sodAD",
+    "simple_rtp": "bdnfYpi8",
+    "onemace": "OQrFoWOz",
+    "lpc": "LOlAU5yB",
+    "dreamdisplays": "4IIKQyBu",
+    "pv-addon-sculk": "7dI2zrDy",
+    "waypoints": "1c2olKOU",
+    "blissgems": "IJrTrG5E",
+    "backpackplus": "lDAFcnRN",
+    "elitemobs": "ypMp4OVC",
+    "shopkeepersaddon": "pznDR0gz",
+    "origins-reborn": "17wKhP5n",
+    "voidgen": "DCTiMOWF",
+    "concerto": "A0VZd1kW",
+    "antixray": "7TbtGLSU",
+    "axtrade": "nZSk44a8",
+    "conditionalevents": "4EEcEnDG",
+    "pv-addon-lavaplayer-lib": "Kx9d4acU",
+    "terraformgenerator": "8JQgYY94",
+    "breweryx": "gvXaGv1n",
+    "treefeller": "YrkmSvXh",
+    "subtitlemod": "E2wOuMwA",
+    "clientid": "BfVAPsBN",
+    "itemtag": "dr0F8gew",
+    "authmevelocity": "sG6SrXta",
+    "loginto": "A5foNgax",
+    "double_jump": "hvSJRj1T",
+    "sonar": "I2qO6xbc",
+    "qualityarmory": "flkUwsSr",
+    "furniturelib": "DqcgUFzu",
+    "customdiscs": "1yowwDpk",
+    "headdrop": "mT6OgveE",
+    "supervanish": "rabHya7R",
+    "sleeper": "Kt3eUOUy",
+    "customnpcs": "ptXUpAzg",
+    "axvaults": "xquVwxlu",
+    "phoenixcrateslite": "9hyTHJcs",
+    "donatecase": "LxLiVbUy",
+    "magnetic": "LLfA8jAD",
+    "bettermodel": "4h8rX3rt",
+    "elytravaults": "qvUvo44k",
+    "directionhud": "H8WCXRtb",
+    "levelledmobs": "eX8JZ3Zr",
+    "tradecycle": "GpyBM69F",
+    "signedvelocity": "7IbzD4Zm",
+    "towny": "Vs77PB2W",
+    "cleanping": "Vt6LzrYd",
+    "dhsupport": "IjY7seTG",
+    "interactionvisualizer": "z4mHgUYG",
+    "npcplugin-paper": "lMVQTkWl",
+    "pv-addon-discs": "WXJRlyZ9",
+    "pv-addon-broadcast": "ZI9h3Y7k",
+    "openinv": "CJ1sB5q4",
+    "ultimateshop": "mIaP5HAP",
+    "plan": "wJQfHhxh",
+    "slashstring": "nFLmET4i",
+    "axshulkers": "TXhCFOgF",
+    "nightvision": "9GNTdOOT",
+    "bentobox": "aBVLHiAW",
+    "musichud": "7Rnb6oJr",
+    "gravesx": "vCFaodCy",
+    "simpleclaimsystem": "80Ke0mYG",
+    "chatmanager": "IwVOgYiT",
+    "crazyvouchers": "EMORKQjj",
+    "axafkzone": "6dJ1xToi",
+    "treeminer": "T32YfFqA",
+    "antipopup": "HFTnFHKn",
+    "beastlib": "uirOuM4s",
+    "beautyquests": "ZbvwkXKZ",
+    "betonquest": "uVhukxY9",
+    "chanyoris": "jglXQIIX",
+    "curiospaper": "JLMPHrRw",
+    "evenmorefish": "vlh7rLCf",
+    "flectonepulse": "WiUMnQfl",
+    "llib": "tL73vijp",
+    "mailboxgui": "34j7WS4b",
+    "nefactplugin": "pppEeclm",
+    "networks": "KKr3r1PM",
+    "noteblockapi": "7FN5Qhm4",
+    "notematicplayer": "GodGZ0CK",
+    "packetblocks": "2ZnPwkRV",
+    "rzxcore": "Q2b9uIyj",
+    "smlib": "xsmVEWIb",
+    "spherelib": "EkYO3Q4N",
+    "thundereconomy": "R8JuLP6z",
+    "valhallammo": "rxrgsoud",
+    "vault": "ayRaM8J7",
+    "zmenu": "XPQ42u1g",
+    "aurora": "EzEMkR1u",
+    "customjukebox": "SFWdW3tI",
+    "essentialsc": "K7HZMVgx",
+    "freshlib": "j4MEW9jI",
+    "simplecloud-api": "JCJKZvY2"
+  },
+  "evidence": [
+    {
+      "name": "Veinminer",
+      "project": "OhduvhIc",
+      "version": "O12m3jOR",
+      "sha512": "932846849da29aff4575da5ff80e66bf21f3d52e52571d6fd652a49377d742a593d6ee312bb09fd5c93b6fc444d2936f2d282e47df52597363bf615f9107e1f3",
+      "filename": "veinminer-paper-2.12.3.jar",
+      "minecraft": "26.2"
+    },
+    {
+      "name": "voicechat",
+      "project": "9eGKb6K1",
+      "version": "EJth3OAr",
+      "sha512": "7f1d5765e79cd42616f14f40322d1171a8505e1116dfff71c7bd0e59af9d255c06f70a68a5b622015c0407d40c80e70298c172992007ff339cedcef0116fec42",
+      "filename": "voicechat-bukkit-2.6.24.jar",
+      "minecraft": "26.2"
+    },
+    {
+      "name": "Chunky",
+      "project": "fALzjamp",
+      "version": "MdY6JATr",
+      "sha512": "43ffecc6e6a734b752da41575bbb316526c124c3f878942437d5133c377bfbd9b78bda975520dc074d7158c15dade58a444ccd0fd8d8a25d165b6fc450140422",
+      "filename": "Chunky-Bukkit-1.5.3.jar",
+      "minecraft": "26.2"
+    },
+    {
+      "name": "Veinminer_Enchantment",
+      "project": "4sP0LXxp",
+      "version": "9C8zH5YI",
+      "sha512": "137beb06892399fa45219cb99cb51415a9445979dfbb5b7425034b4c3970da3d5526c2fef29b8667ec52438f33f993ebf5663e06e61f79f5423726c3d219b8de",
+      "filename": "veinminer-enchant-2.11.2.jar",
+      "minecraft": "26.2"
+    },
+    {
+      "name": "journeymap",
+      "project": "lfHFW1mp",
+      "version": "rbarLBxW",
+      "sha512": "02bee77eac05822b77f737507b5664e1abc5d953eb9c49b0bbadbc9a52882e88ce1393e2efdad91426ecf129ce397a4983741627f67e45ea211d773411a72a78",
+      "filename": "journeymap-paper-26.2-6.0.9.jar",
+      "minecraft": "26.2"
+    },
+    {
+      "name": "WorldEdit",
+      "project": "1u6JkXh5",
+      "version": "F5ea2ov3",
+      "sha512": "a383492fac6bfb4d43a257dfa7b5fc076aae503a71151b463de4fe80e6f3d5fc11209eaf4097baa115f3febf0adc40ca0a1ecda227b8439b429d0a4ba3a63a4f",
+      "filename": "worldedit-bukkit-7.4.5.jar",
+      "minecraft": "26.2"
+    },
+    {
+      "name": "PlasmoVoice",
+      "project": "1bZhdhsH",
+      "version": "DySKquus",
+      "sha512": "d9e21e86e52454833f6c22e7f20268c585f5ddde3e8d78ed6480668aed478e021d4e9726baf1d56e755c425885403e011f1db434b3ae1049f9daed7c0da34014",
+      "filename": "PlasmoVoice-Paper-2.1.17.jar",
+      "minecraft": "26.2"
+    },
+    {
+      "name": "CalcMod",
+      "project": "XoHTb2Ap",
+      "version": "WPlXiQuA",
+      "sha512": "e3c25355d2769f337e14037fa4ca1d6894c290403c4bdb47238bfef746e033b4120e477263a4ea29720feb275c88cb759d37097417c66dde82c18bb2e4250acb",
+      "filename": "calcmod-1.5.2+paper.26.2.jar",
+      "minecraft": "26.2"
+    },
+    {
+      "name": "ViaVersion",
+      "project": "P1OZGk5p",
+      "version": "FaishMnD",
+      "sha512": "2dfe562109179f08685dc84a66aedf7c810592223b5287b6355ba1e741d1737d015ca0c444b4bc01e5db2a4b10549d5028bf2e3f3337219ded709e44b579a4d8",
+      "filename": "ViaVersion-5.12.0.jar",
+      "minecraft": "26.2"
+    },
+    {
+      "name": "CustomizablePlayerModels",
+      "project": "h1E7sQNL",
+      "version": "Bg4V7A8i",
+      "sha512": "420ba94eff5b1fa77a2f286357c273551ba4b1b278e1132fb63b82d2458f32ea23d2d7fb5cc1674067505151fd8f8af4ff04c7162f816d1502eda5a2754e96fb",
+      "filename": "CustomPlayerModels-Paper-0.6.27a.jar",
+      "minecraft": "26.2"
+    },
+    {
+      "name": "PatPatPlugin",
+      "project": "dw7LChq9",
+      "version": "5GCMlK4e",
+      "sha512": "29b178179e5749f68bb6e77f9d6e23d3af8aa8d1c7fbba6939bb20b44da5a554cd174d2ba82a7e87df2d08d397e6b204ad0a82feacf0dce091e2eafdbe533c1b",
+      "filename": "patpat-plugin-1.2.5.jar",
+      "minecraft": "26.2"
+    },
+    {
+      "name": "LuckPerms",
+      "project": "Vebnzrzj",
+      "version": "b0mk8uS6",
+      "sha512": "188a91f0a543d23bfda32385fca6db63d61e49c8a422bd452a260bd9cbc6a7d7fe45071199e9fca8f3ce43c2b41ee84fd315bd15464577028ff3951a7d4fab27",
+      "filename": "LuckPerms-Bukkit-5.5.71.jar",
+      "minecraft": "26.2"
+    },
+    {
+      "name": "ViaBackwards",
+      "project": "NpvuJQoq",
+      "version": "SxGhdsPK",
+      "sha512": "dba076b3283eb5987e3d37a63b57802e7946cf8a2d3b6f68ff57ddbc4eb648e2084decd212fef2cd0cde5187bc6565959c31b496bfb38000e67e3ffab4c290b3",
+      "filename": "ViaBackwards-5.12.0.jar",
+      "minecraft": "26.2"
+    },
+    {
+      "name": "SkinsRestorer",
+      "project": "TsLS8Py5",
+      "version": "ziIzW16f",
+      "sha512": "0ec5070bff7db5098d3fe04b53e6bcd59d74806184b3599ada48ce5576ff4346eece020a3106ba84bdfb703bd138da6d232b7cabf625394291f7728b8dc04497",
+      "filename": "SkinsRestorer.jar",
+      "minecraft": "26.2"
+    },
+    {
+      "name": "VoxelMap",
+      "project": "wkzK5379",
+      "version": "JRajURYy",
+      "sha512": "60b3159d9b82faf7e1935bc83c11f48d0738d83528f995fe5320cffbb3ffdac9b5436076a728c488e1d1aebbec872ff109f8ebe2b0baf3eadfc687d7bc560724",
+      "filename": "voxelmap-paper-26.2-1.16.9.jar",
+      "minecraft": "26.2"
+    },
+    {
+      "name": "TAB",
+      "project": "gG7VFbG0",
+      "version": "OzomWbbH",
+      "sha512": "b09aa679e40b526273b6c59109ad69c135ee41cf2b26c636a1edc5662b83928278000bbb028088d5be55dd71f0eb239dba5289df265b6141307b251b2c8133e3",
+      "filename": "TAB v6.2.0.jar",
+      "minecraft": "26.2"
+    },
+    {
+      "name": "WorldGuard",
+      "project": "DKY9btbd",
+      "version": "TtfwTyi6",
+      "sha512": "e9ad7ad53c93a07a7d5c3af3d844a677abbe894de4d7ff69fc03397daae5e8532217d57de23a3cddbe0d94ae81ee7acde6c78384b9596aa1eb3001bb37087d41",
+      "filename": "worldguard-bukkit-7.0.19.jar",
+      "minecraft": "26.2"
+    },
+    {
+      "name": "packetevents",
+      "project": "HYKaKraK",
+      "version": "m78nFxYg",
+      "sha512": "18a942cb55f64783a63b28deea2cebbbe782e5d6a1089f6700430e183bfbce0a45398a640ed0dff4361b55190dcf47017f2ca7788f4a5c8c9efad1f549a63fe3",
+      "filename": "packetevents-spigot-2.14.0.jar",
+      "minecraft": "26.2"
+    },
+    {
+      "name": "Multiverse-Core",
+      "project": "3wmN97b8",
+      "version": "YZ2Ji4IS",
+      "sha512": "322c1f4dc1abcd30e0f55aa9f378c7031846d1e59a5156480f9199050dc104c19468c9891c47be35e4dde68742ec4420ea974ec8850db6a259f97ffa1b1c51ea",
+      "filename": "multiverse-core-5.8.1.jar",
+      "minecraft": "26.2"
+    },
+    {
+      "name": "OrbitalStrikeCannon",
+      "project": "Y1ZEvtor",
+      "version": "pDM578r0",
+      "sha512": "1f90a2db8b72287b25a70f7afa103b4ad3384ccb0216028ad8cbee783028e2bb00980a18eff649c033abd014b7c22a1c649d113a64c73e5daf51928b4817c5b7",
+      "filename": "OrbitalStrikeCannon-7.0.jar",
+      "minecraft": "26.2"
+    },
+    {
+      "name": "ViaRewind",
+      "project": "TbHIxhx5",
+      "version": "EPLCoxMK",
+      "sha512": "7f3a2a972a3fe45f9c16b48a2e2b08fca6aa70da77eb8e47644726f19a43dc24116c2f7e126434f9f9388fa1b987a014efe287e3980f773b6e261313e7e939b2",
+      "filename": "ViaRewind-4.2.0.jar",
+      "minecraft": "26.2"
+    },
+    {
+      "name": "ClickVillagers",
+      "project": "BITzwT7B",
+      "version": "iMS3EoIW",
+      "sha512": "e28a57e76b5731c82775d888252b77dd7f579b6926a2778b5ed5f9f19094991d4492398bd4d47c04ce3ed247aa20e87a6332bd9240160886e46293b93146e681",
+      "filename": "ClickVillagers-paper-1.6.3.jar",
+      "minecraft": "26.2"
+    },
+    {
+      "name": "FastAsyncWorldEdit",
+      "project": "z4HZZnLr",
+      "version": "Li78VnLD",
+      "sha512": "5ddd2d86b6d0c2f4555f47b96e11c80b3b3bb2c6a8715809ab71b7a8a41af8036565b27d2ccc21528395fbfd62e825f175e2096bb801bbb58ee5a3df471b55b1",
+      "filename": "FastAsyncWorldEdit-Bukkit-2.15.4.jar",
+      "minecraft": "26.2"
+    },
+    {
+      "name": "CoreProtect",
+      "project": "Lu3KuzdV",
+      "version": "3sehX6Sg",
+      "sha512": "76aad727528ddb990bbee5069f8ef3fcd018ae0bcdea89b965be2485e828633eb068672e841be64e550c8474f901a24d8c15c7bd44c2bd6c96244e1e58de0c95",
+      "filename": "CoreProtect-CE-24.1.jar",
+      "minecraft": "26.2"
+    },
+    {
+      "name": "DiscordSRV",
+      "project": "UmLGoGij",
+      "version": "ATlquwiT",
+      "sha512": "ef31c7dd8962c7f907bc37b6d762c0ebd1b52f20ff72bb2dd35edb0e354010c03d3eb4cafa8f7acec42aa5e91988814bd0c338a5bced06095c07a6b9b366505c",
+      "filename": "DiscordSRV-Build-1.30.5.jar",
+      "minecraft": "26.2"
+    },
+    {
+      "name": "BlueMap",
+      "project": "swbUV1cr",
+      "version": "pJm76X7R",
+      "sha512": "1e5fc0749c81299fba2e23743d9ca284b8addf2bf56f04c7d6a2bf72acd226426a7c0377105aeef9d86fab919bd052029e1f20f55fd8bcccadc7e552212d94fe",
+      "filename": "bluemap-5.28-spigot.jar",
+      "minecraft": "26.2"
+    },
+    {
+      "name": "tps-hud",
+      "project": "2UeET9aA",
+      "version": "LzmGBWcf",
+      "sha512": "ab6ae8121406411ecb9cf1a2153f31782653b99149b54332bb16793954e26015337dceb9d2351632d6c346aade505753ab5c9e4e8e8689a433976438f4e94df0",
+      "filename": "tps-hud-2.0.0+26.2.jar",
+      "minecraft": "26.2"
+    },
+    {
+      "name": "VillagerInABukkit",
+      "project": "IAvnm8Mq",
+      "version": "f3KfjRWd",
+      "sha512": "8c6a6c1111d0a4c6235fc04ef10c7dc5ff3c9562d2e94ecfada9ec328961ecfc88dc167c40ec55284ca1ceb68a29a75cafa7617a1eea7252b3abd9b9d5d909d4",
+      "filename": "VillagerInABukkit-paper-1.6.2.jar",
+      "minecraft": "26.2"
+    },
+    {
+      "name": "mclogs",
+      "project": "6DdCzpTL",
+      "version": "qcEfO2oc",
+      "sha512": "f9f4bd805e56570152ded5e754198cbf30cb9ae2fe537e972a32206dd690ba871465d1e41cbfd3c93b6d0504c5d1fc205d08991f75289a3dc231f9e9f028cb42",
+      "filename": "mclogs-bukkit-26.1-3.3.4-all.jar",
+      "minecraft": "26.2"
+    },
+    {
+      "name": "FancyNpcs",
+      "project": "EeyAn23L",
+      "version": "LigxTtVw",
+      "sha512": "a370600889f7c08058fc0a7ead3549382efa6e17d3f95f7224822921e3899260d51ad6fe0fb3fe36fa4f61903698de27d1e4ce9804e9ee716733b55f5251ea07",
+      "filename": "FancyNpcs-2.12.1.jar",
+      "minecraft": "26.2"
+    },
+    {
+      "name": "LifeStealZ",
+      "project": "l8Uv7FzS",
+      "version": "DqixaESV",
+      "sha512": "89c5986faf16b1fe4a5fb85c20c5af4533d86974fed6762a369502627c0070129735e1a286e11ec59bd73b6651bae9a4fc6ba1cb559fe6c63c7ce6af219d41c8",
+      "filename": "lifestealz-2.21.1.jar",
+      "minecraft": "26.2"
+    },
+    {
+      "name": "PlaceholderAPI",
+      "project": "lKEzGugV",
+      "version": "pIvQcXW8",
+      "sha512": "f048d55b633fd816c08e2e4472bd54a75fc4d13534682e6e7745408253d2f393706efdc389d12ca2cf28d4dc035a9afdda3eed9ecde51c7e332831391d9b6479",
+      "filename": "PlaceholderAPI-2.12.3.jar",
+      "minecraft": "26.2"
+    },
+    {
+      "name": "ChunkyBorder",
+      "project": "s86X568j",
+      "version": "asaBBItO",
+      "sha512": "47997111bbf8454d26c7d03c9243e98b5f59bb020f89561202e742ff1af4f6ad96ae0a94e14fdda0711b54851c85fd5b5d754b1f0eb55236fa3f1df1c9622573",
+      "filename": "ChunkyBorder-Bukkit-1.2.23.jar",
+      "minecraft": "26.2"
+    },
+    {
+      "name": "InstantRestock",
+      "project": "7pdfxYHV",
+      "version": "UcwIMTi4",
+      "sha512": "6e7af2edc05120a03fc1ad757b94716586049ce6a312aefc514c695aea1eab97fe6877f71a7e61c6d7ec3c46929e0ac6f9dbd0261bbbcf8813980ebe982062bf",
+      "filename": "instantrestock_2.6.5.jar",
+      "minecraft": "26.2"
+    },
+    {
+      "name": "InvSeePlusPlus",
+      "project": "bYazc7fd",
+      "version": "liFbZAhY",
+      "sha512": "6fd2f077b74e9e760fe5cf3bc4cdd07e218fdea5d3f59084a4c4683423dc862195c10b5a0d90cdcae2b0a21b8abe2bb31a9a4da699fab919f0f6fdc1e3e21032",
+      "filename": "InvSee++.jar",
+      "minecraft": "26.2"
+    },
+    {
+      "name": "StringDupersReturn",
+      "project": "U6d1TJQm",
+      "version": "padTtIq6",
+      "sha512": "a25e6a2c4b56b975062ca6b7ac1beb9fb0b95e4409464981df9c036085498da51640cf927f776b7780f3090976d25c456a224f15c4f129bc06d417f4f228d762",
+      "filename": "StringDupersReturn-1.0.12.jar",
+      "minecraft": "26.2"
+    },
+    {
+      "name": "NBTAPI",
+      "project": "nfGCP9fk",
+      "version": "h7feK39u",
+      "sha512": "1957deb03d07109b0cbf78a54f1030546e6fb3147c400b28d24ef585f527bb503965f4f777b2bc18b06bc682a164a2ffd42ba0468659b2f4bed6729df3e52be0",
+      "filename": "item-nbt-api-plugin-2.16.1.jar",
+      "minecraft": "26.2"
+    },
+    {
+      "name": "TabTPS",
+      "project": "cUhi3iB2",
+      "version": "pQwKG81j",
+      "sha512": "7c99545a2ab7476b00889afc95e98f5e71b4f4d8fbf7b0b8827401d0fbc89d25ba715cf01cf0cb3d40cd9c1cca03033c74c47a9b0e1406f21ab58c591db4f647",
+      "filename": "tabtps-paper-1.4.2.jar",
+      "minecraft": "26.2"
+    },
+    {
+      "name": "LagFixer",
+      "project": "fD1X4Kwd",
+      "version": "vfYwcjEI",
+      "sha512": "fa20a08092a4d054d19d272486b69b7493c64f37d1d8922241361f4b6b7e0d2d0fb2da0c9ea4fa2e23d13e41098315842dd52c8c1a2fac2a16e8b52f10df14bd",
+      "filename": "LagFixer-1.7.1.jar",
+      "minecraft": "26.2"
+    },
+    {
+      "name": "CrazyCrates",
+      "project": "r3BBZyf3",
+      "version": "KIO68I3K",
+      "sha512": "98dbb2bd159ed13a5cfaa751f1158694f97064573722dba4dbf3dcaa20f6da5acf3712933e6e5658e77ff08646d9dfe7ca83775a29b101cf6a739c6dea4e1371",
+      "filename": "CrazyCrates-5.2.0.jar",
+      "minecraft": "26.2"
+    },
+    {
+      "name": "PlayerKits2",
+      "project": "VuKoQN3Q",
+      "version": "vHyJzEqp",
+      "sha512": "0d813deb06e7ea377c35256b4c7e3546cb2021ee3ce78da37710beda1caa5eebf312844dd0a2ef3df9010f6c5d018ad4a857182de02999d781fc8bdeef2c8826",
+      "filename": "PlayerKits2-1.24.1.jar",
+      "minecraft": "26.2"
+    },
+    {
+      "name": "SetHome",
+      "project": "1apsbntF",
+      "version": "O0IwFbmQ",
+      "sha512": "9c3dded42e68be8ca1a2de06bd5dc47c4e8bbab168d108cd3ce7331a309e9e212a626dac891c5281ef8b7d4c3e26889965fa9c61e170a6aaf5f542736c355d38",
+      "filename": "sethome-6.3-SNAPSHOT.jar",
+      "minecraft": "26.2"
+    },
+    {
+      "name": "FancyHolograms",
+      "project": "5QNgOj66",
+      "version": "dBBdi95S",
+      "sha512": "93ea248525fa2bf8efcd13456e35833c069a0bea2bdddc1cc6a61b68f00681b91f928443dbe82a974041253a9393eca8203743382063cda56c6fb39259ed4a21",
+      "filename": "FancyHolograms-2.12.0.jar",
+      "minecraft": "26.2"
+    },
+    {
+      "name": "voicemessages",
+      "project": "WWLeFuHa",
+      "version": "mBsQhubX",
+      "sha512": "b9cba3ce273ec71be8e1052334fbdda996a7921ca111459172632ab4d74792d9afc5c0f8c370dbe93434e0d38f73775d1ee1413cb31a8fbed347700a7706119e",
+      "filename": "voicemessages-paper-1.0.12.jar",
+      "minecraft": "26.2"
+    },
+    {
+      "name": "LegacyFreecam",
+      "project": "tWqI1yhH",
+      "version": "4EA8KicI",
+      "sha512": "ee02cef1a4adb94df07933e271d08f33ceaca3797c174e9dc6e3bd88f0f417dcdedf9b2e681ee9b0869dd8921081cbff6bd6624f8bac7ff9ce303a7be6fedc2d",
+      "filename": "legacyfreecam-paper-2.0.0.jar",
+      "minecraft": "26.2"
+    },
+    {
+      "name": "voicechat-discord",
+      "project": "S1jG5YV5",
+      "version": "nvCC9kPp",
+      "sha512": "8ddc599d6fe0879234a5136561da14f6ae069656199655d5842d48683b9f13f75918c3adcd013be4ee8df38ef64ffaef7a17a6fbb48c577da3e4e4cb280f6e79",
+      "filename": "voicechat-discord-paper-3.2.1.jar",
+      "minecraft": "26.2"
+    },
+    {
+      "name": "DecentHolograms",
+      "project": "w02MKsTg",
+      "version": "Fva1FgWm",
+      "sha512": "4be371d0b2258eb6d255b14155a730f8bc5998eee826e5fed54d402a1b3e315e7c03941f3b654ef648d800f74911ef25355a0d370a85e3c062eba74aad1ed678",
+      "filename": "DecentHolograms-2.10.1.jar",
+      "minecraft": "26.2"
+    },
+    {
+      "name": "Multiverse-Inventories",
+      "project": "qvdtDX3s",
+      "version": "86s1EwyC",
+      "sha512": "e587c873e1a01a48d79dabadc629113d68fe11240b85c970f481b62ebfcf5f8c3adffa9c5a5c601db0437b5c873312a02492a191ac8504a66ce4fed48a0d7438",
+      "filename": "multiverse-inventories-5.3.6.jar",
+      "minecraft": "26.2"
+    },
+    {
+      "name": "AuthMe",
+      "project": "3IEZ9vol",
+      "version": "oezVemzR",
+      "sha512": "3af6f1018e93d97d928c5141819dd2d17390280d76430303a14f01257eecc651a2b21243f86fdb13453d32c4f287345333b015001e918827df576589b6d4e390",
+      "filename": "AuthMe-5.7.0-FORK-Universal.jar",
+      "minecraft": "26.2"
+    },
+    {
+      "name": "LeashablePlayers",
+      "project": "BKyMf6XK",
+      "version": "ir8urScS",
+      "sha512": "9ff2c2ebcfb3c5453713bd8ae6df2897e887fbd10573f153a938533a020d461c37d387d1eae8e727a9c10da2b2b8092329f5db626f7d873110ade9e58e9c86d6",
+      "filename": "leashmod-bukkit-1.3.0.jar",
+      "minecraft": "26.2"
+    },
+    {
+      "name": "SkBee",
+      "project": "a0tlbHZO",
+      "version": "FUHfTDWo",
+      "sha512": "58d9cc25206c19e7762cfbb3b80b7464755797da11fbb214136d1c89c7296443220f6caf0503f5c6336fadb01fad0798a262fce0383a8451795660e15bbc3193",
+      "filename": "SkBee-3.26.0.jar",
+      "minecraft": "26.2"
+    },
+    {
+      "name": "MiniMOTD",
+      "project": "16vhQOQN",
+      "version": "Ch5nDFAs",
+      "sha512": "8516f9c92cb549984110d68270ebafee389fc25598a88431fb483677b675bf382f71f17bbef45f601f741a2333861472c96a3e8801a9c6c1dcb4e27af5923c19",
+      "filename": "minimotd-paper-2.2.5.jar",
+      "minecraft": "26.2"
+    },
+    {
+      "name": "AxiomPaper",
+      "project": "evkiwA7V",
+      "version": "93qRRLuz",
+      "sha512": "78fd1fd29786b24385eb8f75a494079e0a9125703004a2b57f38a276d556d1f7d808129d0d818136d18a9607a8ec56b118686b75839dd3d4726aa3fb1ff45ce4",
+      "filename": "AxiomPaperPlugin-6.0.1-for-MC26.2.jar",
+      "minecraft": "26.2"
+    },
+    {
+      "name": "nightcore",
+      "project": "Y4NRwMW5",
+      "version": "AIeSQerQ",
+      "sha512": "2d8d4717972fd949dd0cf53655562011d010a0ace77283882a7169260df096bf9c8e51e81afcc3dc0d5dbc2b7d059cabce9c532372901e150eb501bb52807c33",
+      "filename": "nightcore-2.16.6.jar",
+      "minecraft": "26.2"
+    },
+    {
+      "name": "ImageFrame",
+      "project": "lJFOpcEj",
+      "version": "dKkWOwRr",
+      "sha512": "e9ee5cea569946767c125397550c7ca5bbcbe0d504832af216ec9d8dea99f532f4af80e0e9a17ee917c7fd78c10292ba3bbe61457947f19d3edf68bbf5f2f4a8",
+      "filename": "ImageFrame-2026.1.5.0.jar",
+      "minecraft": "26.2"
+    },
+    {
+      "name": "QuickShop-Hikari",
+      "project": "ijC5dDkD",
+      "version": "OxlW1jL5",
+      "sha512": "5259237aaac00d21ddd6f954c708bfc6bd57a3505960b8eaffd254ea7cca0d89991195a6ec4e78194bf67f306802a7e2dc5dc7821c4724a7b2e2e5a927de6c64",
+      "filename": "QuickShop-Hikari-6.3.0.3.jar",
+      "minecraft": "26.2"
+    },
+    {
+      "name": "ClickMobs",
+      "project": "tRdRT5jS",
+      "version": "tte1UNeO",
+      "sha512": "423a85b69390160846713ce39e6d22a1a4b510af493bd2e460322fde02c8cb79c2154fee2bedcdbfc0885cf8696c6d69e847cd2d830d95f26bc5ded79213a578",
+      "filename": "ClickMobs-paper-1.3.1.jar",
+      "minecraft": "26.2"
+    },
+    {
+      "name": "Skript",
+      "project": "xFNYAvMk",
+      "version": "4JYDcsAm",
+      "sha512": "08c1a8f25765c23e06b01fc2221c4841874d2bf2cc5288c78de59d1023fb44a230341fe7e61a52e4f18ccf72de712a4a5842c32cfefee5fc6801c6bbe38cdadc",
+      "filename": "Skript-2.16.2.jar",
+      "minecraft": "26.2"
+    },
+    {
+      "name": "Oneblock",
+      "project": "gMMDcC2d",
+      "version": "fO8gas7m",
+      "sha512": "9d3e2077a1ab550b0456f42ea8738e5ff15c5e37607277ac70df4ccb60fb8408fc7b3b40373ba159710e9dba7aa05616fe70748f70350e4e28f881ffe004f99a",
+      "filename": "OneBlock-1.6.3.jar",
+      "minecraft": "26.2"
+    },
+    {
+      "name": "JustTPA",
+      "project": "GM9AuKjX",
+      "version": "5hfMKnoW",
+      "sha512": "7451ee4dffb25c4ca6be886cc18524a42c14a7e39827223dfefb74214a8d2a3e8926d9864781a4e99a9f7f4906e5fe8d75d6b56f1d19dafd7e47a19e938af196",
+      "filename": "just-tpa-20260625-0111.jar",
+      "minecraft": "26.2"
+    },
+    {
+      "name": "VoxyServerSide",
+      "project": "84zcagOb",
+      "version": "Uz0zmjPH",
+      "sha512": "a007d5b2eae1706505b8527e55d605fddba22b508d50df0657777a66e2ab7c9b57a521b73a2104f01040cae2a81c00723b44aeff611471659d12531bd0f4dff4",
+      "filename": "voxy-server-side-paper.jar",
+      "minecraft": "26.2"
+    },
+    {
+      "name": "ArmorHider",
+      "project": "GgG2my3y",
+      "version": "4mWSCJgb",
+      "sha512": "8fa5d24e10bf16c864e68b9c287f919fa68b995ab6c5033467ca3ec613a983250537bea2063d0a3478c4774ecb188ad2cb5eb7e5f8c3dca4e50fc9b95b32b56f",
+      "filename": "armor-hider-paper-0.14.4+paper.jar",
+      "minecraft": "26.2"
+    },
+    {
+      "name": "AuraSkills",
+      "project": "uDdZAVls",
+      "version": "9rSJ3THD",
+      "sha512": "47b9cd79efcb244f93e839abd8f5f27dce6945ca8ee23590d3fca194326defada28fe3b95d210b1f7ae5923d6c9dee53db3f62236a6a463c0d9c5f270bd18e77",
+      "filename": "AuraSkills-2.4.0.jar",
+      "minecraft": "26.2"
+    },
+    {
+      "name": "SmartSpawner",
+      "project": "9tQwxSFr",
+      "version": "3HU8fX1v",
+      "sha512": "25ceaf38d743bccaa97ed18f1b004d246f855e57b091c077bb6a26c33a13f8e506e532180557963454079e21eb456bfaf9184baa3001585038c722f9f99ae083",
+      "filename": "SmartSpawner-1.8.2.jar",
+      "minecraft": "26.2"
+    },
+    {
+      "name": "Orebfuscator",
+      "project": "XY7PHeei",
+      "version": "ACrIxTN8",
+      "sha512": "8dfc351cd6111f56da15b9a3f12801affa8c0a6a2318d25b6ecbd17abd8e9fa7c575008c8e2722182a574617e501412543b0eedcc3d1147c77619a760936a00d",
+      "filename": "orebfuscator-bukkit-5.6.2.jar",
+      "minecraft": "26.2"
+    },
+    {
+      "name": "ItemEdit",
+      "project": "yx81EHRu",
+      "version": "ODZyheTG",
+      "sha512": "fe99b786afdafb2465164c3a5b91ee9307aad7bad5d95b4308e9aa550b26a11e03e2763a751793aef5ae08256cdbb18d4db7b9492198132365ce26de73af643e",
+      "filename": "ItemEdit-3.7.10.jar",
+      "minecraft": "26.2"
+    },
+    {
+      "name": "GriefPrevention",
+      "project": "O4o4mKaq",
+      "version": "dGfCZHqk",
+      "sha512": "c9bc692253ba3860327e5c38767ce3dc66c798264fe650a08b4ae888337ff75bc16e9bd1db7b39a514a275bf2cc2a3f1f8cd95cf080b89ae42a0f684fc2bfc66",
+      "filename": "GriefPrevention.jar",
+      "minecraft": "26.2"
+    },
+    {
+      "name": "VoidTiers",
+      "project": "DkV0wn3n",
+      "version": "NMTipv59",
+      "sha512": "2c43d6c4fa74ad2f35c4f007ed3bf96230ebb0098aa3ce03a4ff89e05baaa4c9fbcdd4ce8300e62995d0868966fb1ce1af25590ba73b0812d949f6be209ad98f",
+      "filename": "VoidTiers-1.0-SNAPSHOT.jar",
+      "minecraft": "26.2"
+    },
+    {
+      "name": "CrazyEnchantments",
+      "project": "krxPuhWb",
+      "version": "zqJIrpCd",
+      "sha512": "d68ecfdbbacace30dd21d8df5da054e3e90cfb1f11ed4645563f1547c478ef9e2e91e01f9a17a41bce1570065209e710100914c93e0ac8519192be41931d49b2",
+      "filename": "CrazyEnchantments-2.8.1.jar",
+      "minecraft": "26.2"
+    },
+    {
+      "name": "AxGraves",
+      "project": "Cz6msz34",
+      "version": "UlEYAsey",
+      "sha512": "84e9e9e3ead5a720a3608f8fca6a1e4ef137ad0036f6af3f50fbb37f17960dcc3014825d4625e01e9b24361f3e6d3aea76d2e442f6517dd77c85f8e66d1b1d73",
+      "filename": "AxGraves-1.32.1.jar",
+      "minecraft": "26.2"
+    },
+    {
+      "name": "journeymapteams",
+      "project": "EV5wjtvP",
+      "version": "99aAW151",
+      "sha512": "112300762c317e937461e130d7421899229c6156518c4e39c7caddf8f73b0497409d6a9aad11519fc60b02d7448f2890db6147a73f79edf0f3bd0814bd238cf5",
+      "filename": "JourneyMap-Teams-paper-26.2-1.3.1.jar",
+      "minecraft": "26.2"
+    },
+    {
+      "name": "Vanish",
+      "project": "Mv4AIFSE",
+      "version": "upXEIsWr",
+      "sha512": "f0eb22e333fd3baab3aa19553898c926b3535d37a923daedb6743f231844446d58c858fcbf59e8460c1cfed02253fbe1c815d4586bf715daf02fd4cf63a8324b",
+      "filename": "Vanish.jar",
+      "minecraft": "26.2"
+    },
+    {
+      "name": "headpats-sync-plugin",
+      "project": "vETxChiy",
+      "version": "74tlRNNt",
+      "sha512": "fc06134bb42cff6d37dde37dc6f2c1f1db27e4892c00feb091bc8cdc883e610e312736ec6c59d6accce1f29b67c900d7e079b44c2a26308f31e8b7d80d3d5163",
+      "filename": "headpats-plugin-1.0.2+paper.jar",
+      "minecraft": "26.2"
+    },
+    {
+      "name": "BetterBoatMovement",
+      "project": "wTfH1dkt",
+      "version": "uHxekeNF",
+      "sha512": "f0e0cd7f79a0a0eff32b6a7e4c43442ee2e06c26994f47775bc2dd927d17e3eb19fc81927433ac8964a6d0d5aaa1bd69e60b0797a185833f582a6e46a00a8150",
+      "filename": "better-boat-movement-3.1.0-26.1+paper.jar",
+      "minecraft": "26.2"
+    },
+    {
+      "name": "FokusAPI",
+      "project": "rvZnCrhx",
+      "version": "sk9HUeRj",
+      "sha512": "bae3d4b45885c5a5f497f6572947267d137966fdaf78f4272ab2f7915e1d722676b64afde0d9070a9e0cee01660a3bb9f8c1953a1cd05d8fa5276a4fa769f433",
+      "filename": "FokusAPI-4.5.jar",
+      "minecraft": "26.2"
+    },
+    {
+      "name": "SimpleLogin",
+      "project": "Gh3tnMca",
+      "version": "DoOZcGGi",
+      "sha512": "f82cd9d9c1c81d415a3d8788477f0fdbe0b6d56712bd722e6f641e9426caa51a2c1d518d89c5da2f2a77dbf04177d0dcd79988ff5a9aca5c5d48192aa3ff6559",
+      "filename": "SimpleLogin-1.16.7.jar",
+      "minecraft": "26.2"
+    },
+    {
+      "name": "squaremap",
+      "project": "PFb7ZqK6",
+      "version": "ejPk2ZiR",
+      "sha512": "09c272457dd818c4050273e5aa2c9d50cd5cc9b1ab967e97cd34128ad11a95852c058084a87a4d10005af18db87414a9d046d34c046ef6d023a94ff8bc6d1d12",
+      "filename": "squaremap-paper-mc26.2-1.3.15.jar",
+      "minecraft": "26.2"
+    },
+    {
+      "name": "NexusAuctionHouse",
+      "project": "7jTY70FG",
+      "version": "3afAwP4s",
+      "sha512": "91e636e0d39c87dca0b12bc7925cb3e06630440f5902c3b367b12b04b329973bd780657ed1d352f0617e4acc90b58d61be20591cb00083150239967681e942a1",
+      "filename": "NexusAuctionHouse-2.4.5.jar",
+      "minecraft": "26.2"
+    },
+    {
+      "name": "Vault",
+      "project": "ayRaM8J7",
+      "version": "qZgRzoYs",
+      "sha512": "0eedea1591459e7e327315b43afa834a173c8c2ae31b3b235586d31963df29a4a6c0ef4b8f3fdc746e15afd47ee50c1ff93584543b5c2ef7c2a80135dba1136a",
+      "filename": "VaultUnlocked-2.20.3.jar",
+      "minecraft": "26.2"
+    },
+    {
+      "name": "Multiverse-Portals",
+      "project": "8VMk6P0I",
+      "version": "otf0vOqh",
+      "sha512": "7314d9f7c14fa4706b1283c80a1b3baf2c113f299510d98033be201c07979b283c637d1cc29a2a3f026779b7e70cc7ca53c92649af215a0f887acd803991f8e3",
+      "filename": "multiverse-portals-5.3.0.jar",
+      "minecraft": "26.2"
+    },
+    {
+      "name": "InventoryRollbackPlus",
+      "project": "XWKWAzd8",
+      "version": "eDsOfX6z",
+      "sha512": "7982cbea2b067844908c1e2a2b3b5bfd83c6e1b5e1390f4a8c46c0303e9b944c807f89806e8f7c8cb48a114724e2a706a1169f75fe2074247e2f761753888206",
+      "filename": "InventoryRollbackPlus-1.8.5.jar",
+      "minecraft": "26.2"
+    },
+    {
+      "name": "NexusCore",
+      "project": "wdQpi4W8",
+      "version": "FvLRFy9E",
+      "sha512": "10cc26a5603e3750e788ac69d92eef7e0737617c0a3c9c466ca0a403b78999df17ab161204595db5c61c47f1c204c52f9cd29a5f8b1713b0a6f3554cc96cd8ec",
+      "filename": "NexusCore-2.1.4.jar",
+      "minecraft": "26.2"
+    },
+    {
+      "name": "TPA",
+      "project": "t0Xh802L",
+      "version": "NZFr1iBV",
+      "sha512": "37a591f5b91e740752529e8fe6176f19bdeff794c00733627611f860efb9e725d479aa8eb4116b965b397ec021f8adf4b633d63c2d9e9ffd713edde093f20df1",
+      "filename": "TPA-4.0.1.jar",
+      "minecraft": "26.2"
+    },
+    {
+      "name": "AuthMe",
+      "project": "9js4IEHC",
+      "version": "tTOsg5Wq",
+      "sha512": "a72bb9fba35b7b046980d2f7f3c40635accfc04457fcf6dd678f5e6b6f3d58a0831495841b497050241aabb05a647813bcc286bd70e5f2a8c24730a58ad46157",
+      "filename": "AuthMe-6.0.1-Spigot-1.21.jar",
+      "minecraft": "26.2"
+    },
+    {
+      "name": "ExecutableItems",
+      "project": "g8Zwnnmn",
+      "version": "sMZCxfoA",
+      "sha512": "48f2d58aec6c9a4f1d7a8d9d28e9ac22119ea702b167c85f9b1f2ee135fed3ba8a064d26b2e29cbabe9a1879326994ff76223313540c88a8443b166ace5d3152",
+      "filename": "ExecutableItems-7.26.9.27.jar",
+      "minecraft": "26.2"
+    },
+    {
+      "name": "CrazyAuctions",
+      "project": "U3Q9GAst",
+      "version": "OU6J79i3",
+      "sha512": "ee3bcf797dac254f403763e7cc57f39a7338b7676300986ffb421c0901abada965bd7958c6d040972457d74a0b3dbeb65c29cb78ed2e022429e3c32cbe9aa549",
+      "filename": "CrazyAuctions-1.7.0.jar",
+      "minecraft": "26.2"
+    },
+    {
+      "name": "PlugManX",
+      "project": "yro4niHu",
+      "version": "j22EUw2Y",
+      "sha512": "69a516b0e13c44b5ed22478804cf9526022d44f89750180c34c72fd94eac0bbddce27abd4032a4edfcfdcf14d56b239b7da61428f25e0d64b4770958a5d0065e",
+      "filename": "PlugManX-3.2.1.jar",
+      "minecraft": "26.2"
+    },
+    {
+      "name": "SetSpawn",
+      "project": "L695BdOy",
+      "version": "8IVDxJm8",
+      "sha512": "0fb22a8a8f122b58d570780a76c7622a9c71bd35fd0af0f9bfd6e4dc33f39df84da4582e79e6a8278775324e96fa098c1f70d8d3c376803d629019b4f865b6d5",
+      "filename": "SetSpawn-3.2.jar",
+      "minecraft": "26.2"
+    },
+    {
+      "name": "FreedomChat",
+      "project": "MubyTbnA",
+      "version": "Pqu2VLTB",
+      "sha512": "94c97628e4b13762d9ba029fa1130300dccd63d31f15b5f29e96fc0586abd7392315fed8f51c772ba7e14fc4738a31d7bbd3c8c106d9929d378334ffe65c96d2",
+      "filename": "FreedomChat-Paper-1.7.9.jar",
+      "minecraft": "26.2"
+    },
+    {
+      "name": "ajLeaderboards",
+      "project": "C9BKEl8Y",
+      "version": "6nwpDKtA",
+      "sha512": "5742b2d974874db0f61b65f97fc14a4b1701146f7fd977699366bc0c26b0ed11c2a38bb8f4c9bad9383012aeb6e85e6c969388c6f98f8b78edb126b036dfab12",
+      "filename": "ajLeaderboards-2.11.0.jar",
+      "minecraft": "26.2"
+    },
+    {
+      "name": "Bending",
+      "project": "DzD7S3mv",
+      "version": "OIkwVCbS",
+      "sha512": "5af5dac0ed21ed9d1ac08370cc7612022abb4d82f19e6fa1116ad03a8821e19be0fba0d714d3412e24f45adc62e5e5f0b2b26167ab960a37f6b2ec970949a6ee",
+      "filename": "bending-paper-3.16.0.jar",
+      "minecraft": "26.2"
+    },
+    {
+      "name": "GeyserUpdater",
+      "project": "GOBGotbW",
+      "version": "87GMZPv9",
+      "sha512": "b08f4d36573f5fe2605a1a4e9e0e0440365853a49dbd62714692a872f991637060bcad772fd6137d61f7b223aa999ba08f828edef99b62cb0a148d5203c12932",
+      "filename": "geyserupdater-spigot.jar",
+      "minecraft": "26.2"
+    },
+    {
+      "name": "Timber",
+      "project": "52W2RPUh",
+      "version": "Bc7hzkik",
+      "sha512": "4daf352f3687de25afe4fd77b7d779ece2e2f610c734df17f612872a580f36936d9831e35b568d15b646c85722c5abae6e20d2ecb11b2f4d18b77bb74d729ca4",
+      "filename": "timber-1.8.4.jar",
+      "minecraft": "26.2"
+    },
+    {
+      "name": "GSit",
+      "project": "GOHbQGyX",
+      "version": "gnY5Flgo",
+      "sha512": "7813fe99d2fde47e3a40538c09b87b88b6101c27fb4f3305e0fd9bf806809c37e4e67c726f96596caca79785cdd7aa8d8ae724b211535775db21e602f57993d5",
+      "filename": "GSit-3.7.0.jar",
+      "minecraft": "26.2"
+    },
+    {
+      "name": "Maintenance",
+      "project": "VCAqN1ln",
+      "version": "PHVWydDH",
+      "sha512": "b5c59f86b7cf8dd2e06d4ce1a45980121d4bbaef3e1fd9072945374c8435bc11d146db1c641f9cd147693a83992e05aa16d99470f40baccef1b810834f11e9e5",
+      "filename": "Maintenance-Paper-5.1.0.jar",
+      "minecraft": "26.2"
+    },
+    {
+      "name": "All-In-One-VeinMiner-TreeFeller",
+      "project": "nUay74Bn",
+      "version": "aqBsIdOZ",
+      "sha512": "c6762db08e37ccc9b41a97bd8b28596fc74a5a538bca6ef808ae99a8f64a7ca31d7503a12665009b00eb41309d2a07329af603c8459485788b0ce230f741ce64",
+      "filename": "all-in-one-veinminer-treefeller-1.1.7.jar",
+      "minecraft": "26.2"
+    },
+    {
+      "name": "DeluxeHub",
+      "project": "FiktZRzq",
+      "version": "4C6cQWcf",
+      "sha512": "ac039a2ac93378e1a217025d45399b433e1ebd5f7a9a8387a55ede470dfec087bcc33c3889ddfac5dfd2d50515bdb47e5e388a8e4fac4eb6002f4080126892c1",
+      "filename": "DeluxeHub-3.8.5.jar",
+      "minecraft": "26.2"
+    },
+    {
+      "name": "Quests",
+      "project": "T8iZG3U1",
+      "version": "fD1cWOQu",
+      "sha512": "9e901852419a3a1ac3fbcd120022d27936f35bece7692a5895e958e64ad844e75bb7d41edd139769a0e71f2800d7dfd5d3c623b17fcbbc6e3a6a126dc1265d71",
+      "filename": "Quests-5.3.2.jar",
+      "minecraft": "26.2"
+    },
+    {
+      "name": "MinerTrack",
+      "project": "O3VQnhG2",
+      "version": "qqtUETWF",
+      "sha512": "43153531245a7cce15fefd0e79208ce545f421dfe1b878be092dfa2ac73109a5bc8fb87e662c00b4cf95621952400f32a0dc7d56ea04851c50aa917b13a9763a",
+      "filename": "MinerTrack-2.1.1.2+bukkit.jar",
+      "minecraft": "26.2"
+    },
+    {
+      "name": "PowerGems",
+      "project": "kCgEfc6s",
+      "version": "Di5S3qjs",
+      "sha512": "5b088ddf77bd73218ae483ad6164b23ddb24773c8b77f389b49f12fa155c14a46d818bea6588c04efad9dd1a5a68240d15ee807b4270bc36b89173349f68dc3b",
+      "filename": "PowerGems-3.6.4.3.jar",
+      "minecraft": "26.2"
+    },
+    {
+      "name": "webcam",
+      "project": "KLTWlg59",
+      "version": "ytZ6pvYZ",
+      "sha512": "ae8a22f1e833e5a3549b5baa8f6dc63a5ce75b24aaf02d329a677fac06db5073d7007b94ef3a79eb9b217d1b120bf04f563e0263ac7a81240edf7d5f8a437ea2",
+      "filename": "webcam-paper-4.4.0.jar",
+      "minecraft": "26.2"
+    },
+    {
+      "name": "AutoTreeChop",
+      "project": "pwCm0TtE",
+      "version": "o9SdPqFP",
+      "sha512": "e4047c5a7f465fa1741f6e6c91f3dab14896dc8573f4b5102374f33e6e6cdc1f67a113e8c118213e847d1d113d5efa0602785a91185180b02ed3b75c7c154dbd",
+      "filename": "AutoTreeChop-1.7.5.jar",
+      "minecraft": "26.2"
+    },
+    {
+      "name": "AdvancedPortals",
+      "project": "axTqSWQA",
+      "version": "OiYxu4ab",
+      "sha512": "51766fbdc70d057edb687997fe087e106332abee1bce36c8feec109902cec16ee6480bb9df2d5bbc9d39fbc936a79024ba489286b89e81656725f4df0dccaa08",
+      "filename": "advanced-portals-2.8.0-spigot.jar",
+      "minecraft": "26.2"
+    },
+    {
+      "name": "SCore",
+      "project": "ZfcV7L06",
+      "version": "FuHCZpcd",
+      "sha512": "1e345f22eca94fdfacf6292ef86e5b86d7cea125903ed7656daf274a87a8a087f0b5cc1e47e66ac64afc9031d995495a16df9623077b139f7b4fcf3a9049e914",
+      "filename": "SCore-5.26.9.27.jar",
+      "minecraft": "26.2"
+    },
+    {
+      "name": "MythicMobs",
+      "project": "NLuc7Jjh",
+      "version": "YVgkWAjK",
+      "sha512": "3883999f5d1321127cd998819d7f1cea22f9a9b7119ee82fd25db172ea967758c05dc6b6dce9a0bcc6a358cedf3380d7ec81e3d20816de010aedec71d8e50b2a",
+      "filename": "MythicMobs-5.13.0.jar",
+      "minecraft": "26.2"
+    },
+    {
+      "name": "DeluxeMenus",
+      "project": "kKZkPgJ7",
+      "version": "PNKQ6RMs",
+      "sha512": "c6f01e85ee5b96bba4e65571db133c45fbf157baec4160ecc83eb9f744cbc914e31079bb70cecd9b64fa329564b2e8c842e43c9976a365a54ccc5eb719ff8b65",
+      "filename": "DeluxeMenus-1.14.1-Release.jar",
+      "minecraft": "26.2"
+    },
+    {
+      "name": "SimpleScore",
+      "project": "qG43Afem",
+      "version": "g9v62rqb",
+      "sha512": "667eb04b7600950c829206116af4b7c4a6877dbba9ead00a8e82ec272bf3e8368c748fea66f712ef8fcc683e2076cfceab66957a08152464757ea6cf5ceb674e",
+      "filename": "SimpleScore-4.3.1.jar",
+      "minecraft": "26.2"
+    },
+    {
+      "name": "AdvancedServerList",
+      "project": "xss83sOY",
+      "version": "JCiW7lUr",
+      "sha512": "a2150c9cc3c02ebb3430a0c1e660a29a9ad065e940a48d03b3ea3094a38c270abecc8a64b14f964f04df1d541fd5655c8f0b4cb073552839233f7bcf8d19d5d4",
+      "filename": "AdvancedServerList-Paper-5.9.1.jar",
+      "minecraft": "26.2"
+    },
+    {
+      "name": "UltimateTeams",
+      "project": "O5OQXCl8",
+      "version": "bWbGjJKk",
+      "sha512": "6df818e1509558f529579d134f2b575ad39e8946f6a2e8aa8121cf8eb7f73d27e2c9e7a63659c3d54f51bc3cd4f336d207fdc4b41230160eafd6b6c04d92104f",
+      "filename": "UltimateTeams-5.0.4.jar",
+      "minecraft": "26.2"
+    },
+    {
+      "name": "InstaRestock",
+      "project": "5kZMR4tZ",
+      "version": "9aDqsDK3",
+      "sha512": "ddb4e44b1c369d0bdbc4feb9006d33bfce20538007554ed9fc958bd39923f4f00bc5c5f60a066b0ac8c07346181c9ea43753c1d4aa17e4f1269a8c84cc4e50f3",
+      "filename": "InstaRestock-1.1.1.jar",
+      "minecraft": "26.2"
+    },
+    {
+      "name": "BetterStructures",
+      "project": "KYXglN2M",
+      "version": "BAQLxY71",
+      "sha512": "0f45117503c1b8cded4fad8189dc1d134e4984607871b6f6e8ee3ca764e12578a2d28d51b1a226d8bf520cbff197ddc86945a54414b9f7ebe455d785b93d8d79",
+      "filename": "BetterStructures.jar",
+      "minecraft": "26.2"
+    },
+    {
+      "name": "Spawn",
+      "project": "Pw3KRjwE",
+      "version": "uVfDtViu",
+      "sha512": "5e8e64587f6f22221c247b0044a866d0de24d37acdfd983b15b33584b617725e35f650e0a77156ff64972226cb05bea0e02a6eaeb4eb4f80dcc316e9c658149b",
+      "filename": "Spawn-2.4.4.jar",
+      "minecraft": "26.2"
+    },
+    {
+      "name": "UberEnchant",
+      "project": "PoPWpJ4U",
+      "version": "Vca0yOJP",
+      "sha512": "be5f90dc76697efe264349e5cb55c627406a3f16ad8473244c86fe68c554e9b380c438604b5e6a9a21611470b87d8334b2b68575cf670d8015c5e24b6268b3a8",
+      "filename": "UberEnchant.jar",
+      "minecraft": "26.2"
+    },
+    {
+      "name": "Vault",
+      "project": "rj9SgaYL",
+      "version": "nEmMQYJq",
+      "sha512": "e6ab92eb76bc6bbe57b417dfcfc1d5711a578540153088a689aa5850d741ac9ece7b8c1718cb959c0d59540c8e48b89351a650e78b4b597e71dc424c14004d11",
+      "filename": "vault-2.1.1-java21.jar",
+      "minecraft": "26.2"
+    },
+    {
+      "name": "monkeylib538",
+      "project": "gYap5A8T",
+      "version": "6Gk97KY1",
+      "sha512": "87e8542a07a0a00a81a5f7d630bf28d2733a819a6fab64b8b813b39f68c996127039d2c29690d693dad376af980f6f36b941f1a79eb77002ed3c2282766e3bea",
+      "filename": "monkeylib538-paper-26.2-5.3.1+paper+26.2-all.jar",
+      "minecraft": "26.2"
+    },
+    {
+      "name": "SimpleTPA",
+      "project": "6t5Ziqmz",
+      "version": "8c0t1yco",
+      "sha512": "69622770dfb43047eb57fd3a5ba5084f039014c84a758ed0a178bc515cbe8b85d2f665fa90835e4863e3d435e203e3e89723274f463573e2933026850bd90bae",
+      "filename": "SimpleTPA-Paper-1.6.jar",
+      "minecraft": "26.2"
+    },
+    {
+      "name": "pv-addon-groups",
+      "project": "g2HFPeCl",
+      "version": "IekmKjyq",
+      "sha512": "814a1671cf2ca644aa3a71808db8d73ebe71b3d5ec5108da1f0fa6c00fc41518d4d8605a530546fb17afcec85ec63ff81ad829919e2c737ba897086b73bbca8f",
+      "filename": "pv-addon-groups-1.1.1.jar",
+      "minecraft": "26.2"
+    },
+    {
+      "name": "OrbitalStrike",
+      "project": "w4DHPxym",
+      "version": "KEEQUL8i",
+      "sha512": "ed63bb027f553c0e04538b1d6d0469334b2c7abf6f136373904fe45ad64e56cf04a9f31ce61afc76f2048a89de126191a94571567cfe4e96db47017d58d3faed",
+      "filename": "orbitalstrike-1.6.8.jar",
+      "minecraft": "26.2"
+    },
+    {
+      "name": "PvPManager",
+      "project": "1Ffl2uIq",
+      "version": "rE8pwOLY",
+      "sha512": "fe21ce4c6806395601293431364bdf187722cc8785581533b1ce90b842f82d0939ac741ac70268a2856924b222f59eaf1ed602667d9ce7c8870b8b319087b69d",
+      "filename": "PvPManager.jar",
+      "minecraft": "26.2"
+    },
+    {
+      "name": "Chunksmith",
+      "project": "4BeAEBIb",
+      "version": "FbFtmqSi",
+      "sha512": "8a6111ff1281f076411465aad5818bb8dbf31e51d0a2875077f3e2d77ba8de91de8fe2f5dcf0845c1c3fda0b0bc825bc7ce77e4a73af3311ada0f6c5261b4490",
+      "filename": "chunksmith-4.4.0+26.x-plugin.jar",
+      "minecraft": "26.2"
+    },
+    {
+      "name": "InteractiveChat",
+      "project": "VOenPQ01",
+      "version": "p9RVtzN3",
+      "sha512": "b62e21b2a560aecd70cb177a770e71523617b5b1f411f684e2b9c3e9542aa7f37345206d591a47704ba51c2e4cc4eaead5fb653c8774264fc7a17f54cd25cd3f",
+      "filename": "InteractiveChat-2026.1.1.0.jar",
+      "minecraft": "26.2"
+    },
+    {
+      "name": "Duels",
+      "project": "pQyMZOan",
+      "version": "FtNv7dQ7",
+      "sha512": "08c2db17019b9fa12c98433d9b07b375b7743601fa39eaef7f1de3d4afbf24c8e266c480171b7132520f5d0fcd19acece7971b132aacb029bee78e552bbe9a32",
+      "filename": "Duels-Optimised-8.2.jar",
+      "minecraft": "26.2"
+    },
+    {
+      "name": "TakeItOutPlugin",
+      "project": "usAyJ0Wy",
+      "version": "VbFECFj3",
+      "sha512": "43a2ba924c959434723e4a287f0a3ed0cdd34ed37bea90614e63f1f166288d782d7ddcdca84d85952face2fa707286b6c4a1d5000c0c1c228fd023e6ce8258c9",
+      "filename": "TakeItOutPlugin-1.14.jar",
+      "minecraft": "26.2"
+    },
+    {
+      "name": "CommandWhitelist",
+      "project": "NnzdhiPb",
+      "version": "epYLVXGa",
+      "sha512": "77b89684a3b893d94ca9c7e818b0e1f7bef20f3e8352156b6eccf46a3fa10827a5ab2859965c36928ab57c97efa023d36b0e0d790ad0cb5138dfacf36a7b5528",
+      "filename": "CommandWhitelist-Bukkit-2.12.1.jar",
+      "minecraft": "26.2"
+    },
+    {
+      "name": "WildRTP",
+      "project": "5AKhI9Ob",
+      "version": "52mmSn9p",
+      "sha512": "f23071e8370d55f0ecb8cb6e743d41fcdf5734b8d3d791e45805543187a9de29764ffc5da5723729611a059147c5d0b3f599a534f5c7914cf78232e3032fbc06",
+      "filename": "WildRTP-4.0.jar",
+      "minecraft": "26.2"
+    },
+    {
+      "name": "squidserversitems",
+      "project": "fmOvPGnu",
+      "version": "vpEBi7rH",
+      "sha512": "7478fa317ff50c5b96d510ed06620ad0fa43146208f9f859f8f0f1ec4c3f2a0f44987ec332fbe6b257e4ea8dcb115a950d33e56579229f25a554f208edab007d",
+      "filename": "squidserversitems-paper-1.0.0-SNAPSHOT.jar",
+      "minecraft": "26.2"
+    },
+    {
+      "name": "Multiverse-NetherPortals",
+      "project": "vtawPsTo",
+      "version": "RRa80eDI",
+      "sha512": "20a946c1b2a701fa7bb93318f68e698579985b587153824240c270e073a55012ea2ee37ce53306ca9bd38ba8dd96846d31b02946df1b973faa7d7f5004ab5238",
+      "filename": "multiverse-netherportals-5.1.0.jar",
+      "minecraft": "26.2"
+    },
+    {
+      "name": "Brutal_Nightmare_-_Insane_Difficulty",
+      "project": "OBTB2hmO",
+      "version": "NhXmp0pM",
+      "sha512": "10a336389cf0b3315c8219d329390264d78e28bcd49f4992f93df37932797edcbeeb78a88fe636ecff1fc06f8bb7d46c2c3334febf59b6b4b1dd57618aaf0ea9",
+      "filename": "Brutal_Nightmare_-_Insane_Difficulty-6.9.5.jar",
+      "minecraft": "26.2"
+    },
+    {
+      "name": "CommandAPI",
+      "project": "ExxvCi0y",
+      "version": "DL0GQfHk",
+      "sha512": "b197065e8388ee45b3ab8915a719f469e973b81dbce2e8d23e60ec6fed2973f31c39b107186b688103f242a934eaea3a6995986b2208ecfd9df323e7919f7ce1",
+      "filename": "CommandAPI-12.1.0-Spigot.jar",
+      "minecraft": "26.2"
+    },
+    {
+      "name": "AttributeSwapFixer",
+      "project": "P5oyhfVZ",
+      "version": "jeQxn0Ia",
+      "sha512": "abf4d5da3da2c34aabd4cf11dc24a469bcc77198616dd4744a640b35f3e5a832106f54b0c819211758ab7a279e13904b41561fa2da2afcee349399dc2762899f",
+      "filename": "attributeswapfixer-1.0.jar",
+      "minecraft": "26.2"
+    },
+    {
+      "name": "CombatLog",
+      "project": "LI8sodAD",
+      "version": "XQkuttdy",
+      "sha512": "80efa7e4909848b371aca81328a73f673cd2b5a71a8f82d423f7a4ead50565467e8bc5dce0fbdc15812fc56f695a197fec622c21f9b29ceb675a746544ca10a4",
+      "filename": "CombatLog.jar",
+      "minecraft": "26.2"
+    },
+    {
+      "name": "Simple_RTP",
+      "project": "bdnfYpi8",
+      "version": "iofreya9",
+      "sha512": "d9a6e56c5c41942a5bc5043e9680e33e544f313ae43f10ad245f5e4386afd37eb1b6e0a7884e828b3863de1830fdecf5e0d3d90ef74a936c66222e9401af8946",
+      "filename": "Simple_RTP-1.0.9.jar",
+      "minecraft": "26.2"
+    },
+    {
+      "name": "OneMace",
+      "project": "OQrFoWOz",
+      "version": "xGTssxDN",
+      "sha512": "18fd2a8ec64088c9e09ea0a2e1d2c6f74a15bb97ef48382e48b3d51970b675ec93a2e4eec389512209aa11fa9bce3e64bf2c69226bd8aa3c27324bd44f7743d5",
+      "filename": "OneMace-1.08.jar",
+      "minecraft": "26.2"
+    },
+    {
+      "name": "LPC",
+      "project": "LOlAU5yB",
+      "version": "ujzZ1xJ4",
+      "sha512": "4631e38de169c83670c1e5666e3977b5393a529401627f739d810f35442ae56a5ba99c88cc2ae3a225d672f200d8fa21425a6fceb201954256780c2ab74abd13",
+      "filename": "LPC-4.4.0.jar",
+      "minecraft": "26.2"
+    },
+    {
+      "name": "DreamDisplays",
+      "project": "4IIKQyBu",
+      "version": "E5pgyQxp",
+      "sha512": "fe0f064ee1d04a73d90351eeb76138ad232ae1ea2aea6bf11cdb2c4828e38ebf1e627b71a409d3a7c7939aba926d5ad21f43f3466c167131b0549f8c103b1123",
+      "filename": "dreamdisplays-paper-1.9.6.jar",
+      "minecraft": "26.2"
+    },
+    {
+      "name": "pv-addon-sculk",
+      "project": "7dI2zrDy",
+      "version": "HmseAzbt",
+      "sha512": "24d5ed01c28590a1700979741c98eef98e65062ca2df28052578eee5bddb7d4c61b75345e54c0f872788c2f7f99e3f713894df845479ffcc7fc429283c179852",
+      "filename": "pv-addon-sculk-1.1.0.jar",
+      "minecraft": "26.2"
+    },
+    {
+      "name": "Waypoints",
+      "project": "1c2olKOU",
+      "version": "xuikCt6l",
+      "sha512": "f1e7f2cce62b75579f508098303ad19aad2bb6e377fa8b097c67160bea4abde5edc3c43bf7ba094abbb98a7c15f05977b1888536df4eada4a276662c7180be94",
+      "filename": "waypoints-5.0.0.jar",
+      "minecraft": "26.2"
+    },
+    {
+      "name": "BlissGems",
+      "project": "IJrTrG5E",
+      "version": "y2yF2Jie",
+      "sha512": "d6551db78ee81659cc6635960eff0cc069d9de8438144dad36f2e099f6dbc4667aac5300ae94874685952da2ca5d203bc49beed36aa3da22b2da6d2539ab62e5",
+      "filename": "BlissGems-5.0.0.jar",
+      "minecraft": "26.2"
+    },
+    {
+      "name": "BackpackPlus",
+      "project": "lDAFcnRN",
+      "version": "vsRfbexG",
+      "sha512": "e2385aab904864957ec1063f4faa9c553ad8e68604cb719a74b8a3a03c7459b628f82b10e7f4a56768ee77511129a0884bda7d4168074d26cec10448ce80ff5f",
+      "filename": "BackpackPlus-3.2.0-all.jar",
+      "minecraft": "26.2"
+    },
+    {
+      "name": "EliteMobs",
+      "project": "ypMp4OVC",
+      "version": "PNUL3xYe",
+      "sha512": "34f028c74fe180de1b769774cf0364e79611add3774ad8c1b2971c1f7e3c47802cd086e25606682f05ecbbbe674ad2281f37a64ff2ec3b37c224b97660cd39b7",
+      "filename": "EliteMobs.jar",
+      "minecraft": "26.2"
+    },
+    {
+      "name": "ShopkeepersAddon",
+      "project": "pznDR0gz",
+      "version": "kE1h0l5B",
+      "sha512": "2bed6b6e4d84a70c68da444f46d4949bcdc38cd13e6c8303e5b171e35f5ab453d146ccdb15d44a95f3d4e1b7660d3722b51163073558b3f10334531708667945",
+      "filename": "ShopkeepersAddon-2.27.0-260811.jar",
+      "minecraft": "26.2"
+    },
+    {
+      "name": "Origins-Reborn",
+      "project": "17wKhP5n",
+      "version": "XneO23OF",
+      "sha512": "d9a743e448464eb4280c7042ae1575f7696c1dff047032ac18d17ae26053e5b99c3a27a7e49171f89142c116a87600d0ea1727070b37d13da78df1d468bda087",
+      "filename": "Origins-Reborn-2.10.11-all.jar",
+      "minecraft": "26.2"
+    },
+    {
+      "name": "VoidGen",
+      "project": "DCTiMOWF",
+      "version": "MS0I2z4j",
+      "sha512": "85e8be263f26754e0a30744580bfa8304ef9a55a856f1d7c2b5209aa7e2e51ea3756ce5a2304f3d20671743cc83f27ec37ed317bbe187bf5848fe5687271dd29",
+      "filename": "VoidGen-2.3.8.jar",
+      "minecraft": "26.2"
+    },
+    {
+      "name": "Concerto",
+      "project": "A0VZd1kW",
+      "version": "XcmfQXOu",
+      "sha512": "a81c87232c3aa39d3deb667bf41dc682e6149e376e96c58da72f892219a289e748ba35c852dfdfe404de3b7998047162867bc7a87939cc17fdf68501589853ac",
+      "filename": "Concerto-mc26.2-paper-2.1.0.jar",
+      "minecraft": "26.2"
+    },
+    {
+      "name": "AntiXray",
+      "project": "7TbtGLSU",
+      "version": "XcxRbuEq",
+      "sha512": "ffe8f643842b9718f0505499e02681eada4b8eae72973d4be3255cb2f4ac77d39a1ddc3dd5adbf9a047164ff7999ffedaac404e1cd2bbd78aeeff66953b033d4",
+      "filename": "AntiXray-3.0.jar",
+      "minecraft": "26.2"
+    },
+    {
+      "name": "AxTrade",
+      "project": "nZSk44a8",
+      "version": "Oh91wiLI",
+      "sha512": "807b183814ae827e5bbcdfd0ac9ca32b516a0e6defe5cdad205d42cec1f04441fc15acdfc5cfd803fc058de8b30378d90db43f35de994c4e1e2a371086e8f1d2",
+      "filename": "AxTrade-1.28.2.jar",
+      "minecraft": "26.2"
+    },
+    {
+      "name": "ConditionalEvents",
+      "project": "4EEcEnDG",
+      "version": "PChRojpm",
+      "sha512": "02d7aa71e542c21ea33d00ce02c6fa726a99e2d99b58f015d7908c9083265bacdcf83f6e28d236050b80dc093255bc3ca54630ebcf21553d4898535c477989f5",
+      "filename": "ConditionalEvents-4.80.2.jar",
+      "minecraft": "26.2"
+    },
+    {
+      "name": "pv-addon-lavaplayer-lib",
+      "project": "Kx9d4acU",
+      "version": "kxLi3Vh0",
+      "sha512": "7409b0d3d8c77297a0458021af088a26db55308b7d36de872bcad2fd352989217ec77104ef85e867add53eb02f5ba1c4a0ca132fb8444f5281fa8dee01531545",
+      "filename": "pv-addon-lavaplayer-lib-1.2.3.jar",
+      "minecraft": "26.2"
+    },
+    {
+      "name": "TerraformGenerator",
+      "project": "8JQgYY94",
+      "version": "eQBjAPOg",
+      "sha512": "56627e7bc00e780d231b0e2cb527675e12474ce586174817011801e13af6cb18c2049e1bd1429f2744f1f7b7800c64a85cb6a408c1b84e205c1a5333836c58d0",
+      "filename": "TerraformGenerator-28.0.1.jar",
+      "minecraft": "26.2"
+    },
+    {
+      "name": "BreweryX",
+      "project": "gvXaGv1n",
+      "version": "XmLbPZhp",
+      "sha512": "e1ccd1958e614b130762e2a6ff5fe7f9eff9702e63e89b7d4db458a5b8f9c9050b52829b742deac9088ceef25d4ffe550e04b3ec9e4eff02d0af67ae6715159b",
+      "filename": "BreweryX-3.7.1.jar",
+      "minecraft": "26.2"
+    },
+    {
+      "name": "TreeFeller",
+      "project": "YrkmSvXh",
+      "version": "z2Q7HQBa",
+      "sha512": "f6aad86229f21c0ab8e5aa3c9695235cc73831dfca53c46e66e281808266e367536c654ba69df18cf3078bf0d02b3abb753226e0c96ee9193fa2562a6388f81d",
+      "filename": "TreeFeller-1.32.0.jar",
+      "minecraft": "26.2"
+    },
+    {
+      "name": "SubtitleMod",
+      "project": "E2wOuMwA",
+      "version": "hNbmDCJH",
+      "sha512": "8779fd838b30bbf45fc3675eaad844f5a29c6b3a60f737bbeba99d7616f714a1ac0d715cd3e260cee6529ab81151489365f639be56c8a0c526ddd19dcaaf6894",
+      "filename": "SubtitleMod-Spigot-1.3.3.jar",
+      "minecraft": "26.2"
+    },
+    {
+      "name": "ClientID",
+      "project": "BfVAPsBN",
+      "version": "ROKPNwou",
+      "sha512": "601aeff4553509c97a544bc867777e0c80e2d839f6adf61cf4c48a2aaee9ad388412b75653d8ae9d899b6e9304d59917f6ecd9195a9e66fed85e857ec2d26d6a",
+      "filename": "ClientID-Spigot-1.1.8.jar",
+      "minecraft": "26.2"
+    },
+    {
+      "name": "ItemTag",
+      "project": "dr0F8gew",
+      "version": "twSNgo45",
+      "sha512": "d7ab059f6d6dac123380608b2f15faa8544cf7fff856a3c490f9a6710ed6a136974a8e0d4cf6676277fdd1164492e296d16ec10ee163df684ab2360b921b28f7",
+      "filename": "ItemTag-3.7.7.jar",
+      "minecraft": "26.2"
+    },
+    {
+      "name": "AuthMeVelocity",
+      "project": "sG6SrXta",
+      "version": "tgIjpa3D",
+      "sha512": "dbc4ce06f49153939b162975cd31bd3bd9733febe11eb7f831d7477b704acd3fe477db04957e5b8d706585d7f97c398b8d19b66e707f8727a5a219a008066bb4",
+      "filename": "AuthMeVelocity-Paper-4.3.0.jar",
+      "minecraft": "26.2"
+    },
+    {
+      "name": "LoginTo",
+      "project": "A5foNgax",
+      "version": "iLDVKwAQ",
+      "sha512": "a37293efb575f7032db64e42168a3fa1c16646dbcb0bfeae8b6f6c123502f2b79f513758a634da4abc06efd2f8494dcd3c3fd0c4dbc106bd1b37a2bc6f83326f",
+      "filename": "LoginTo-4.0.2.jar",
+      "minecraft": "26.2"
+    },
+    {
+      "name": "Double_Jump",
+      "project": "hvSJRj1T",
+      "version": "qrgrwmpV",
+      "sha512": "5a3dc28693065549109a60c8ea31fcf14fbee874e4a67d3425a0a58a268ae82f831cbfb31f8fcf0a5934b1a5a7e1cbe8e5a4d3d6ff8debc6ef98386504e1cc4e",
+      "filename": "Double_Jump-4.5.jar",
+      "minecraft": "26.2"
+    },
+    {
+      "name": "Sonar",
+      "project": "I2qO6xbc",
+      "version": "w7ajvWgB",
+      "sha512": "fbb69ce2a375a27b4dc10444cd80d83fc5fb11d3491f9355a141c7339d7eaa9ec00e62835b82149a65ed3bb1fd577f0457cad1dfbaf86004933269309e19cb5f",
+      "filename": "Sonar-Paper.jar",
+      "minecraft": "26.2"
+    },
+    {
+      "name": "QualityArmory",
+      "project": "flkUwsSr",
+      "version": "P6F7FYA0",
+      "sha512": "66baddfcd1df73b5b66469c28814da7412cf6226efd525f286ead237f4dd8c77908f0ddc94f9cebd01d61d1c5206d966f83503408fa1fda3067ca1e88cef92ee",
+      "filename": "QualityArmory.jar",
+      "minecraft": "26.2"
+    },
+    {
+      "name": "FurnitureLib",
+      "project": "DqcgUFzu",
+      "version": "KYu9nBUk",
+      "sha512": "1c1814763a0df5c74009e71028612004658cddcef3e516eb7e68831b63172611be88a7de07ab29669f91858879cf3343943e05523093ded41b951aa4607789e6",
+      "filename": "FurnitureLib-3.3.2.jar",
+      "minecraft": "26.2"
+    },
+    {
+      "name": "CustomDiscs",
+      "project": "1yowwDpk",
+      "version": "v6i1KBiV",
+      "sha512": "6e48bc9068bfc0affd6f4feab0e6fe6ac41e9c4cbb1ba2f2ea1cb06ce2286e7ca84a48f85a18f938fca83729a458aa75d381c22c8a6b350c6231512d37c58ed1",
+      "filename": "CustomDiscs-2.7.0.jar",
+      "minecraft": "26.2"
+    },
+    {
+      "name": "HeadDrop",
+      "project": "mT6OgveE",
+      "version": "j0dOHL8P",
+      "sha512": "a9034bb3e7024d95aaec13bbeffe650a184f2a3e826a67307b1bea4eae2ad5f46f0fcd17c5eade722b580999c255e3277cd6ca7b053df4f449aeb13972e4b0f3",
+      "filename": "headdrop-3.1.0.jar",
+      "minecraft": "26.2"
+    },
+    {
+      "name": "SuperVanish",
+      "project": "rabHya7R",
+      "version": "Y63mab0U",
+      "sha512": "8a2140c5b6d5fdea8177e222cca8ebe310f0e44b791954209d423ef912f1b089efbc4d27a9264f986b403876f02af91ff9cffa3f53f2dd61adb7fb6a99c34812",
+      "filename": "SuperVanish-1.21.x_3.3.jar",
+      "minecraft": "26.2"
+    },
+    {
+      "name": "Sleeper",
+      "project": "Kt3eUOUy",
+      "version": "hvoPVYQT",
+      "sha512": "c8526f7b956d88854777af7c765aedc7880b45d71cc9ef1242ddf7609f2b08154573b423c4162ecd92c3298b8b1c58f3f2e1c6c8b20377b271a01c7c919fea76",
+      "filename": "Sleeper-1.10.8.jar",
+      "minecraft": "26.2"
+    },
+    {
+      "name": "CustomNPCs",
+      "project": "ptXUpAzg",
+      "version": "eJX6pF36",
+      "sha512": "0b5e628151a76469f2c693c7ea5506e4bb7aaa38ecfdbcc541cdaa9ad44b4432f9aee895154b9c43598414b531f59841758f9d7ef82e8c9f4282ce507675fdea",
+      "filename": "customnpcs-1.8.2-all.jar",
+      "minecraft": "26.2"
+    },
+    {
+      "name": "AxVaults",
+      "project": "xquVwxlu",
+      "version": "flOVDSAG",
+      "sha512": "47a35ff9a47d810111bd42695dd8c9eaa3c2e43d609da5626e4006601e122d1ade7e5ea9f56f034bf66e4f02a9175602bab1cb443ab00f3efcd0bcb4f9a2f5ea",
+      "filename": "AxVaults-2.16.0.jar",
+      "minecraft": "26.2"
+    },
+    {
+      "name": "PhoenixCratesLite",
+      "project": "9hyTHJcs",
+      "version": "ks24Yz4t",
+      "sha512": "e0f947983c789b84bdeebb4700fe0bfb87ad6e84e2eff0ab6c924f6d5c62a66cf50a27a60bdbe713f83c9f6199be9a6d0858bb2ccefd692c1c08e822903f9a62",
+      "filename": "PhoenixCratesLite-6.2.1.jar",
+      "minecraft": "26.2"
+    },
+    {
+      "name": "AuctionHouse",
+      "project": "GgFbifPu",
+      "version": "YAdz4ogD",
+      "sha512": "33f0e60a518f6770b7251a007fdcf9383725217278e874914c887cf99fc92c8edfa86a7e789b51c6ed80fc5fc61607f4594a05152f3eaa11d12e176705f109f5",
+      "filename": "auctionHousePlus-3.9.jar",
+      "minecraft": "26.2"
+    },
+    {
+      "name": "DonateCase",
+      "project": "LxLiVbUy",
+      "version": "bXZzspNt",
+      "sha512": "0765d0f01baecf0f8982403ac3cacee6c2ba48481cc822da646c688f3dc50de2e2196e08104898d2c7596f78c595cd246336c03162353b0b8e9a7987391b5c3f",
+      "filename": "DonateCase-2.3.0.2.jar",
+      "minecraft": "26.2"
+    },
+    {
+      "name": "magnetic",
+      "project": "LLfA8jAD",
+      "version": "QubhGbJk",
+      "sha512": "efbc44b96e9c2fb076b5549452d3f8410dbe4e06890275b49723d123963cd0656a9c060849a30e81250266f692fb8883e865c30de23f13e5f7c7052b3cc83fa9",
+      "filename": "magnetic-3.15.1-26.1+paper.jar",
+      "minecraft": "26.2"
+    },
+    {
+      "name": "BetterModel",
+      "project": "4h8rX3rt",
+      "version": "QTU9HP83",
+      "sha512": "e67ebd7e83a31d651d86baa1c39c6ec7995f786d1fac1a1f45e16e276521154e2f07b6ec3b428d86e978d955865d668c38ccb6bf19ec226e8b3c785c1d451aef",
+      "filename": "bettermodel-3.5.0-paper.jar",
+      "minecraft": "26.2"
+    },
+    {
+      "name": "ElytraVaults",
+      "project": "qvUvo44k",
+      "version": "ilZb0FkS",
+      "sha512": "6ec212fc8abee20ccda05fd7d6e80b4a7aa784f2eb822919a2f1cf69d826486f79d84d41cf1814f47d1890aa3a679359da8b6dc196d675943a13295f456bbdb3",
+      "filename": "ElytraVaults-1.1.6.jar",
+      "minecraft": "26.2"
+    },
+    {
+      "name": "DirectionHUD",
+      "project": "H8WCXRtb",
+      "version": "u876aZ5C",
+      "sha512": "65e7e9e93dcaf716d86a6290066e2cb8c4f386a49893fbf3b65af9507893fae924ecdbfd16da1f596189641069892bcfe61d32cebe3b600277f2f64efb5fab2a",
+      "filename": "directionhud-paper-1.8.4.0+26.2.jar",
+      "minecraft": "26.2"
+    },
+    {
+      "name": "LevelledMobs",
+      "project": "eX8JZ3Zr",
+      "version": "dSBu3PRW",
+      "sha512": "65e3363d5b0df70519e49d95c31e2c5df405f8c64018019eefdd1b710de134835602a0f350b0b67fc927b6217006ff92cb9be6e01238e49132896014c7e1776a",
+      "filename": "LevelledMobs-4.5.3.2 b159.jar",
+      "minecraft": "26.2"
+    },
+    {
+      "name": "TradeCycle",
+      "project": "GpyBM69F",
+      "version": "oYCeMLy6",
+      "sha512": "cf776cb933b2bb62919a5753ae624377d520e71c0f00e33958ee034115d9d015b5a984328058f4911a614d5add9571572091d996282d2ca1e3c30036f67600d6",
+      "filename": "TradeCycle-2.1.0.jar",
+      "minecraft": "26.2"
+    },
+    {
+      "name": "SignedVelocity",
+      "project": "7IbzD4Zm",
+      "version": "oEqZsNvv",
+      "sha512": "1e7e7d82cf5b64a504e04d2a1614753c5dcf66cd2c70d5b4feb71c41893261186b01a78b82f54ab1a0f6d2795edb6b7806095d22d00a98ec8141877e3f3e72b5",
+      "filename": "SignedVelocity-Paper-1.5.0.jar",
+      "minecraft": "26.2"
+    },
+    {
+      "name": "Towny",
+      "project": "Vs77PB2W",
+      "version": "pra46LOM",
+      "sha512": "68afbe2c19a611d2366705959e9d32df0a5f88e656d1e8c8334c166ada36d6ffa500db00fe3990ac4e5483786aafb20c686d5daadc55afae0b79dddeb0139c2f",
+      "filename": "Towny-0.103.2.0.jar",
+      "minecraft": "26.2"
+    },
+    {
+      "name": "AuctionHouse",
+      "project": "scEbl04C",
+      "version": "pGZS5b21",
+      "sha512": "949a641d00e0238d8d7e53fdceab1343f55e067d7edd5d11217c0051526282b161e71b4df9dba938afc4cbdc85609afa4425e7ab88cc91ce60dc6d9d7aebbd76",
+      "filename": "AuctionHouse-1.5.5.jar",
+      "minecraft": "26.2"
+    },
+    {
+      "name": "CleanPing",
+      "project": "Vt6LzrYd",
+      "version": "jwd0kuux",
+      "sha512": "f7b54b4faecd7a9d826285b459bbbaccee05072fa4d540553b81e4faf487886750465b5a0c74ddb32a5b439b2cfd79f4d0642039b882f3da622e75f9f2325017",
+      "filename": "CleanPing.jar",
+      "minecraft": "26.2"
+    },
+    {
+      "name": "DHSupport",
+      "project": "IjY7seTG",
+      "version": "R1UjEyjz",
+      "sha512": "b210b81df67ee36fa048406096fbc90805af81d978d6aa53f0bda91f4120d76b1b4fe6367b980b3c2036eac233c30cf86f881cf5c574b809c8635607c9ff991a",
+      "filename": "DistantHorizonsSupport-0.14.0.jar",
+      "minecraft": "26.2"
+    },
+    {
+      "name": "InteractionVisualizer",
+      "project": "z4mHgUYG",
+      "version": "XCkCNz0X",
+      "sha512": "115a5d9b3440b42af4f40ac51fa101265d107495938928c268adc6b31dd8bc3a4a8d08ac8927705e0d3d63213d13fbda9369ea0fcf83f0678b830c73fb73c4e5",
+      "filename": "InteractionVisualizer-2026.1.4.0.jar",
+      "minecraft": "26.2"
+    },
+    {
+      "name": "NpcPlugin-Paper",
+      "project": "lMVQTkWl",
+      "version": "ZbtqR7wR",
+      "sha512": "477a207b4356fd88c8ff8e7e56f2c7f6adf3659bc15d8bb054aa11ff5b269077d4ce7da10d2188e86b5d91c84d8362abf97534ccaf497ffb5bb006c7c37a36a9",
+      "filename": "NpcPlugin-Paper-3.4.1-SNAPSHOT-all.jar",
+      "minecraft": "26.2"
+    },
+    {
+      "name": "pv-addon-discs",
+      "project": "WXJRlyZ9",
+      "version": "rRk8NaBU",
+      "sha512": "1a7e0323fb17da8f9ce86e332aa7cfa56ef7c0bada50a71b22de1da34f0eee7b6f81cdaeeb411146d3a85ef1dc9c8c3e9f506e90d120edd08d74c796e24412e3",
+      "filename": "pv-addon-discs-1.2.1.jar",
+      "minecraft": "26.2"
+    },
+    {
+      "name": "pv-addon-broadcast",
+      "project": "ZI9h3Y7k",
+      "version": "cOSaDzt7",
+      "sha512": "d6be6ea7be191cecc81ba30f8efedd242f78ea1d21d5dee8b18183e68f8755395c745c515cce9c8467daf1424f94d9ab9bd444443829e642f87f4571dc9ad676",
+      "filename": "pv-addon-broadcast-1.1.1.jar",
+      "minecraft": "26.2"
+    },
+    {
+      "name": "OpenInv",
+      "project": "CJ1sB5q4",
+      "version": "dzsqdze5",
+      "sha512": "4ec3f8de09a4e4c674ffc2c2286f1835b5d338f7ed105b41b93454ef7cf710f013f4666a0397062de1341c1be03147e9419a90d567fa23c3274f7677938b9593",
+      "filename": "Open-inv-1.5.0.jar",
+      "minecraft": "26.2"
+    },
+    {
+      "name": "UltimateShop",
+      "project": "mIaP5HAP",
+      "version": "ytj48Ess",
+      "sha512": "5226cdc426d5c613a60f3d247f4c4620780ea4ac751c521138ed2ab1cd6d79155b671bed7c62922857a34771168e824d72c36a25c4f1cef78b82c55db76bc8a4",
+      "filename": "UltimateShop-5.0.2.jar",
+      "minecraft": "26.2"
+    },
+    {
+      "name": "Plan",
+      "project": "wJQfHhxh",
+      "version": "h1A8YZWx",
+      "sha512": "29a6f30c12bba203bfe1ee013db545a8a5a9125ce2cdf6910385405b12e623c5e75a6a5cc16d3d72d24d51ab87f2d9fb05f91af3fd837dfbf0edc54b184545e8",
+      "filename": "Plan-5.8-build-3638.jar",
+      "minecraft": "26.2"
+    },
+    {
+      "name": "SlashString",
+      "project": "nFLmET4i",
+      "version": "7a1fv1Yn",
+      "sha512": "53eb98207bf711aec2eb54434a39d1c7a25b423d37d3dc705b119bb934b1164c1698eea2847dcc53648586a7e3c2acd8714f1fb4e78afdc06ed80a1925388f84",
+      "filename": "SlashString-1.1.0-mc26.2.jar",
+      "minecraft": "26.2"
+    },
+    {
+      "name": "AxShulkers",
+      "project": "TXhCFOgF",
+      "version": "3NIaJ2Jx",
+      "sha512": "59448349b78b7cd3760870c914aa177a79efb767486370b586aaa880ad7df2433488715596e41ac5f613ba937332c681ccd176263e1d6f7719ca5b3b58dae500",
+      "filename": "AxShulkers-1.24.0.jar",
+      "minecraft": "26.2"
+    },
+    {
+      "name": "NightVision",
+      "project": "9GNTdOOT",
+      "version": "UR19xu4O",
+      "sha512": "43a60faa9e8918e6314b67bb193401179040b8173f379bf965c1d7a3c09b09a70ae6e38607ca8a729647b4a3e85154b27becad0def9cbb7ed023c068f74b40e9",
+      "filename": "NightVision-1.0.0.jar",
+      "minecraft": "26.2"
+    },
+    {
+      "name": "BentoBox",
+      "project": "aBVLHiAW",
+      "version": "PzPkHLdx",
+      "sha512": "4d89ce7563051245d8ebcf0a64debaae94f3b7b8710f01f9122899777e828d5b3551011d0b37e380a4f4ae77d0c34046c10ea1f99ef3080aec0c62f51bfb612e",
+      "filename": "BentoBox-3.23.1.jar",
+      "minecraft": "26.2"
+    },
+    {
+      "name": "MusicHud",
+      "project": "7Rnb6oJr",
+      "version": "67ShhzeW",
+      "sha512": "cad50c6c12e1af4f4e40f4dc322881ffbc42c8573e53099d04d1f978d64aad92cdba4e988510020b3fee5fb8f85d01417212fba13b19d76df292819f69587375",
+      "filename": "music_hud-paper-1.3.0-hotfix.jar",
+      "minecraft": "26.2"
+    },
+    {
+      "name": "GravesX",
+      "project": "vCFaodCy",
+      "version": "OpYRNo98",
+      "sha512": "649ce06ec6ec256ac7da0b76e29d765af0ad3efc0ee6ea9f1c3050148052344ec848ff4bbe75eb3c5cebc4ad29476768f9c327ff676db3622f6c803f04ffedd0",
+      "filename": "GravesX-2026.4.9.2.jar",
+      "minecraft": "26.2"
+    },
+    {
+      "name": "SimpleClaimSystem",
+      "project": "80Ke0mYG",
+      "version": "DRqwNblx",
+      "sha512": "fd31cb64bc4bf156c0f957a1856f91ed9e68cb35d6bcfb94e888e2c22e76f04539ac8bbfe5bfcbfe83df416f60323bb8eb09d65e2bc4406c32f6311fb4b03e14",
+      "filename": "SimpleClaimSystem-1.13.1.jar",
+      "minecraft": "26.2"
+    },
+    {
+      "name": "ChatManager",
+      "project": "IwVOgYiT",
+      "version": "tcLNIuDR",
+      "sha512": "127e134382c43f99b6fb9d0d56b395745f020184dd6ce13d1514ad6843cdf09c4ce8a726e847b7605dc46e753c195736ac85fde78ed2afbdf82b1d50a3a26ba8",
+      "filename": "ChatManager-4.0.4.jar",
+      "minecraft": "26.2"
+    },
+    {
+      "name": "CrazyVouchers",
+      "project": "EMORKQjj",
+      "version": "aDZwWQiV",
+      "sha512": "3eb1af85ecb4b75cdc3b75f34784a3362b3ce721a05849ea7a824a980cee9845dd0f4883f46761be992544d2931e7af4b9b09cb668c542d777d8b06650c2cafc",
+      "filename": "CrazyVouchers-5.2.1.jar",
+      "minecraft": "26.2"
+    },
+    {
+      "name": "AxAFKZone",
+      "project": "6dJ1xToi",
+      "version": "t25SQjLr",
+      "sha512": "b2a2ada649b0d6b7e15beacb287e3becc34a28fb58e3fbd57b6fd7bac30c8905d0c4614720025568ea7bf969971d2e8f186ec9ff3b653c30625ec575b50804b5",
+      "filename": "AxAFKZone-1.13.0.jar",
+      "minecraft": "26.2"
+    },
+    {
+      "name": "TreeMiner",
+      "project": "T32YfFqA",
+      "version": "Omh0y16f",
+      "sha512": "0a6f95d51018253afd00d501e435942e306bce2f2b58a47ce6cc1569546da3af0b740c6f02754b744234056f6d1691c22fd144f80887b3fa9438a79b0adbd755",
+      "filename": "TreeMiner-1.4.jar",
+      "minecraft": "26.2"
+    },
+    {
+      "name": "AntiPopup",
+      "project": "HFTnFHKn",
+      "version": "vdjyDvoq",
+      "sha512": "57689723a1151dd6ee31800596ac8fae49fcfbe872f9feb858cf7ddd78a29f5f85ba1d609a7bb6dd62fa498608f0a9cfa512a30bef85ce74b79ef31e033dd8a2",
+      "filename": "AntiPopup-13.2.jar",
+      "minecraft": "26.2"
+    },
+    {
+      "name": "BeastLib",
+      "project": "uirOuM4s",
+      "version": "fC7XD6zq",
+      "sha512": "43fe45a4608aa3390825b67ff01b4fa67310a7b0f4fd8594aeba8c3caefb281828691f8bd46c0236811eb1ffab101c12f0383cd4d38c6e274966c9be97b342ab",
+      "minecraft": "26.2",
+      "declaredProvides": [],
+      "checker": "production verifier + PluginInspector",
+      "runtimeVerified": false
+    },
+    {
+      "name": "BeautyQuests",
+      "project": "ZbvwkXKZ",
+      "version": "VaifbCe7",
+      "sha512": "38a66dc03e94c321bcbec4d48ad62951fb6a1b444776622f5e6a592e76d56fa0dee6b36f0daa75b18e51a69857cbabfcf55d5c1a152e4594113a07fd2664ebb0",
+      "minecraft": "26.2",
+      "declaredProvides": [],
+      "checker": "production verifier + PluginInspector",
+      "runtimeVerified": false
+    },
+    {
+      "name": "BetonQuest",
+      "project": "uVhukxY9",
+      "version": "Sfp4oOVr",
+      "sha512": "30c500ae314338dba9d39f16801178a8052b1cecc44c1eee0f1872d9fcc1f3cf0678699bcbd13f5c533dce6c2414d38b00f44dacc6bbe5086cb7994ae465b425",
+      "minecraft": "26.2",
+      "declaredProvides": [],
+      "checker": "production verifier + PluginInspector",
+      "runtimeVerified": false
+    },
+    {
+      "name": "Chanyoris",
+      "project": "jglXQIIX",
+      "version": "JqYvDqop",
+      "sha512": "6e45ea2a6061446e16951f394338c1d1d04f4515ab58c22aaf78dc166a07c4df4c5cdd9c9523af4f5fb19f19205e4775ba18fd0dbf16b8527965b8a22c569335",
+      "minecraft": "26.2",
+      "declaredProvides": [],
+      "checker": "production verifier + PluginInspector",
+      "runtimeVerified": false
+    },
+    {
+      "name": "CuriosPaper",
+      "project": "JLMPHrRw",
+      "version": "dmu88Qpk",
+      "sha512": "32b5b6f1e5d27e72e43fd3f996898116920d58f149289c045bcedec74dbaef15868ca4fcb5c365bf1447edbf4a679f1597e152fc75429e622bea514c587a5119",
+      "minecraft": "26.2",
+      "declaredProvides": [],
+      "checker": "production verifier + PluginInspector",
+      "runtimeVerified": false
+    },
+    {
+      "name": "EvenMoreFish",
+      "project": "vlh7rLCf",
+      "version": "Wognhsxd",
+      "sha512": "fbe4355dae6d44fdbeae3d7049bfbdf204e62fa0517d91f896effb35a82b4e3f76c23c0b4944de68177906a8d0249184431df37fac485ed1bbe8d6bc37cefb0b",
+      "minecraft": "26.2",
+      "declaredProvides": [],
+      "checker": "production verifier + PluginInspector",
+      "runtimeVerified": false
+    },
+    {
+      "name": "FlectonePulse",
+      "project": "WiUMnQfl",
+      "version": "KLs984Fc",
+      "sha512": "9b05bb66e14956bd8fe20580f95aefd98aa91742ae8a1b4394b0cd2b60e972caa03e668f596a8890c2f1decb8a80620d76cb2eb8cd0db829b1d2d5f957ca5ddc",
+      "minecraft": "26.2",
+      "declaredProvides": [],
+      "checker": "production verifier + PluginInspector",
+      "runtimeVerified": false
+    },
+    {
+      "name": "LLib",
+      "project": "tL73vijp",
+      "version": "RlFOJB6a",
+      "sha512": "5194a3fb0aeea0d124f9fd5afb288bce5f4f21147e864496e90e2ef5045d5cad86491a814371f7ef8ddbddaab9faee106f95bf6e667841c8225ccb065778fd5d",
+      "minecraft": "26.2",
+      "declaredProvides": [],
+      "checker": "production verifier + PluginInspector",
+      "runtimeVerified": false
+    },
+    {
+      "name": "MailboxGUI",
+      "project": "34j7WS4b",
+      "version": "ZxnkVoLn",
+      "sha512": "39ea70044a3b32390cce05d89107cfdd7db13b790d2572a09d6fa6e0ee5df5a7b1b112f2e2f4f483dc64480d732795dbe0204f07ba3180faf30ae2428b4f3b44",
+      "minecraft": "26.2",
+      "declaredProvides": [],
+      "checker": "production verifier + PluginInspector",
+      "runtimeVerified": false
+    },
+    {
+      "name": "NefactPlugin",
+      "project": "pppEeclm",
+      "version": "GiAE7jAS",
+      "sha512": "9c803c977ff8a04f4c11f7e77637c752e49e2f4e66883908d4713662b97ed642896f91d711bddadcb2675e95375315476a0c620e138b13486dab803d096e1409",
+      "minecraft": "26.2",
+      "declaredProvides": [],
+      "checker": "production verifier + PluginInspector",
+      "runtimeVerified": false
+    },
+    {
+      "name": "Networks",
+      "project": "KKr3r1PM",
+      "version": "dLTNjVSK",
+      "sha512": "9c53488b9edc3e3a97bdf36d8ff8009198812b4bc74d4c8556785125092b369f32346409bbd87a26179dfdbe5bee9c43a55ffaf828703c3c130ca9b4a790f610",
+      "minecraft": "26.2",
+      "declaredProvides": [],
+      "checker": "production verifier + PluginInspector",
+      "runtimeVerified": false
+    },
+    {
+      "name": "NoteBlockAPI",
+      "project": "7FN5Qhm4",
+      "version": "dgwmlp5B",
+      "sha512": "b2f80e58299306591cccf33b97eb14ad06fc9370b6109b807f43b03ec291500570d0290dc180e97f975e70daf98632715a3b85aeabba7445ee8a3b5a15258ad9",
+      "minecraft": "26.2",
+      "declaredProvides": [],
+      "checker": "production verifier + PluginInspector",
+      "runtimeVerified": false
+    },
+    {
+      "name": "NotematicPlayer",
+      "project": "GodGZ0CK",
+      "version": "Afw2YzNq",
+      "sha512": "b1f184bff8d7fba014561c32fc0c686a9ebd769b5532514fe8097f6ccce37e7b0cca035eacac51e10dfc67f2cf5a898f44785b531b893a519fc98cb5955b4c24",
+      "minecraft": "26.2",
+      "declaredProvides": [],
+      "checker": "production verifier + PluginInspector",
+      "runtimeVerified": false
+    },
+    {
+      "name": "PacketBlocks",
+      "project": "2ZnPwkRV",
+      "version": "VgsE6LnS",
+      "sha512": "537d44046c06601ab127e3850ebe0529992742ada6ab4e376c6ccf937a2a6c3d68c82d3669fe6dc1698059082e47a127486db80fec3cadb6d260083b68fe4f21",
+      "minecraft": "26.2",
+      "declaredProvides": [],
+      "checker": "production verifier + PluginInspector",
+      "runtimeVerified": false
+    },
+    {
+      "name": "RZXCore",
+      "project": "Q2b9uIyj",
+      "version": "vt6nxKHd",
+      "sha512": "903832228786ada891db3ca1dd78a03c52ce4db42ddd346297453768d3ac0b7ec7aa153e0275f0b5c18b67a03217743023829e09061b6a1152bdb3b2b899764e",
+      "minecraft": "26.2",
+      "declaredProvides": [],
+      "checker": "production verifier + PluginInspector",
+      "runtimeVerified": false
+    },
+    {
+      "name": "SMlib",
+      "project": "xsmVEWIb",
+      "version": "AyKHkLRR",
+      "sha512": "a0ce6c49d108be2fd6dcd6a76ef51a3770b5ee010b3d4f60a6c887246246ba60364f2571ab2e544aa2ded29907f306af1dfb83d4c26f1f5616f258da2bf26962",
+      "minecraft": "26.2",
+      "declaredProvides": [],
+      "checker": "production verifier + PluginInspector",
+      "runtimeVerified": false
+    },
+    {
+      "name": "SphereLib",
+      "project": "EkYO3Q4N",
+      "version": "trKCXB6B",
+      "sha512": "89e5751f553ad0516021841d8b1b799a4f22b155efcc1eb153461e41e3f928dba27ca3798feb4c5fa3523bf903c0ba2e06da60c1318d575ab9cfd0ba9fd2821e",
+      "minecraft": "26.2",
+      "declaredProvides": [],
+      "checker": "production verifier + PluginInspector",
+      "runtimeVerified": false
+    },
+    {
+      "name": "ThunderEconomy",
+      "project": "R8JuLP6z",
+      "version": "wMKOZSwc",
+      "sha512": "851d9a8c72c3027af4dd19bb2d2ab3c2e3e0bf1799153eb36a8f70c48a1343c66e069f2ea5cbff51fd1e26dc27488e903ae81bfe85f84acfde2a2f6123193466",
+      "minecraft": "26.2",
+      "declaredProvides": [],
+      "checker": "production verifier + PluginInspector",
+      "runtimeVerified": false
+    },
+    {
+      "name": "ValhallaMMO",
+      "project": "rxrgsoud",
+      "version": "GkeSDJSq",
+      "sha512": "e04a1e8f39e009e141fe8f07dd1eea85ad06c5850e63e5518618c316e3b4822179ab5bab571f1a5fc6ccf35c17de4baaae07c86e7fd9b374b6eb1f6cedd528a6",
+      "minecraft": "26.2",
+      "declaredProvides": [],
+      "checker": "production verifier + PluginInspector",
+      "runtimeVerified": false
+    },
+    {
+      "name": "Vault",
+      "project": "ayRaM8J7",
+      "version": "qZgRzoYs",
+      "sha512": "0eedea1591459e7e327315b43afa834a173c8c2ae31b3b235586d31963df29a4a6c0ef4b8f3fdc746e15afd47ee50c1ff93584543b5c2ef7c2a80135dba1136a",
+      "minecraft": "26.2",
+      "declaredProvides": [],
+      "checker": "production verifier + PluginInspector",
+      "runtimeVerified": false
+    },
+    {
+      "name": "zMenu",
+      "project": "XPQ42u1g",
+      "version": "aDbYadun",
+      "sha512": "58b1cc1e2390107a2869b81b4b383439479b94e73cd93935152e52338fce0c5124c013052ac38b7df5bf6cfbdac4efc6f08fd59b6ac71a42190159bdbba4b4d2",
+      "minecraft": "26.2",
+      "declaredProvides": [],
+      "checker": "production verifier + PluginInspector",
+      "runtimeVerified": false
+    },
+    {
+      "name": "Aurora",
+      "project": "EzEMkR1u",
+      "version": "zrYYVH3O",
+      "sha512": "e83d93e646d0fcef674e104329514aa4d389b99f49543ed12a5ea90a8e40a53ad3675148d9e51d295e06caefc5bcceb0149686b696a80796f99cd7f5a4e258fb",
+      "minecraft": "26.2",
+      "declaredProvides": [],
+      "checker": "production verifier + PluginInspector",
+      "runtimeVerified": false
+    },
+    {
+      "name": "CustomJukebox",
+      "project": "SFWdW3tI",
+      "version": "AteOpCdi",
+      "sha512": "7f28ad52d2ff8eacaeff96417661a0b75fb0ef3b9c751fcba189b7513f24fb285a449abc59540b6c96be3131803ff918c443017fa1bf75a0b674409300609faa",
+      "minecraft": "26.2",
+      "declaredProvides": [],
+      "checker": "production verifier + PluginInspector",
+      "runtimeVerified": false
+    },
+    {
+      "name": "EssentialsC",
+      "project": "K7HZMVgx",
+      "version": "EpbP8XP0",
+      "sha512": "c613ca3b8cfd24d55fb01391748c16e9cff111f68a4985dea921cd3b15ed9d7ed93b1fb870cebb940d78778d4c3855fbb2e5e3ce7518e6122686953f17843c46",
+      "minecraft": "26.2",
+      "declaredProvides": [],
+      "checker": "production verifier + PluginInspector",
+      "runtimeVerified": false
+    },
+    {
+      "name": "FreshLib",
+      "project": "j4MEW9jI",
+      "version": "50AjMMPi",
+      "sha512": "da7233e55a4534a553f290e0a1523936f5291e1ee4f70a2add7eed537d444ae37a77520c5508c2b51ad8892f357397e3f90d6a4275945476119164a8ef7bd45c",
+      "minecraft": "26.2",
+      "declaredProvides": [],
+      "checker": "production verifier + PluginInspector",
+      "runtimeVerified": false
+    },
+    {
+      "name": "simplecloud-api",
+      "project": "JCJKZvY2",
+      "version": "jv5DDKIT",
+      "sha512": "6fcb4e7108ec285877823b1f6a59bc17af8fe93105c5068250a3acea936c4bd8d8c0657dd34dd1c3c694e2ee242ab6a2505c3b5d2194cde0e9c1c25b33e9956e",
+      "minecraft": "26.2",
+      "declaredProvides": [],
+      "checker": "production verifier + PluginInspector",
+      "runtimeVerified": false
+    }
+  ]
+}

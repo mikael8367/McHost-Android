@@ -1,0 +1,47 @@
+{
+  "schema": 1,
+  "records": [
+    {
+      "project": "BYN9yKrV",
+      "release": "5SA4P3Eo",
+      "sha512": "4f91d6537e6341beccf03d39e9127584faa99ef702f93ee71fa3d5e9c0f3a6fd4429303e46943e84ee719d9b8785716a82a455cb4feb6d3a2209e7614ac33ba7",
+      "minecraft": "1.21.1",
+      "loader": "FABRIC",
+      "loaderVersion": "0.19.5",
+      "java": 21,
+      "optional": true,
+      "abi": "arm64-v8a",
+      "pageSize": 4096,
+      "androidApi": 36,
+      "runtimeSha256": "9df55f85a1fdbf279fe6b0c76311b5ad6c1d0d5624d4afe2520a99af491b41dd",
+      "result": "PASSED",
+      "installed": true,
+      "started": true,
+      "console": true,
+      "gracefulStop": true,
+      "offlineRestart": true,
+      "evidenceReport": "run-1790970659697446500/fabric-adrenaline-report.txt"
+    },
+    {
+      "project": "2wkV8mHp",
+      "release": "ar2PosLK",
+      "sha512": "aada4cf41557604fb0210847df7cfe7c50c00dc9ebd90e5909462770248b043aad68e590a614cc8a6b740c493b47aafd6255c5bca622b0a64c2e970341560d3f",
+      "minecraft": "1.21.1",
+      "loader": "NEOFORGE",
+      "loaderVersion": "21.1.181",
+      "java": 21,
+      "optional": true,
+      "abi": "arm64-v8a",
+      "pageSize": 4096,
+      "androidApi": 36,
+      "runtimeSha256": "9df55f85a1fdbf279fe6b0c76311b5ad6c1d0d5624d4afe2520a99af491b41dd",
+      "result": "PASSED",
+      "installed": true,
+      "started": true,
+      "console": true,
+      "gracefulStop": true,
+      "offlineRestart": true,
+      "evidenceReport": "run-1790971260123078700/neoforge-server-optimizationn-report.txt"
+    }
+  ]
+}

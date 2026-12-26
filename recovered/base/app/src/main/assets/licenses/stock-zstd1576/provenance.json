@@ -1,0 +1,17 @@
+{
+  "version": "1.5.7-6",
+  "sourceCommit": "c3cf9086c1b27cad79ffb34dadd9e505feba51c0",
+  "sourceArchiveSha256": "d0aa3a9be219990236e64278f79b66a3ce3b1976c18748e362d971c54a857036",
+  "sourceUrl": "https://github.com/luben/zstd-jni/tree/c3cf9086c1b27cad79ffb34dadd9e505feba51c0",
+  "nativeSha256": "fac167fc25f7eeb9c6d4f54b4b838678f5438fe49780c5aa1ea247ada53790aa",
+  "nativeBytes": 780440,
+  "sourceChanges": false,
+  "namespace": "com.github.luben.zstd",
+  "androidMinimumApi": 26,
+  "architecture": "arm64-v8a",
+  "loadSegmentAlignmentBytes": 16384,
+  "physical16KiBDeviceTested": false,
+  "upstreamJavaAbiAndSymbolicCodeComparedClasses": 37,
+  "javaAnnotationsFramesBootstrapAttributesNotCompared": true,
+  "nativeRuntimeRetestPending": true
+}

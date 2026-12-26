@@ -1,0 +1,25 @@
+package xg;
+
+/* JADX INFO: compiled from: r8-map-id-826fb45555b2898de9c18899e3283b13529c0addcdd94d66da0b95bebc33d41d */
+/* JADX INFO: loaded from: classes2.dex */
+public final class h0 extends cg.c {
+
+    /* JADX INFO: renamed from: a, reason: collision with root package name */
+    public kotlin.jvm.internal.c0 f36091a;
+
+    /* JADX INFO: renamed from: b, reason: collision with root package name */
+    public androidx.room.l f36092b;
+
+    /* JADX INFO: renamed from: c, reason: collision with root package name */
+    public /* synthetic */ Object f36093c;
+
+    /* JADX INFO: renamed from: d, reason: collision with root package name */
+    public int f36094d;
+
+    @Override // cg.a
+    public final Object invokeSuspend(Object obj) {
+        this.f36093c = obj;
+        this.f36094d |= Integer.MIN_VALUE;
+        return k.p(null, null, this);
+    }
+}

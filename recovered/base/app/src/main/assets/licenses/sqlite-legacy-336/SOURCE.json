@@ -1,0 +1,65 @@
+{
+  "runtimeTested": false,
+  "ordinaryModpackCertified": false,
+  "ledgerAbiByteIdenticalToOfficial": false,
+  "nativeSignaturesIdentical": true,
+  "ledgerJarSha256": "80c85b73ca92a37d2e3a29d247ce890ba41c1dfa068abcc6d5106cb058bd95ad",
+  "upstreamVersion": "3.36.0.3",
+  "sources": {
+    "ledger-NativeDB-signatures.txt": "6e84d4b4439b09e76c303a045fe85648440f6d0b7cd696dffc53b312bf01b46d",
+    "LICENSE": "3ddf9be5c28fe27dad143a5dc76eea25222ad1dd68934a047064e56ed2fa40c5",
+    "LICENSE.zentus": "89167dab92289c7e5e2b65b044f0856b703d05e5d5e35c3548e73d9c7d2f5048",
+    "NativeDB.c": "c2281c528c29c0976cab718a06d2610ba50711c8d8e9c9ad645ffed5f182dad2",
+    "NativeDB.java": "2693e50842c4ea67986a47ff9a150648236109576849190a5acadc4b6c5921ad",
+    "NOTICE": "a0670cf020edf700524c43c85321c2ba027a8bace5682001db60875d4a9fe52b",
+    "official-NativeDB-signatures.txt": "6e84d4b4439b09e76c303a045fe85648440f6d0b7cd696dffc53b312bf01b46d",
+    "sqlite-jdbc-3.36.0.3.jar": "af3a3376391e186a0fed63ecd414b72a882bf452667b490a0be3abf85b637d3f"
+  },
+  "nextStep": "Review complete bytecode/remapping differences before selecting JNI pair; never identify from version string alone.",
+  "disassemblyComparison": {
+    "org.sqlite.core.NativeDB": {
+      "disassembledBytecodeIdentical": false,
+      "diffLines": 358
+    },
+    "org.sqlite.core.DB": {
+      "disassembledBytecodeIdentical": false,
+      "diffLines": 1573
+    },
+    "org.sqlite.SQLiteJDBCLoader": {
+      "disassembledBytecodeIdentical": false,
+      "diffLines": 1219
+    },
+    "org.sqlite.JDBC": {
+      "disassembledBytecodeIdentical": false,
+      "diffLines": 119
+    },
+    "org.sqlite.util.OSInfo": {
+      "disassembledBytecodeIdentical": false,
+      "diffLines": 808
+    }
+  },
+  "immutableUpstreamCommit": "5bc86e10ced1e9598d8510b0423cbe05f1ef6489",
+  "immutableVerifiedSources": {
+    "NativeDB.c": {
+      "url": "https://raw.githubusercontent.com/xerial/sqlite-jdbc/5bc86e10ced1e9598d8510b0423cbe05f1ef6489/src/main/java/org/sqlite/core/NativeDB.c",
+      "sha256": "c2281c528c29c0976cab718a06d2610ba50711c8d8e9c9ad645ffed5f182dad2"
+    },
+    "NativeDB.java": {
+      "url": "https://raw.githubusercontent.com/xerial/sqlite-jdbc/5bc86e10ced1e9598d8510b0423cbe05f1ef6489/src/main/java/org/sqlite/core/NativeDB.java",
+      "sha256": "2693e50842c4ea67986a47ff9a150648236109576849190a5acadc4b6c5921ad"
+    },
+    "LICENSE": {
+      "url": "https://raw.githubusercontent.com/xerial/sqlite-jdbc/5bc86e10ced1e9598d8510b0423cbe05f1ef6489/LICENSE",
+      "sha256": "3ddf9be5c28fe27dad143a5dc76eea25222ad1dd68934a047064e56ed2fa40c5"
+    },
+    "NOTICE": {
+      "url": "https://raw.githubusercontent.com/xerial/sqlite-jdbc/5bc86e10ced1e9598d8510b0423cbe05f1ef6489/NOTICE",
+      "sha256": "a0670cf020edf700524c43c85321c2ba027a8bace5682001db60875d4a9fe52b"
+    },
+    "LICENSE.zentus": {
+      "url": "https://raw.githubusercontent.com/xerial/sqlite-jdbc/5bc86e10ced1e9598d8510b0423cbe05f1ef6489/LICENSE.zentus",
+      "sha256": "89167dab92289c7e5e2b65b044f0856b703d05e5d5e35c3548e73d9c7d2f5048"
+    }
+  },
+  "officialMavenSha1Verified": "7fa71c4dfab806490cb909714fb41373ec552c29"
+}

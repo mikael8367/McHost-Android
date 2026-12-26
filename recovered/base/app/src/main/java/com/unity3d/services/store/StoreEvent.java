@@ -1,0 +1,30 @@
+package com.unity3d.services.store;
+
+import cf.j3;
+import dg.a;
+
+/* JADX INFO: compiled from: r8-map-id-826fb45555b2898de9c18899e3283b13529c0addcdd94d66da0b95bebc33d41d */
+/* JADX INFO: loaded from: classes2.dex */
+public enum StoreEvent {
+    INITIALIZATION_REQUEST_RESULT,
+    INITIALIZATION_REQUEST_FAILED,
+    DISCONNECTED_RESULT,
+    PURCHASES_ON_RESUME_RESULT,
+    PURCHASES_ON_RESUME_ERROR,
+    PURCHASES_UPDATED_RESULT,
+    PURCHASES_UPDATED_ERROR,
+    PURCHASES_REQUEST_RESULT,
+    PURCHASES_REQUEST_ERROR,
+    PURCHASE_HISTORY_LIST_REQUEST_RESULT,
+    PURCHASE_HISTORY_LIST_REQUEST_ERROR,
+    SKU_DETAILS_LIST_REQUEST_RESULT,
+    SKU_DETAILS_LIST_REQUEST_ERROR,
+    IS_FEATURE_SUPPORTED_REQUEST_RESULT,
+    IS_FEATURE_SUPPORTED_REQUEST_ERROR;
+
+    private static final /* synthetic */ a $ENTRIES = j3.h(values());
+
+    public static a getEntries() {
+        return $ENTRIES;
+    }
+}

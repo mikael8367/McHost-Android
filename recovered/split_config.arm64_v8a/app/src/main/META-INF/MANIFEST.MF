@@ -1,0 +1,206 @@
+Manifest-Version: 1.0
+
+Name: AndroidManifest.xml
+SHA1-Digest: 0diwzELeLmVRxLh9KxhJPxIJthM=
+
+Name: lib/arm64-v8a/libandroid-shmem.so
+SHA1-Digest: FF5cXH5IG/tam7tdWIiHGA+1Ha4=
+
+Name: lib/arm64-v8a/libandroid-spawn.so
+SHA1-Digest: BHYJUiGOsZU2aCQnpzlwhtSjrG8=
+
+Name: lib/arm64-v8a/libandroid-sysv-semaphore.so
+SHA1-Digest: K2i5BRCjaQVycCQIM2Nns0uNzNw=
+
+Name: lib/arm64-v8a/libasound.so
+SHA1-Digest: j5LmgEIFn1lSfBNbv2Y5bps+Hfo=
+
+Name: lib/arm64-v8a/libatopology.so
+SHA1-Digest: G/HCeVRVW5Q4X89UU7YUwAWa66E=
+
+Name: lib/arm64-v8a/libattach.so
+SHA1-Digest: DoduaAtAmVttOKhtNKt8+mxHw60=
+
+Name: lib/arm64-v8a/libawt.so
+SHA1-Digest: AFfG9n6GypEFgUjrtOvk32qNxjo=
+
+Name: lib/arm64-v8a/libawt_headless.so
+SHA1-Digest: FpXlkmZmkKMNKD5jl69KI3qjLns=
+
+Name: lib/arm64-v8a/libc++_shared.so
+SHA1-Digest: KF+gfSvEMnow2crLmjEtmWjRvkw=
+
+Name: lib/arm64-v8a/libcharset.so
+SHA1-Digest: DHsOZz4UyhE3Rktgv+0k62bg9ac=
+
+Name: lib/arm64-v8a/libdatastore_shared_counter.so
+SHA1-Digest: CV4WlQQMDBlkJLNYR0xKgZjKOsk=
+
+Name: lib/arm64-v8a/libdt_socket.so
+SHA1-Digest: BvpLLJ/5N01nk82CnmYOxG/1MLM=
+
+Name: lib/arm64-v8a/libextnet.so
+SHA1-Digest: IEF/IifRMIXHCWT6BOe7EzZzDTI=
+
+Name: lib/arm64-v8a/libfrpc.so
+SHA1-Digest: NKuzrmdnicRIr/tGh31QznJMY8Q=
+
+Name: lib/arm64-v8a/libiconv.so
+SHA1-Digest: E9TfAMy5UU0N/ZEAf0ULXguhfuo=
+
+Name: lib/arm64-v8a/libinstrument.so
+SHA1-Digest: yKtvBXjX57XG/fIk7toyKZrbo10=
+
+Name: lib/arm64-v8a/libj2gss.so
+SHA1-Digest: ZRVLnG4c1x29yzQQC5DZa+c7HRw=
+
+Name: lib/arm64-v8a/libj2pcsc.so
+SHA1-Digest: 2L81nz9If7t9lvnmr/KRSHTJ3wQ=
+
+Name: lib/arm64-v8a/libj2pkcs11.so
+SHA1-Digest: +eu0YgkX0eyYA7i41VtaOt0KAgA=
+
+Name: lib/arm64-v8a/libjaas.so
+SHA1-Digest: W+xMnbTwvhXAU5fyph1WVSBCSCM=
+
+Name: lib/arm64-v8a/libjava.so
+SHA1-Digest: QrIy3owB0319cOVD2X7KBe5qoQc=
+
+Name: lib/arm64-v8a/libjavaexec.so
+SHA1-Digest: Mq90EC5LpZxpRwTDsNHraqUCw10=
+
+Name: lib/arm64-v8a/libjavajpeg.so
+SHA1-Digest: vo1N2pLTfRPD3ayCzmSLOU5rQSo=
+
+Name: lib/arm64-v8a/libjdwp.so
+SHA1-Digest: qrJjvAL3sY+CFIqUYtaipKc92uk=
+
+Name: lib/arm64-v8a/libjimage.so
+SHA1-Digest: BrlkwtQxsYxRnfHsagM2i+BUknY=
+
+Name: lib/arm64-v8a/libjli.so
+SHA1-Digest: sUlorllF4mTGciAG03dDTjM06fg=
+
+Name: lib/arm64-v8a/libjpeg.so
+SHA1-Digest: FfWgril5qbRS0eOVjXhpJx5LPPI=
+
+Name: lib/arm64-v8a/libjre17_java.so
+SHA1-Digest: 8ptYXB0iDF7i5+h+O/0pFI0NKcw=
+
+Name: lib/arm64-v8a/libjre21_java.so
+SHA1-Digest: chFsmwgS87RPlbZgDsSTlK2AfDQ=
+
+Name: lib/arm64-v8a/libjre8_java.so
+SHA1-Digest: TrKNTSVVDEhEVeS8Wj1SuMzKf7Q=
+
+Name: lib/arm64-v8a/libjre_java.so
+SHA1-Digest: +rL0zU1HxZ+i0ujf9rbvTALrWU4=
+
+Name: lib/arm64-v8a/libjsig.so
+SHA1-Digest: /xn3LCmKp2zQXEHTC3d2gGYRZKg=
+
+Name: lib/arm64-v8a/libjsound.so
+SHA1-Digest: ewZP1GzPz0cCaILkBWMNeq9IL3Q=
+
+Name: lib/arm64-v8a/libjvm.so
+SHA1-Digest: Y4phb4gpCYiUsueCuEWYCofzKYE=
+
+Name: lib/arm64-v8a/liblcms.so
+SHA1-Digest: YXoU2NAZ8Bwi70gicDok7NJw4cc=
+
+Name: lib/arm64-v8a/liblcms2.so
+SHA1-Digest: KOVPM7PhIuPhQA88uXVy01JzxqM=
+
+Name: lib/arm64-v8a/libmanagement.so
+SHA1-Digest: /Q/cF2w35SkbsofB0IU1hHwy4hc=
+
+Name: lib/arm64-v8a/libmanagement_agent.so
+SHA1-Digest: m0RAyBNk6Sx+a4UTKAMDoR3Nny8=
+
+Name: lib/arm64-v8a/libmanagement_ext.so
+SHA1-Digest: pziq2S4NwwQLly4P1iE1S4EvIhs=
+
+Name: lib/arm64-v8a/libmcdroid_shim.so
+SHA1-Digest: lQdUYxKD+2/1PdU5cIeBMRs+MCQ=
+
+Name: lib/arm64-v8a/libmchost-jna-5.12.1.so
+SHA1-Digest: +6xT/Yh/eDTNua/YsPu1b++2K9A=
+
+Name: lib/arm64-v8a/libmchost-jna-5.14.0.so
+SHA1-Digest: 6LTynni3uOYxtbXfNWFLjekpqPw=
+
+Name: lib/arm64-v8a/libmchost-jna-5.17.0.so
+SHA1-Digest: dr4YmtXf20aW150dW6iSmOMrDao=
+
+Name: lib/arm64-v8a/libmchost-jna-5.19.1.so
+SHA1-Digest: dr4YmtXf20aW150dW6iSmOMrDao=
+
+Name: lib/arm64-v8a/libmchost-sqlite-jdbc-3.36.0.3.so
+SHA1-Digest: PUAuFQVULone7Do7tvpCKxWWpZ8=
+
+Name: lib/arm64-v8a/libmchost_datachannel.so
+SHA1-Digest: 9I5PFIHqdKcGUOW3grVqr081Pm4=
+
+Name: lib/arm64-v8a/libmlib_image.so
+SHA1-Digest: sq0f5x+5Hgw6GjTK99S+PSSaKuY=
+
+Name: lib/arm64-v8a/libnet.so
+SHA1-Digest: XxmzUMutB/lOY4VHazHhbwnm4kI=
+
+Name: lib/arm64-v8a/libnio.so
+SHA1-Digest: vOHXapqWayOVdY5SpGswkxrJjlo=
+
+Name: lib/arm64-v8a/libprefs.so
+SHA1-Digest: g0XhKMAOIXErUAVgr8z8LD9Jqqw=
+
+Name: lib/arm64-v8a/libpumpkin.so
+SHA1-Digest: nIa7gVbOh2d/L6XWMWlv8phcVEU=
+
+Name: lib/arm64-v8a/librmi.so
+SHA1-Digest: uwF+P4zNcwjRlee2zlgU78SG0wg=
+
+Name: lib/arm64-v8a/libsctp.so
+SHA1-Digest: 7oqZ6PsdUr2a+GlD/EJUlAViZYU=
+
+Name: lib/arm64-v8a/libsleef.so
+SHA1-Digest: baEAYosh29FDQZe12RJCBh/Qzi4=
+
+Name: lib/arm64-v8a/libsqlitejdbc.so
+SHA1-Digest: 9qmI+JUUhPGUUBeExwc6lV7Mbkc=
+
+Name: lib/arm64-v8a/libsqlitejdbc_dh-3.47.2.0.so
+SHA1-Digest: O32knijf3X+EgAyYxg75iW6+FLs=
+
+Name: lib/arm64-v8a/libsqlitejdbc_dh-3.53.2.1.so
+SHA1-Digest: eFMZ59oV2STrBuRSqNcKs8hBkHY=
+
+Name: lib/arm64-v8a/libsyslookup.so
+SHA1-Digest: XZ43/ttxxfqUukh7gn3P9BS0K1M=
+
+Name: lib/arm64-v8a/libunitycoherencenative.so
+SHA1-Digest: vNrEvSu61a9oVHZJLPzXPLaysWE=
+
+Name: lib/arm64-v8a/libverify.so
+SHA1-Digest: NkYJDtnCG814T6LUVd6vUNazG+o=
+
+Name: lib/arm64-v8a/libz.so
+SHA1-Digest: DEfAdz2sexRKSp9owBbZl/lIr4s=
+
+Name: lib/arm64-v8a/libzip.so
+SHA1-Digest: 5MsIeXRFdq+04wR/UMgnGaCqVr4=
+
+Name: lib/arm64-v8a/libzstd-jni-1.5.7-15.so
+SHA1-Digest: dzzl7Iq8iOScxwiQW1CFQSPXOt8=
+
+Name: lib/arm64-v8a/libzstd-jni-1.5.7-6.so
+SHA1-Digest: S1Ji5i4SwX7n+gzlQkneqN4H/kY=
+
+Name: lib/arm64-v8a/libzstd-jni_dh-1.5.7-12.so
+SHA1-Digest: KTGdHyI63PjDHgk4zoDe49T+Eu0=
+
+Name: lib/arm64-v8a/libzstd-jni_dh-1.5.7-6.so
+SHA1-Digest: QgkV7Gy3HuI9r2wNVYgMq85eE1M=
+
+Name: stamp-cert-sha256
+SHA1-Digest: 5vTkm69vqAbusD/fho7oWwc7j+I=
+

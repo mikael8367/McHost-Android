@@ -1,0 +1,24 @@
+package df;
+
+import java.io.File;
+
+/* JADX INFO: compiled from: r8-map-id-826fb45555b2898de9c18899e3283b13529c0addcdd94d66da0b95bebc33d41d */
+/* JADX INFO: loaded from: classes2.dex */
+public final class s0 extends cg.c {
+
+    /* JADX INFO: renamed from: a, reason: collision with root package name */
+    public File f20163a;
+
+    /* JADX INFO: renamed from: b, reason: collision with root package name */
+    public /* synthetic */ Object f20164b;
+
+    /* JADX INFO: renamed from: c, reason: collision with root package name */
+    public int f20165c;
+
+    @Override // cg.a
+    public final Object invokeSuspend(Object obj) {
+        this.f20164b = obj;
+        this.f20165c |= Integer.MIN_VALUE;
+        return u0.u(null, null, null, null, null, this);
+    }
+}

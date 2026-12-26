@@ -1,0 +1,41 @@
+package df;
+
+import cf.ea;
+import java.io.File;
+import java.util.ArrayList;
+
+/* JADX INFO: compiled from: r8-map-id-826fb45555b2898de9c18899e3283b13529c0addcdd94d66da0b95bebc33d41d */
+/* JADX INFO: loaded from: classes2.dex */
+public final class t0 extends cg.c {
+    public File C;
+    public File D;
+    public int E;
+    public /* synthetic */ Object F;
+    public int G;
+
+    /* JADX INFO: renamed from: a, reason: collision with root package name */
+    public n0 f20181a;
+
+    /* JADX INFO: renamed from: b, reason: collision with root package name */
+    public ea f20182b;
+
+    /* JADX INFO: renamed from: c, reason: collision with root package name */
+    public File f20183c;
+
+    /* JADX INFO: renamed from: d, reason: collision with root package name */
+    public File f20184d;
+
+    /* JADX INFO: renamed from: e, reason: collision with root package name */
+    public ArrayList f20185e;
+
+    /* JADX INFO: renamed from: f, reason: collision with root package name */
+    public String f20186f;
+
+    @Override // cg.a
+    public final Object invokeSuspend(Object obj) {
+        this.F = obj;
+        this.G |= Integer.MIN_VALUE;
+        u0 u0Var = u0.f20196a;
+        return u0.b(null, null, null, this);
+    }
+}

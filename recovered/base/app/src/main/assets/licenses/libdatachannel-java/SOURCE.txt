@@ -1,0 +1,10 @@
+libmchost_datachannel.so = libdatachannel-java (arm64-v8a) - used only by Geyser NetherNet for Bedrock / Pocket Edition players.
+
+Built by McHost from unmodified sources (only -Werror removed from jni/CMakeLists.txt, OpenSSL replaced by Mbed TLS):
+- libdatachannel-java: https://github.com/opencollab-incubator/libdatachannel-java (commit 2d7bc8a of 4 November 2026, version 0.24.6.0; submodules libdatachannel 2e2d86ac and libjuice 67bfe89 from github.com/opencollab-incubator) - Mozilla Public License 2.0
+- libdatachannel and libjuice: https://github.com/paullouisageneau/libdatachannel - Mozilla Public License 2.0 (https://mozilla.org/MPL/2.0/)
+- usrsctp: https://github.com/sctplab/usrsctp - BSD 3-Clause License
+- Mbed TLS 3.6.7: https://github.com/Mbed-TLS/mbedtls - Apache License 2.0 (MBEDTLS_SSL_DTLS_SRTP enabled)
+
+Source code of the MPL-2.0 components is available at the links above, at the stated versions.
+Build notes: Claude/bedrock/README.md in the McHost project.

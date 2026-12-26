@@ -1,0 +1,2 @@
+SnakeYAML 2.5; Apache License 2.0. Official Maven source artifact: https://repo.maven.apache.org/maven2/org/yaml/snakeyaml/2.5/snakeyaml-2.5-sources.jar
+SafeConstructor is used; arbitrary YAML object construction is prohibited.

@@ -1,0 +1,33 @@
+package com.google.android.gms.internal.ads;
+
+import java.util.Objects;
+
+/* JADX INFO: compiled from: r8-map-id-826fb45555b2898de9c18899e3283b13529c0addcdd94d66da0b95bebc33d41d */
+/* JADX INFO: loaded from: classes.dex */
+public final class ad1 extends gc1 {
+
+    /* JADX INFO: renamed from: a, reason: collision with root package name */
+    public final ob1 f6205a;
+
+    public ad1(ob1 ob1Var) {
+        this.f6205a = ob1Var;
+    }
+
+    @Override // com.google.android.gms.internal.ads.ub1
+    public final boolean a() {
+        return this.f6205a != ob1.f11278k;
+    }
+
+    public final boolean equals(Object obj) {
+        return (obj instanceof ad1) && ((ad1) obj).f6205a == this.f6205a;
+    }
+
+    public final int hashCode() {
+        return Objects.hash(ad1.class, this.f6205a);
+    }
+
+    public final String toString() {
+        String str = this.f6205a.f11289b;
+        return a4.a.j(new StringBuilder(str.length() + 39), "ChaCha20Poly1305 Parameters (variant: ", str, ")");
+    }
+}

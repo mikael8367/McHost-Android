@@ -1,0 +1,61 @@
+package com.google.android.gms.internal.ads;
+
+/* JADX INFO: compiled from: r8-map-id-826fb45555b2898de9c18899e3283b13529c0addcdd94d66da0b95bebc33d41d */
+/* JADX INFO: loaded from: classes.dex */
+public final class ik extends fp1 {
+    private static final ik zzL;
+    public static final int zza = 5;
+    public static final int zzb = 6;
+    public static final int zzc = 7;
+    public static final int zzd = 8;
+    public static final int zze = 9;
+    public static final int zzf = 10;
+    public static final int zzg = 11;
+    public static final int zzh = 12;
+    public static final int zzi = 13;
+    public static final int zzj = 14;
+    public static final int zzk = 15;
+    public static final int zzl = 16;
+    public static final int zzm = 17;
+    public static final int zzn = 18;
+    public static final int zzo = 19;
+    public static final int zzp = 20;
+    private wk zzA;
+    private lk zzB;
+    private int zzC;
+    private int zzD;
+    private fk zzE;
+    private int zzF;
+    private int zzG;
+    private int zzH;
+    private int zzI;
+    private int zzJ;
+    private long zzK;
+    private int zzu;
+    private uk zzv;
+    private xk zzw;
+    private yk zzx;
+    private zk zzy;
+    private jk zzz;
+
+    static {
+        ik ikVar = new ik();
+        zzL = ikVar;
+        fp1.t(ik.class, ikVar);
+    }
+
+    @Override // com.google.android.gms.internal.ads.fp1
+    public final Object v(int i4, fp1 fp1Var) {
+        int iD = t.f.d(i4);
+        if (iD == 2) {
+            return new fq1(zzL, "\u0004\u0010\u0000\u0001\u0005\u0014\u0010\u0000\u0000\u0000\u0005ဉ\u0000\u0006ဉ\u0001\u0007ဉ\u0002\bဉ\u0003\tဉ\u0004\nဉ\u0005\u000bဉ\u0006\fင\u0007\rင\b\u000eဉ\t\u000fင\n\u0010င\u000b\u0011င\f\u0012င\r\u0013င\u000e\u0014ဃ\u000f", new Object[]{"zzu", "zzv", "zzw", "zzx", "zzy", "zzz", "zzA", "zzB", "zzC", "zzD", "zzE", "zzF", "zzG", "zzH", "zzI", "zzJ", "zzK"});
+        }
+        if (iD == 3) {
+            return new ik();
+        }
+        if (iD != 4) {
+            return null;
+        }
+        return new sd(zzL);
+    }
+}

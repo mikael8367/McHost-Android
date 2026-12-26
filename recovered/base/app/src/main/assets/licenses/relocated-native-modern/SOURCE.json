@@ -1,0 +1,28 @@
+{
+  "sqliteCommit": "94c0ea142dccd729c9a56833704743d74602e58c",
+  "zstdCommit": "b1ab612ca2777d6937f418933b5899132517dab3",
+  "licenseFiles": [
+    {
+      "path": "sqlite-35321/LICENSE",
+      "sha256": "3ddf9be5c28fe27dad143a5dc76eea25222ad1dd68934a047064e56ed2fa40c5"
+    },
+    {
+      "path": "sqlite-35321/LICENSE.zentus",
+      "sha256": "89167dab92289c7e5e2b65b044f0856b703d05e5d5e35c3548e73d9c7d2f5048"
+    },
+    {
+      "path": "sqlite-35321/NOTICE",
+      "sha256": "a0670cf020edf700524c43c85321c2ba027a8bace5682001db60875d4a9fe52b"
+    },
+    {
+      "path": "zstd-15712/LICENSE",
+      "sha256": "289a6adada5726047b9e68bf607cc44fbbac953bbb4fd29f53ffe75b5cb3e7b1"
+    },
+    {
+      "path": "zstd-15712/src/main/native/LICENSE",
+      "sha256": "2c1a7fa704df8f3a606f6fc010b8b5aaebf403f3aeec339a12048f1ba7331a0b"
+    }
+  ],
+  "JNIAdaptation": "Export and class lookup namespace only; Android AttachCurrentThread signature for SQLite",
+  "scope": "QA controls only; no production enablement"
+}

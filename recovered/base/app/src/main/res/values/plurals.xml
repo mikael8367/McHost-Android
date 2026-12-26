@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="c109t_taste_title">
+        <item quantity="one">You&apos;re back! %1$d day of Premium on us</item>
+        <item quantity="other">You&apos;re back! %1$d days of Premium on us</item>
+    </plurals>
+    <plurals name="n_chunks">
+        <item quantity="one">%1$d chunk</item>
+        <item quantity="other">%1$d chunks</item>
+    </plurals>
+    <plurals name="n_drive_copies">
+        <item quantity="one">Keeps the last %1$d copy per server (Premium: %2$d).</item>
+        <item quantity="other">Keeps the last %1$d copies per server (Premium: %2$d).</item>
+    </plurals>
+    <plurals name="n_files">
+        <item quantity="one">%1$d file</item>
+        <item quantity="other">%1$d files</item>
+    </plurals>
+    <plurals name="n_max_players">
+        <item quantity="one">Max %1$d player</item>
+        <item quantity="other">Max %1$d players</item>
+    </plurals>
+    <plurals name="n_perf_fold">
+        <item quantity="one">Advanced: view %1$d, simulation %2$d chunk</item>
+        <item quantity="other">Advanced: view %1$d, simulation %2$d chunks</item>
+    </plurals>
+    <plurals name="n_players">
+        <item quantity="one">%1$d player</item>
+        <item quantity="other">%1$d players</item>
+    </plurals>
+    <plurals name="n_plugin_changes">
+        <item quantity="one">%1$d plugin change requires a restart.</item>
+        <item quantity="other">%1$d plugin changes require a restart.</item>
+    </plurals>
+    <plurals name="n_premium_days">
+        <item quantity="one">Premium activated for %1$d day.</item>
+        <item quantity="other">Premium activated for %1$d days.</item>
+    </plurals>
+    <plurals name="n_slot_limit">
+        <item quantity="one">Your plan allows %1$d server. Add a permanent slot or activate Premium to unlock more. Your saved worlds stay safe.</item>
+        <item quantity="other">Your plan allows %1$d servers. Add a permanent slot or activate Premium to unlock more. Your saved worlds stay safe.</item>
+    </plurals>
+    <plurals name="p109b_trial_days_left">
+        <item quantity="one">Free trial: %1$d day left</item>
+        <item quantity="other">Free trial: %1$d days left</item>
+    </plurals>
+</resources>

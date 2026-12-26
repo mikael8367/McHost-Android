@@ -1,0 +1,5 @@
+handjet_bold.ttf (res/font) - headings font in the McHost app.
+
+Handjet by Rosetta (https://github.com/rosettatype/Handjet), from Google Fonts (ofl/handjet).
+Static instance wght=700, ELGR=1, ELSH=2 made with fontTools varLib.instancer; glyphs unmodified.
+SIL Open Font License 1.1 - see OFL.txt.

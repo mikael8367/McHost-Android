@@ -1,0 +1,7 @@
+{
+  "version": "1.5.7-15",
+  "source": "https://repo.maven.apache.org/maven2/com/github/luben/zstd-jni/1.5.7-15/zstd-jni-1.5.7-15.aar",
+  "archiveSha256": "cd722a3e928e610d57184bbc8f48a055067c308dbf6c7bacaac999f9366e5264",
+  "librarySha256": "4c700c3ecb64908f61e89c82322e95d80b57a749816dc11fc8c64f8c574677bc",
+  "note": "Official Android ARM64 AAR native library only; Android Java classes are not bundled into McHost. Exact-version system library discovery in hosted JVM; no global ZstdNativePath override."
+}

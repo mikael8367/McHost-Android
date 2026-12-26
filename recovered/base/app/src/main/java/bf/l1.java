@@ -1,0 +1,31 @@
+package bf;
+
+/* JADX INFO: compiled from: r8-map-id-826fb45555b2898de9c18899e3283b13529c0addcdd94d66da0b95bebc33d41d */
+/* JADX INFO: loaded from: classes2.dex */
+public final class l1 extends cg.c {
+
+    /* JADX INFO: renamed from: a, reason: collision with root package name */
+    public String f2544a;
+
+    /* JADX INFO: renamed from: b, reason: collision with root package name */
+    public /* synthetic */ Object f2545b;
+
+    /* JADX INFO: renamed from: c, reason: collision with root package name */
+    public final /* synthetic */ c2 f2546c;
+
+    /* JADX INFO: renamed from: d, reason: collision with root package name */
+    public int f2547d;
+
+    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
+    public l1(c2 c2Var, cg.c cVar) {
+        super(cVar);
+        this.f2546c = c2Var;
+    }
+
+    @Override // cg.a
+    public final Object invokeSuspend(Object obj) {
+        this.f2545b = obj;
+        this.f2547d |= Integer.MIN_VALUE;
+        return this.f2546c.e(null, this);
+    }
+}

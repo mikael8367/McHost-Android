@@ -1,0 +1,29 @@
+package com.google.android.recaptcha.internal;
+
+/* JADX INFO: compiled from: r8-map-id-826fb45555b2898de9c18899e3283b13529c0addcdd94d66da0b95bebc33d41d */
+/* JADX INFO: loaded from: classes.dex */
+public final class zzph extends zzmx implements zzoj {
+    private zzph() {
+        throw null;
+    }
+
+    public final zzph zze(int i4) {
+        if (!this.zza.zzL()) {
+            zzo();
+        }
+        ((zzpj) this.zza).zzf = i4;
+        return this;
+    }
+
+    public final zzph zzf(long j) {
+        if (!this.zza.zzL()) {
+            zzo();
+        }
+        ((zzpj) this.zza).zze = j;
+        return this;
+    }
+
+    public /* synthetic */ zzph(zzpi zzpiVar) {
+        super(zzpj.zzb);
+    }
+}

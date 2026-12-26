@@ -1,0 +1,14 @@
+package rh;
+
+/* JADX INFO: compiled from: r8-map-id-826fb45555b2898de9c18899e3283b13529c0addcdd94d66da0b95bebc33d41d */
+/* JADX INFO: loaded from: classes2.dex */
+public final class e extends a {
+
+    /* JADX INFO: renamed from: a, reason: collision with root package name */
+    public static final e f31644a = new e();
+
+    @Override // rh.a
+    public final void d(p pVar, Object obj, int i4, int i10, String str, n nVar) {
+        System.err.println("line " + i4 + ":" + i10 + " " + str);
+    }
+}

@@ -1,0 +1,17 @@
+libpumpkin.so (jniLibs/arm64-v8a) - the "Light server" in the McHost app.
+McHost is an independent app and is not affiliated with or endorsed by the Pumpkin project.
+
+Pumpkin 0.2.2+26.3-26.60 by the Pumpkin-MC contributors (https://github.com/Pumpkin-MC/Pumpkin).
+Source of the binary: the official download "pumpkin-aarch64-android" from the Pumpkin release 0.2.2+26.3-26.60,
+whose SHA-256 is 77a0fc7f2ec01646b849524509043ba884a246a7687a838c78a7bfb40b171ab1.
+libpumpkin.so is that file with its symbol table and debug information removed by llvm-strip; the program code is unchanged.
+If no Android NDK is available at build time, libpumpkin.so is the unmodified file.
+McHost starts it as a separate program and does not link to it.
+
+GNU General Public License v3.0 - see LICENSE.
+Complete corresponding source code (tag 0.2.2+26.3-26.60):
+https://github.com/Pumpkin-MC/Pumpkin/tree/0.2.2%2B26.3-26.60
+The release with the official builds:
+https://github.com/Pumpkin-MC/Pumpkin/releases/tag/0.2.2%2B26.3-26.60
+
+engine_pumpkin.png (res/drawable-nodpi) - the Pumpkin logo, assets/default_icon.png from the same repository, unmodified.

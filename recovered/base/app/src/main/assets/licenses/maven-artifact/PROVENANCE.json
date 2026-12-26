@@ -1,0 +1,7 @@
+{
+  "artifact": "org.apache.maven:maven-artifact:3.8.5",
+  "source": "https://repo.maven.apache.org/maven2/org/apache/maven/maven-artifact/3.8.5/",
+  "jarSha256": "91172bc294d6eab02fc9f45f4ea01fd0e418962d128cf489abea7b6957d988ee",
+  "purpose": "Forge mandatory dependency Maven version range semantics",
+  "license": "Apache-2.0"
+}

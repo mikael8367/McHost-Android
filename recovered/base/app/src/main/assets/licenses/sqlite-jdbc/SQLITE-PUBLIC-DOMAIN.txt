@@ -1,0 +1,4 @@
+SQLite 3.53.4 is public domain. https://www.sqlite.org/copyright.html
+Source: https://www.sqlite.org/2026/sqlite-amalgamation-3530400.zip
+Xerial JNI bridge 3.49.1.0, rebuilt for Android ARM64 with 16 KB ELF alignment.
+Local build adaptation is described in app/src/main/cpp/third_party/sqlite-jdbc/README.md.

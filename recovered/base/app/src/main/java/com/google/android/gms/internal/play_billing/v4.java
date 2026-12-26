@@ -1,0 +1,15 @@
+package com.google.android.gms.internal.play_billing;
+
+/* JADX INFO: compiled from: r8-map-id-826fb45555b2898de9c18899e3283b13529c0addcdd94d66da0b95bebc33d41d */
+/* JADX INFO: loaded from: classes.dex */
+public final class v4 extends b2 {
+    public final void f(boolean z2) {
+        d();
+        w4.r((w4) this.f17894b, z2);
+    }
+
+    public final void g(int i4) {
+        d();
+        w4.s((w4) this.f17894b, i4);
+    }
+}

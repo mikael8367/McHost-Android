@@ -1,0 +1,5 @@
+engine_paper.png (res/drawable-nodpi) - the PaperMC logomark, https://assets.papermc.io/brand/papermc_logo.256.png, unmodified.
+
+Used to represent the Paper server in McHost's server selector, as the PaperMC art assets terms allow
+(https://docs.papermc.io/misc/assets/). The logomark belongs to the PaperMC project; McHost is not affiliated
+with or endorsed by PaperMC.

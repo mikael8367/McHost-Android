@@ -1,0 +1,11 @@
+Reviewed conditional target selection, version 1.
+Original artifact: net.fabricmc:sponge-mixin:0.13.3+mixin.0.8.5.
+Source: https://github.com/SpongePowered/Mixin and https://maven.fabricmc.net/
+License: MIT. All original archive payloads, copyright and license notices remain intact.
+McHost changes only MixinInfo.readDeclaredTargets selection order for already loaded targets.
+Inactive targets reach the plugin predicate before the required-target exception.
+Active required conflicts, ignore-plugin and reload behavior remain unchanged.
+Original downloaded artifact is retained byte-for-byte; a separately derived library is
+selected exclusively by the McHost-generated server launcher. Author launchers are unchanged.
+Validated on Android JRE17 with active/inactive/reload/ignore/unloaded guards and a private
+original modpack install/start/console/save/stop/restart cycle. Ordinary qualification pending.

@@ -1,0 +1,26 @@
+package com.unity3d.ads.core.domain.exposure;
+
+import cg.c;
+import cg.e;
+
+/* JADX INFO: compiled from: r8-map-id-826fb45555b2898de9c18899e3283b13529c0addcdd94d66da0b95bebc33d41d */
+/* JADX INFO: loaded from: classes2.dex */
+@e(c = "com.unity3d.ads.core.domain.exposure.CommonAdViewerExposedFunctionsKt$omFinishSession$1", f = "CommonAdViewerExposedFunctions.kt", l = {452}, m = "invoke")
+public final class CommonAdViewerExposedFunctionsKt$omFinishSession$1$invoke$1 extends c {
+    int label;
+    /* synthetic */ Object result;
+    final /* synthetic */ CommonAdViewerExposedFunctionsKt.C01071 this$0;
+
+    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
+    public CommonAdViewerExposedFunctionsKt$omFinishSession$1$invoke$1(CommonAdViewerExposedFunctionsKt.C01071 c01071, ag.c cVar) {
+        super(cVar);
+        this.this$0 = c01071;
+    }
+
+    @Override // cg.a
+    public final Object invokeSuspend(Object obj) {
+        this.result = obj;
+        this.label |= Integer.MIN_VALUE;
+        return this.this$0.invoke((Object[]) null, (ag.c) this);
+    }
+}

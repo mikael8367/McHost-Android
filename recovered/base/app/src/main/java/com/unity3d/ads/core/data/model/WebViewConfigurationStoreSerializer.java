@@ -1,0 +1,45 @@
+package com.unity3d.ads.core.data.model;
+
+import ag.c;
+import com.google.protobuf.InvalidProtocolBufferException;
+import com.unity3d.ads.datastore.WebviewConfigurationStore;
+import java.io.InputStream;
+import java.io.OutputStream;
+import kotlin.jvm.internal.m;
+import vf.r;
+import w3.b;
+import w3.t0;
+
+/* JADX INFO: compiled from: r8-map-id-826fb45555b2898de9c18899e3283b13529c0addcdd94d66da0b95bebc33d41d */
+/* JADX INFO: loaded from: classes2.dex */
+public final class WebViewConfigurationStoreSerializer implements t0 {
+    private final WebviewConfigurationStore.WebViewConfigurationStore defaultValue;
+
+    public WebViewConfigurationStoreSerializer() {
+        WebviewConfigurationStore.WebViewConfigurationStore defaultInstance = WebviewConfigurationStore.WebViewConfigurationStore.getDefaultInstance();
+        m.e(defaultInstance, "getDefaultInstance(...)");
+        this.defaultValue = defaultInstance;
+    }
+
+    @Override // w3.t0
+    public Object readFrom(InputStream inputStream, c cVar) throws b {
+        try {
+            WebviewConfigurationStore.WebViewConfigurationStore from = WebviewConfigurationStore.WebViewConfigurationStore.parseFrom(inputStream);
+            m.e(from, "parseFrom(...)");
+            return from;
+        } catch (InvalidProtocolBufferException e10) {
+            throw new b("Cannot read proto.", e10);
+        }
+    }
+
+    @Override // w3.t0
+    public WebviewConfigurationStore.WebViewConfigurationStore getDefaultValue() {
+        return this.defaultValue;
+    }
+
+    @Override // w3.t0
+    public Object writeTo(WebviewConfigurationStore.WebViewConfigurationStore webViewConfigurationStore, OutputStream outputStream, c cVar) {
+        webViewConfigurationStore.writeTo(outputStream);
+        return r.f34459a;
+    }
+}

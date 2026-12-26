@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="c109t_taste_title">
+        <item quantity="one">Você voltou! %1$d dia de Premium por nossa conta</item>
+        <item quantity="many">Você voltou! %1$d dias de Premium por nossa conta</item>
+        <item quantity="other">Você voltou! %1$d dias de Premium por nossa conta</item>
+    </plurals>
+    <plurals name="n_chunks">
+        <item quantity="one">%1$d chunk</item>
+        <item quantity="many">%1$d chunks</item>
+        <item quantity="other">%1$d chunks</item>
+    </plurals>
+    <plurals name="n_drive_copies">
+        <item quantity="one">Guarda a última %1$d cópia de cada servidor (Premium: %2$d).</item>
+        <item quantity="many">Guarda as últimas %1$d cópias de cada servidor (Premium: %2$d).</item>
+        <item quantity="other">Guarda as últimas %1$d cópias de cada servidor (Premium: %2$d).</item>
+    </plurals>
+    <plurals name="n_files">
+        <item quantity="one">%1$d arquivo</item>
+        <item quantity="many">%1$d arquivos</item>
+        <item quantity="other">%1$d arquivos</item>
+    </plurals>
+    <plurals name="n_max_players">
+        <item quantity="one">Máx. %1$d jogador</item>
+        <item quantity="many">Máx. %1$d jogadores</item>
+        <item quantity="other">Máx. %1$d jogadores</item>
+    </plurals>
+    <plurals name="n_perf_fold">
+        <item quantity="one">Avançado: visão %1$d, simulação %2$d chunk</item>
+        <item quantity="many">Avançado: visão %1$d, simulação %2$d chunks</item>
+        <item quantity="other">Avançado: visão %1$d, simulação %2$d chunks</item>
+    </plurals>
+    <plurals name="n_players">
+        <item quantity="one">%1$d jogador</item>
+        <item quantity="many">%1$d jogadores</item>
+        <item quantity="other">%1$d jogadores</item>
+    </plurals>
+    <plurals name="n_plugin_changes">
+        <item quantity="one">%1$d alteração de plugin exige reiniciar.</item>
+        <item quantity="many">%1$d alterações de plugin exigem reiniciar.</item>
+        <item quantity="other">%1$d alterações de plugin exigem reiniciar.</item>
+    </plurals>
+    <plurals name="n_premium_days">
+        <item quantity="one">Premium ativado por %1$d dia.</item>
+        <item quantity="many">Premium ativado por %1$d dias.</item>
+        <item quantity="other">Premium ativado por %1$d dias.</item>
+    </plurals>
+    <plurals name="n_slot_limit">
+        <item quantity="one">Seu plano permite %1$d servidor. Adicione um slot permanente ou ative o Premium para liberar mais. Seus mundos salvos ficam seguros.</item>
+        <item quantity="many">Seu plano permite %1$d servidores. Adicione um slot permanente ou ative o Premium para liberar mais. Seus mundos salvos ficam seguros.</item>
+        <item quantity="other">Seu plano permite %1$d servidores. Adicione um slot permanente ou ative o Premium para liberar mais. Seus mundos salvos ficam seguros.</item>
+    </plurals>
+    <plurals name="p109b_trial_days_left">
+        <item quantity="one">Teste grátis: falta %1$d dia</item>
+        <item quantity="many">Teste grátis: faltam %1$d dias</item>
+        <item quantity="other">Teste grátis: faltam %1$d dias</item>
+    </plurals>
+</resources>

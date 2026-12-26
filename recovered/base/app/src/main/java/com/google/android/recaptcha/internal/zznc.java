@@ -1,0 +1,17 @@
+package com.google.android.recaptcha.internal;
+
+/* JADX INFO: compiled from: r8-map-id-826fb45555b2898de9c18899e3283b13529c0addcdd94d66da0b95bebc33d41d */
+/* JADX INFO: loaded from: classes.dex */
+public final class zznc extends zzmm {
+    final zznb zza;
+
+    public zznc(zzoi zzoiVar, Object obj, zzoi zzoiVar2, zznb zznbVar, Class cls) {
+        if (zzoiVar == null) {
+            throw new IllegalArgumentException("Null containingTypeDefaultInstance");
+        }
+        if (zznbVar.zzb == zzpw.zzk) {
+            throw new IllegalArgumentException("Null messageDefaultInstance");
+        }
+        this.zza = zznbVar;
+    }
+}
