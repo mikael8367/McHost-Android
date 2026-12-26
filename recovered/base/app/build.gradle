@@ -25,6 +25,15 @@ android {
         }
     }
 
+    sourceSets {
+        main {
+            java {
+                // R.java foi gerado pelo JADX; o Android Gradle Plugin gera a classe R correta.
+                exclude "**/R.java"
+            }
+        }
+    }
+
     compileOptions {
         sourceCompatibility JavaVersion.VERSION_1_8
         targetCompatibility JavaVersion.VERSION_1_8
