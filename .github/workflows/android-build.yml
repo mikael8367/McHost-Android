@@ -76,6 +76,60 @@ jobs:
           done < <(find recovered/split_config.arm64_v8a -type f -name '*.so' -print0 2>/dev/null || true)
           echo "Bibliotecas ARM64 encontradas e copiadas: $count"
 
+      - name: Recuperar Nine-Patch dos recursos originais
+        shell: bash
+        env:
+          APK_URL: https://www.mediafire.com/file/4iawwotniqsgtjw/McHost_v1.2.110(113).apks/file
+        run: |
+          set -euo pipefail
+          mkdir -p /tmp/mchost-apk-source /tmp/mchost-apktool
+          curl --proto '=https' --proto-redir '=https' --fail --location --retry 3 --max-time 180 "$APK_URL" -o /tmp/mchost-apk-source/mediafire.html
+          python3 - <<'PY'
+          from html.parser import HTMLParser
+          from urllib.parse import urlparse
+          from pathlib import Path
+          class Parser(HTMLParser):
+              url = None
+              def handle_starttag(self, tag, attrs):
+                  attrs = dict(attrs)
+                  if tag.lower() == 'a' and attrs.get('id') == 'downloadButton':
+                      self.url = attrs.get('href')
+          parser = Parser()
+          parser.feed(Path('/tmp/mchost-apk-source/mediafire.html').read_text(encoding='utf-8', errors='replace'))
+          if not parser.url:
+              raise SystemExit('Botão oficial de download do MediaFire não encontrado.')
+          parsed = urlparse(parser.url)
+          if parsed.scheme != 'https' or not (parsed.hostname or '').endswith('.mediafire.com'):
+              raise SystemExit('URL de download do MediaFire inválida.')
+          Path('/tmp/mchost-apk-source/download-url.txt').write_text(parser.url, encoding='utf-8')
+          PY
+          curl --proto '=https' --proto-redir '=https' --fail --location --retry 3 --max-time 900 "$(cat /tmp/mchost-apk-source/download-url.txt)" -o /tmp/mchost-apk-source/mchost.apks
+          mkdir -p /tmp/mchost-apk-source/unpacked
+          unzip -q /tmp/mchost-apk-source/mchost.apks -d /tmp/mchost-apk-source/unpacked
+          XHDPI_APK="$(find /tmp/mchost-apk-source/unpacked -type f -name 'split_config.xhdpi.apk' -print -quit)"
+          test -n "$XHDPI_APK"
+          curl --fail --location --retry 3 --max-time 180 \
+            https://github.com/iBotPeaches/Apktool/releases/download/v2.11.1/apktool_2.11.1.jar \
+            -o /tmp/mchost-apktool/apktool.jar
+          java -jar /tmp/mchost-apktool/apktool.jar d -f -s "$XHDPI_APK" -o /tmp/mchost-apktool/xhdpi
+          python3 - <<'PY'
+          from pathlib import Path
+          import shutil
+          decoded = Path('/tmp/mchost-apktool/xhdpi/res')
+          target = Path('recovered/split_config.xhdpi/app/src/main/res')
+          files = list(decoded.rglob('*.9.png')) if decoded.exists() else []
+          if not files:
+              raise SystemExit('APKTool não recuperou arquivos Nine-Patch do split xhdpi.')
+          copied = 0
+          for source in files:
+              relative = source.relative_to(decoded)
+              destination = target / relative
+              destination.parent.mkdir(parents=True, exist_ok=True)
+              shutil.copy2(source, destination)
+              copied += 1
+          print(f'Nine-Patch recuperados do APK original: {copied}')
+          PY
+
       - name: Integrar recursos dos APKs split
         shell: bash
         run: |
@@ -117,13 +171,17 @@ jobs:
         run: |
           set -euo pipefail
           python3 - <<'PY'
-          import pathlib, xml.etree.ElementTree as ET
+          import pathlib, re, xml.etree.ElementTree as ET
           root = pathlib.Path('recovered/base/app/src/main/res')
           problems = []
           plural_count = 0
           for path in root.rglob('*.xml'):
+              text = path.read_text(encoding='utf-8', errors='replace')
+              for line_no, line in enumerate(text.splitlines(), 1):
+                  if re.search(r'(?<![\w])0x7f[0-9a-fA-F]{6}(?![\w])', line):
+                      problems.append(f'{path}:{line_no}: referência de recurso numérica não convertida')
               try:
-                  doc = ET.parse(path).getroot()
+                  doc = ET.fromstring(text)
               except ET.ParseError as exc:
                   problems.append(f'{path}: XML inválido: {exc}')
                   continue
