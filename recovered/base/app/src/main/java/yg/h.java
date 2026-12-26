@@ -62,7 +62,7 @@ public final class h extends cg.i implements kg.e {
                 int i4 = this.f36627b;
                 if (i4 == 0) {
                     n5.y(obj);
-                    ?? r10 = this.f36629d.f36636e;
+                    kg.f r10 = (kg.f) this.f36629d.f36636e;
                     Object obj2 = this.f36628c;
                     this.f36627b = 1;
                     if (r10.invoke(this.f36630e, obj2, this) == aVar) {

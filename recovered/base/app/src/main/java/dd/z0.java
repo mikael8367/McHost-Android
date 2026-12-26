@@ -98,7 +98,7 @@ public final class z0 extends cg.i implements kg.f {
                 n5.y(obj);
                 hVar = this.f19725c;
                 Object obj2 = this.f19726d;
-                ?? r7 = (cg.i) this.f19727e;
+                kg.e r7 = (kg.e) this.f19727e;
                 this.f19725c = hVar;
                 this.f19724b = 1;
                 obj = r7.invoke(obj2, this);
