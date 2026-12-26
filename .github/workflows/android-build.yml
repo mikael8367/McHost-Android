@@ -10,7 +10,7 @@ on:
       - ".github/workflows/android-build.yml"
 
 permissions:
-  contents: read
+  contents: write
 
 concurrency:
   group: mchost-android-build
@@ -166,6 +166,96 @@ jobs:
           print(f'Recursos adicionais integrados: {copied}; duplicados idênticos: {identical}.')
           PY
 
+      - name: Restaurar referências simbólicas dos recursos
+        shell: bash
+        run: |
+          set -euo pipefail
+          python3 - <<'PY'
+          from pathlib import Path
+          import re
+          import xml.etree.ElementTree as ET
+
+          root = Path('recovered/base/app/src/main/res')
+          mapping = {}
+          conflicts = []
+
+          def add(resource_id, reference, source):
+              key = resource_id.lower()
+              previous = mapping.get(key)
+              if previous and previous != reference:
+                  conflicts.append(f'{key}: {previous} x {reference} ({source})')
+              else:
+                  mapping[key] = reference
+
+          r_java = Path('recovered/base/app/src/main/java/com/fatfrog/mchost/R.java')
+          if not r_java.is_file():
+              raise SystemExit('R.java recuperado não foi encontrado para mapear os recursos.')
+          source = r_java.read_text(encoding='utf-8', errors='replace')
+          for match in re.finditer(r'public static final class\s+([A-Za-z0-9_]+)\s*\{(.*?)\n\s*\}', source, re.S):
+              resource_type, body = match.groups()
+              for name, resource_id in re.findall(r'public static final int\s+([A-Za-z0-9_]+)\s*=\s*(0x[0-9a-fA-F]+)\s*;', body):
+                  add(resource_id, f'@{resource_type}/{name}', str(r_java))
+
+          public_files = list(Path('recovered').glob('**/app/src/main/res/values*/public.xml'))
+          for public_file in public_files:
+              try:
+                  public_root = ET.parse(public_file).getroot()
+              except ET.ParseError as exc:
+                  raise SystemExit(f'{public_file}: {exc}')
+              for item in public_root.findall('public'):
+                  resource_id = item.get('id')
+                  resource_type = item.get('type')
+                  name = item.get('name')
+                  if resource_id and resource_type and name:
+                      add(resource_id, f'@{resource_type}/{name}', str(public_file))
+
+          if conflicts:
+              print('Conflitos no mapa de IDs; nenhuma referência foi alterada:')
+              print('\n'.join(conflicts[:100]))
+              raise SystemExit(1)
+
+          numeric = re.compile(r'0x7f[0-9a-fA-F]{6}')
+          changed_files = 0
+          replacements = 0
+          unresolved = []
+          for file in root.rglob('*.xml'):
+              if file.name == 'public.xml':
+                  continue
+              original = file.read_text(encoding='utf-8', errors='replace')
+              def replace(match):
+                  nonlocal_dummy = None
+                  global replacements
+                  key = match.group(0).lower()
+                  reference = mapping.get(key)
+                  if not reference:
+                      unresolved.append(f'{file}:{match.start()}: {match.group(0)}')
+                      return match.group(0)
+                  replacements += 1
+                  return reference
+              updated = numeric.sub(replace, original)
+              if updated != original:
+                  file.write_text(updated, encoding='utf-8')
+                  changed_files += 1
+
+          if unresolved:
+              print('IDs numéricos sem nome conhecido:')
+              print('\n'.join(unresolved[:100]))
+              raise SystemExit(1)
+          print(f'Referências restauradas: {replacements}; arquivos XML alterados: {changed_files}; IDs mapeados: {len(mapping)}.')
+          PY
+
+          # Persistir apenas alterações em arquivos já rastreados; os recursos
+          # temporários copiados dos splits não são duplicados no diretório base.
+          git add -u -- recovered/base/app/src/main/res recovered/split_config.xhdpi/app/src/main/res
+          if git diff --cached --quiet; then
+            echo "Nenhuma correção persistente adicional."
+          else
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git commit -m "fix: restaurar referencias de recursos recuperados"
+            git push origin HEAD:main
+          fi
+
       - name: Diagnosticar recursos XML recuperados
         shell: bash
         run: |
@@ -177,9 +267,10 @@ jobs:
           plural_count = 0
           for path in root.rglob('*.xml'):
               text = path.read_text(encoding='utf-8', errors='replace')
-              for line_no, line in enumerate(text.splitlines(), 1):
-                  if re.search(r'(?<![\w])0x7f[0-9a-fA-F]{6}(?![\w])', line):
-                      problems.append(f'{path}:{line_no}: referência de recurso numérica não convertida')
+              if path.name != 'public.xml':
+                  for line_no, line in enumerate(text.splitlines(), 1):
+                      if re.search(r'(?<![\w])0x7f[0-9a-fA-F]{6}(?![\w])', line):
+                          problems.append(f'{path}:{line_no}: referência de recurso numérica não convertida')
               try:
                   doc = ET.fromstring(text)
               except ET.ParseError as exc:
