@@ -76,6 +76,34 @@ jobs:
           done < <(find recovered/split_config.arm64_v8a -type f -name '*.so' -print0 2>/dev/null || true)
           echo "Bibliotecas ARM64 encontradas e copiadas: $count"
 
+      - name: Diagnosticar recursos XML recuperados
+        shell: bash
+        run: |
+          set -euo pipefail
+          python3 - <<'PY'
+          import pathlib, xml.etree.ElementTree as ET
+          root = pathlib.Path('recovered/base/app/src/main/res')
+          problems = []
+          plural_count = 0
+          for path in root.rglob('*.xml'):
+              try:
+                  doc = ET.parse(path).getroot()
+              except ET.ParseError as exc:
+                  problems.append(f'{path}: XML inválido: {exc}')
+                  continue
+              for plural in doc.iter('plurals'):
+                  plural_count += 1
+                  for item in plural.findall('item'):
+                      if not item.get('quantity'):
+                          problems.append(f'{path}: plurals {plural.get("name")} contém <item> sem quantity')
+          print(f'Recursos plurais encontrados: {plural_count}')
+          if problems:
+              print('Problemas encontrados:')
+              print('\\n'.join(problems))
+              raise SystemExit(1)
+          print('XML bem-formado; todos os itens de plurals possuem quantity.')
+          PY
+
       - name: Compilar APK de depuração a partir do código
         shell: bash
         run: |
